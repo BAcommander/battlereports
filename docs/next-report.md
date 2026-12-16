@@ -1,0 +1,44 @@
+# Preparing the next BA Commander report
+
+## Capture the game
+
+Keep the original report link or file, both army lists including attachments, mission, deployment, starting points, end card and any corrections from the players. Note who plays first. A clean overhead at deployment, after each player turn and after any important reserve arrival or casualty makes the reconstruction much easier. Keep the same orientation. Record both the spoken result and what the camera actually shows if the players talk through the end.
+
+## Build the map
+
+1. Extract [Andrew's tools](../references/Replay-map-tools.zip) and open **Map-layout.html**. The default is the corrected layout from Blood Angels vs Necrons. Compare **Original footage** with **Current ruins** using opacity. The supplied layout has 36 wall segments and eight tower bases.
+2. Save any existing work. For a new game, crop to the table edges, correct perspective and prepare a clean overhead in the same aspect ratio as 1395 × 1080. **New board** scales the picture to that canvas. Work in the full-map view for a custom layout.
+3. Draw **Wall** along each built section. Leave open tile edges clear. Use **Tower** across opposite corners of the footprint on the ground. Use pen marks as notes. Check straight edges with **Align to tile**. Hold Alt at the start of a line for free angles.
+4. Use **Repeat opposite** only for verified symmetry. The supplied board pairs tiles. A custom board rotates shapes 180° about the centre. Each copy can be edited independently. Check both sides after moving any endpoint.
+5. Save the clean board, **JSON** and **marked PNG** together. The PNG also carries a `RuinDrawing` text field. Keep the JSON because image editors can strip metadata. To resume, reopen the same picture with **New board**, then **Open JSON**. Custom board work is not autosaved.
+6. Overlay the map and objectives on the original overhead before placing units. Coordinates start at the upper left, with x to the right and y down. On this game multiply the 930 × 720 viewer positions and radii by 1.5 to get editor coordinates. Recalculate that transform for new footage. Walls have two endpoints and tower footprints have four corners.
+
+Changing the editor drawing leaves the already exported film and saved position views unchanged. The renderer uses a baked terrain image. Make a clean terrain layer and check it against the markings before using it as a background.
+
+## Reconstruct the action
+
+Start a new set of sightings, scores and effects for each game. The stage data, round boundaries, camera moves and source times in [cut 02](../cut02/README.md) belong to one match. Use the map editor for terrain and the battlefield viewer as a reference for inspection.
+
+| Record | Fields to capture |
+| --- | --- |
+| Roster | One persistent ID per model, player, unit ID, type, attached leader, base radius, reserve status |
+| Overhead sighting | Source time, round and active player, model ID, x, y, visibility, evidence or estimate |
+| Event | Source time, unit IDs, action, loss or return, spoken explanation, confidence |
+| Score | Round, scoring player, turn owner, objective or card, change, running totals, end-card check |
+| Edit | Replay time, source time, narration, focus units, camera, caption, effect and score cues |
+
+Keep the same ID when a model redeploys or reanimates. Separate an obscured model from a casualty. Confirm attachments and counts against the lists. Keep duplicate squads distinct, especially when a survivor later scores. Check all bases against walls, towers, neighbouring bases and the map edges. A clean curve between sightings is an estimate. Label it accordingly.
+
+When commentary, live overlay and scoreboard disagree, log the discrepancy. Check the relevant footage and round-end totals. A kill during the opponent's turn may have a different scoring consequence. Keep the event and the scoring change separate. Label any discussed finish on screen.
+
+## Shape and review the film
+
+Use the first 20 seconds to pose the question the battle answers. Give each army 20 seconds to introduce its plan and the units that matter later. Keep five minutes for deployment, the decisive actions and the scorecard. Allow 45 seconds for three lessons, each backed by a moment on the board. Close with an invitation to comment and subscribe.
+
+Use photographs of painted models with recorded sources or simple tactical icons. Keep colours consistent, highlight the relevant base, then show the consequence on the score. Check the framing at phone size. Keep a clean voice take, a separate music and effects mix, editable captions and source links.
+
+For the current game, **Battlefield-positions.html** has Andrew's 13 original stills. Use the arrows or slider, then select a miniature to see its squad. Its replay links expect `Blood-Angels-vs-Necrons-Miniatures-1080p.mp4` beside the HTML. For the extended version use [the new review player](../cut02/review/Review.html). Compare the scene and checkpoint links against the original report, add notes at the relevant frames and download the notes.
+
+## Copy for a new handoff
+
+> The game is [players, armies, points, mission]. The report is [link or file]. Attached are both lists, the clean overhead, map JSON, marked PNG and final scorecard. The board orientation is [orientation]. The players' corrections and any agreed moves are [details]. The available model photos and credits are [files or sources]. Build the terrain preview, link each sighting to a source time and track models and scoring separately. Use the extended BA Commander format with photographed miniatures, a low British narration, restrained music, captions and a review player. Flag estimates and unresolved scoring questions.

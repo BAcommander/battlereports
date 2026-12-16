@@ -6,4 +6,8 @@ review/*
 __pycache__/
 *.mp4
 !review/Replay.mp4
+!cut02/review/Review-720p.mp4
+/cut02/The-Empty-Corner-Review.zip
 *.webm
+/incoming/
+/analysis/

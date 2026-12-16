@@ -1,16 +1,26 @@
 # Battle Reports
 
+## The Empty Corner · review cut 02
+
+[Open the review player](cut02/review/Review.html) locally or [watch the 720p film](cut02/review/Review-720p.mp4). The 6:55 cut adds an introduction, two army spotlights, a five-minute battle, three lessons and a closing invitation. The player has 34 scenes, 13 battlefield checkpoints, frame stepping, links to the original report and downloadable notes.
+
+The [production guide](cut02/README.md) covers the 1080p master, narration, score, photography, reconstruction limits and rebuild commands. The [next-report checklist](docs/next-report.md) turns Andrew’s handoff into a repeatable workflow. The master stays local in `cut02/review/`. The review player automatically uses the 720p copy on a fresh checkout.
+
+## Andrew's miniature replay handoff
+
+The [handoff review](docs/andrew-review.md) compares the supplied 2:30 miniature replay with the first edit. [Andrew’s original ZIP](references/Replay-map-tools.zip) preserves the map editor, position viewer, layout and instructions. Local copies are in `incoming/andrew/`, with the MP4 beside `Battlefield-positions.html`. Additional extracted material is in `analysis/andrew/`. Both local folders are excluded from Git.
+
 ## The Empty Corner · review cut 01
 
 Download [the five-minute MP4](review/Replay.mp4) or clone the repo and open [the review page](review/Review.html) locally with the MP4 in the same directory. The player includes 26 scene links, source timestamps and a notes download. Save notes before closing the page. The 1080p24 MP4 has visible captions, embedded chapters and a stereo mix. Use the [SRT](review/Replay.srt) for editing.
 
 [Draft 1 notes](draft1/NOTES.md) record the scoring checks, map alignment, visual decisions, assumptions and things to check in the next edit.
 
-**Draft 2 terrain** — Use [Andrew’s terrain artwork](references/layout-c-terrain.png) as the board background. It already matches the overhead orientation. Use the [Layout C diagram](references/layout-c.png) to check the six objective positions.
+The [earlier terrain reference](references/layout-c-terrain.png) and [Layout C diagram](references/layout-c.png) are kept for comparison. Cut 02 uses [Andrew’s corrected ruins](cut02/assets/current-ruins.png).
 
 The [stream](https://www.youtube.com/watch?v=OsyarzuMzEA), [John's list](https://pastebin.com/hc5RXvmD), [Andrew's list](https://pastebin.com/v3nM41vb) and the [end card](https://www.youtube.com/watch?v=OsyarzuMzEA&t=12988s) inform the reconstruction. Layout C is rotated clockwise to match the overhead. Markers represent selected groups. Positions, paths and event timing are interpretive. The final moves from 04:32 are projected. The scores include 10 starting points per player. The supplied Dawn of War IV Blood Ravens screenshot provides illustrative red portrait cards.
 
-## Rebuild on Windows
+## Rebuild cut 01 on Windows
 
 Edit [timeline.tsv](timeline.tsv) for the narration, source seconds and scene copy. It uses a vertical bar as its delimiter. Edit [battle.py](battle.py) for unit poses, score changes and effects. Times are in seconds. Keep the scene count aligned with the focus list and card selection.
 
@@ -29,6 +39,6 @@ Copy-Item -Path draft1/voice/*.wav -Destination work
 
 For a quick visual edit, copy `draft1/board.png` and `draft1/subs.json` into `work/`, then run `.venv/Scripts/python.exe replay.py 63 108 275`. Look for `work/test*.jpg`. After a full render, `.venv/Scripts/python.exe replay.py render 5 9` rebuilds just those scenes and assembles the full video from the cache. Scene indices start at zero.
 
-## Change the narration
+## Change the cut 01 narration
 
 Download the Kokoro [int8 model](https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx) as `work/kokoro.onnx` and [voices](https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin) as `work/voices.bin`. After a script or timing change, run `.venv/Scripts/python.exe voice.py` before `sound.py` and re-render. Each line prints the start time, spoken length and fraction of the available slot. Check any fraction over 1 for overlap. Voice clips are keyed to scene start seconds.

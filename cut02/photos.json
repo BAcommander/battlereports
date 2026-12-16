@@ -1,0 +1,168 @@
+{
+  "term": {
+    "file": "term.jpg",
+    "source": "https://www.warhammer-community.com/en-gb/articles/amxn8f1q/sunday-preview-get-into-the-melee-with-assault-terminators-and-chaos-marauders/",
+    "url": "https://assets.warhammer-community.com/sundaypreview-nov16-40k_03-assaultterminators-vhhuqdsuzt.jpg",
+    "crop": [
+      28,
+      496,
+      386,
+      420
+    ]
+  },
+  "dread": {
+    "file": "dread.jpg",
+    "source": "https://www.warhammer-community.com/en-gb/articles/9tcClbPn/saturday-pre-orders-space-marines-kill-teams-and-the-great-slaughter/",
+    "url": "https://assets.warhammer-community.com/articles/0f960ca4-665a-4669-bf64-913a951a68d6/mpnfe4qnchbmzngi.jpg",
+    "crop": [
+      123,
+      76,
+      750,
+      756
+    ]
+  },
+  "jump": {
+    "file": "jump.webp",
+    "source": "https://www.warhammer-community.com/en-gb/articles/y3qjzfux/new40k-chaplain-with-jump-pack-revealed/",
+    "url": "https://assets.warhammer-community.com/img/20-04_image1-b99hqxuord.jpg?width=2560&format=webp",
+    "crop": [
+      330,
+      12,
+      626,
+      1056
+    ]
+  },
+  "night": {
+    "file": "night.jpg",
+    "source": "https://www.warhammer-community.com/en-gb/articles/v0ohrzf9/saturday-pre-orders-reclaim-the-500-worlds-of-ultramar-with-captain-titus/",
+    "url": "https://assets.warhammer-community.com/sundaypreview-jan04-40k-necnightbringer-ugsisgyhba.jpg",
+    "crop": [
+      60,
+      12,
+      822,
+      1194
+    ]
+  },
+  "guard": {
+    "file": "guard.webp",
+    "source": "https://www.warhammer-community.com/en-gb/articles/vUJHzBD6/blood-angels-reveals-angelic-visions-descend-to-rout-the-enemies-of-baal/",
+    "url": "https://assets.warhammer-community.com/img/2iikvhffctmuhkqc.png?width=2560&format=webp",
+    "crop": [
+      290,
+      66,
+      550,
+      922
+    ]
+  },
+  "gold": {
+    "file": "gold.webp",
+    "source": "https://www.warhammer-community.com/en-gb/articles/vUJHzBD6/blood-angels-reveals-angelic-visions-descend-to-rout-the-enemies-of-baal/",
+    "url": "https://assets.warhammer-community.com/img/5tiydtcidvrpgtcr.png?width=2560&format=webp",
+    "crop": [
+      280,
+      12,
+      480,
+      970
+    ]
+  },
+  "bike": {
+    "file": "bike.jpg",
+    "source": "https://www.warhammer-community.com/en-gb/articles/c4icjvyy/sunday-preview-space-marines-drop-in-from-orbit/",
+    "url": "https://assets.warhammer-community.com/articles/0-2026/september/wc07-09/sundaypreview-sep13-40k_02-outriders-ptht0fqol8.jpg",
+    "crop": [
+      38,
+      566,
+      546,
+      426
+    ]
+  },
+  "chaplain": {
+    "file": "chaplain.webp",
+    "source": "https://www.warhammer-community.com/en-gb/articles/sipva676/chaplains-through-the-ages/",
+    "url": "https://assets.warhammer-community.com/img/40k_chaplainretrospective-apr24-image6-zit5pw5ftx.jpg?width=2560&format=webp",
+    "crop": [
+      468,
+      437,
+      471,
+      495
+    ]
+  },
+  "immortal": {
+    "file": "immortal.webp",
+    "source": "https://www.warhammer-community.com/en-gb/articles/qlu1xaks/saturday-pre-orders-get-sneaking-and-smashing-with-the-new-kill-team-expansion/",
+    "url": "https://assets.warhammer-community.com/img/pre-orders-dec07-kt-image13-hierotekcircle-hma5jzq8vc.jpg?width=2560&format=webp",
+    "crop": [
+      690,
+      144,
+      218,
+      246
+    ]
+  },
+  "ophydian": {
+    "file": "ophydian.jpg",
+    "source": "https://www.warhammer-community.com/en-gb/articles/v0ohrzf9/saturday-pre-orders-reclaim-the-500-worlds-of-ultramar-with-captain-titus/",
+    "url": "https://assets.warhammer-community.com/sundaypreview-jan04-40k-necbattalion-fdyg2uji5o.jpg",
+    "crop": [
+      64,
+      40,
+      202,
+      272
+    ]
+  },
+  "vets": {
+    "file": "vets.webp",
+    "source": "https://www.warhammer-community.com/en-gb/articles/c4icjvyy/sunday-preview-space-marines-drop-in-from-orbit/",
+    "url": "https://assets.warhammer-community.com/img/articles/0-2026/september/wc07-09/sundaypreview-sep13-40k_03a-vanguardvets-jdp4ylmptw.jpg?width=2560&format=webp",
+    "crop": [
+      426,
+      444,
+      300,
+      524
+    ]
+  },
+  "nekrosor": {
+    "file": "nekrosor.jpg",
+    "source": "https://www.warhammer-community.com/en-gb/articles/v0ohrzf9/saturday-pre-orders-reclaim-the-500-worlds-of-ultramar-with-captain-titus/",
+    "url": "https://assets.warhammer-community.com/sundaypreview-jan04-40k-necammentar-i7xtsbv8fq.jpg",
+    "crop": [
+      66,
+      36,
+      840,
+      948
+    ]
+  },
+  "speeder": {
+    "file": "speeder.webp",
+    "source": "https://www.warhammer-community.com/en-gb/articles/c4icjvyy/sunday-preview-space-marines-drop-in-from-orbit/",
+    "url": "https://assets.warhammer-community.com/img/articles/0-2026/september/wc07-09/sundaypreview-sep13-40k_08-landspeeder-3n6zs8pspy.jpg?width=2560&format=webp",
+    "crop": [
+      30,
+      38,
+      890,
+      960
+    ]
+  },
+  "ruins": {
+    "file": "ruins.webp",
+    "source": "https://www.warhammer-community.com/en-gb/articles/ivigo0zm/the-ctan-shard-of-the-nightbringer-rises-from-its-tomb/",
+    "url": "https://assets.warhammer-community.com/img/image3_wide-1755192577-zcos4eyjzr.jpg?width=2560&format=webp",
+    "crop": null
+  },
+  "tomb": {
+    "file": "tomb.webp",
+    "source": "https://www.warhammer-community.com/en-gb/articles/numknigp/warhammer-40000-faction-focus-necrons/",
+    "url": "https://assets.warhammer-community.com/img/40k_necronsfaction-may29-image3_wide-gcihxpdoed.jpg?width=2560&format=webp",
+    "crop": null
+  },
+  "captain": {
+    "file": "captain.webp",
+    "source": "https://www.warhammer-community.com/en-gb/articles/sL9FSIEc/sunday-preview-hark-the-sons-of-sanguinius/",
+    "url": "https://assets.warhammer-community.com/img/sundaypreview-sep29-40k_05-bacaptain.jpg?width=2560&format=webp",
+    "crop": [
+      108,
+      80,
+      744,
+      656
+    ]
+  }
+}
