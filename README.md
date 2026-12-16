@@ -6,6 +6,8 @@ Download [the five-minute MP4](review/Replay.mp4) or clone the repo and open [th
 
 [Draft 1 notes](draft1/NOTES.md) record the scoring checks, map alignment, visual decisions, assumptions and things to check in the next edit.
 
+**Draft 2 terrain** — Use [Andrew’s terrain artwork](references/layout-c-terrain.png) as the board background. It already matches the overhead orientation. Use the [Layout C diagram](references/layout-c.png) to check the six objective positions.
+
 The [stream](https://www.youtube.com/watch?v=OsyarzuMzEA), [John's list](https://pastebin.com/hc5RXvmD), [Andrew's list](https://pastebin.com/v3nM41vb) and the [end card](https://www.youtube.com/watch?v=OsyarzuMzEA&t=12988s) inform the reconstruction. Layout C is rotated clockwise to match the overhead. Markers represent selected groups. Positions, paths and event timing are interpretive. The final moves from 04:32 are projected. The scores include 10 starting points per player. The supplied Dawn of War IV Blood Ravens screenshot provides illustrative red portrait cards.
 
 ## Rebuild on Windows
