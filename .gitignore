@@ -10,6 +10,10 @@ __pycache__/
 /cut02/The-Empty-Corner-Review.zip
 !cut03/review/Review-720p.mp4
 /cut03/The-Empty-Corner-Cut03-Review.zip
+!cut04/review/Review-720p.mp4
+!cut04/review/Narrator-Comparison.mp4
+!cut04/shots/*.mp4
+/cut04/Blood-Angels-vs-Necrons-Cut04-Review.zip
 *.webm
 /incoming/
 /analysis/

@@ -1,5 +1,11 @@
 # Battle Reports
 
+## Blood Angels vs Necrons · review cut 04
+
+[Open the review player](cut04/review/Review.html) locally or [watch the 720p film](cut04/review/Review-720p.mp4). The 8:40 cut opens on the two armies. It adds four live dice-camera moments, ten command decisions, 19 unit lines and John’s animated subscribe banner.
+
+Switch between **Female** and **Male** under the video. Use **Dice** for the table reactions, **Armies** to find all 23 portraits, or **Vox & CP** for unit dialogue and tactical calls. The [production notes](cut04/README.md) include source timestamps, both full lists, the sound design and rebuild instructions. The [next-report workflow](docs/next-report.md) records the lessons to carry forward.
+
 ## The Empty Corner · review cut 03
 
 [Review the film](cut03/review/Review.html) locally or play the [720p video](cut03/review/Review-720p.mp4). Choose **Vox & CP** to audition the 11 unit lines and see four command decisions. At 01:09 check the Invader ATV tucked inside the upper-right ruin on John's home objective. At 00:30 the original painted Blood Angels bikes appear in the army introduction.
