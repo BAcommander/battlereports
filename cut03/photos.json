@@ -1,0 +1,153 @@
+{
+  "term": {
+    "file": "photos/term.jpg",
+    "crop": [
+      114,
+      12,
+      325,
+      400
+    ],
+    "source": "https://bolterandchainsword.com/gallery/image/204700-blood-angels-terminator-assault-squad/",
+    "url": "https://bolterandchainsword.com/uploads/gallery/album_838/gallery_22439_838_162459.jpg"
+  },
+  "dread": {
+    "file": "photos/dread.jpg",
+    "crop": null,
+    "source": "https://www.etsy.com/listing/4425446830/beautifully-painted-blood-angels",
+    "url": "https://i.etsystatic.com/60253947/r/il/0da915/7562038195/il_1080xN.7562038195_lqa5.jpg"
+  },
+  "jump": {
+    "file": "../cut02/assets/photos/jump.webp",
+    "source": "https://www.warhammer-community.com/en-gb/articles/y3qjzfux/new40k-chaplain-with-jump-pack-revealed/",
+    "url": "https://assets.warhammer-community.com/img/20-04_image1-b99hqxuord.jpg?width=2560&format=webp",
+    "crop": [
+      330,
+      12,
+      626,
+      1056
+    ]
+  },
+  "night": {
+    "file": "../cut02/assets/photos/night.jpg",
+    "source": "https://www.warhammer-community.com/en-gb/articles/v0ohrzf9/saturday-pre-orders-reclaim-the-500-worlds-of-ultramar-with-captain-titus/",
+    "url": "https://assets.warhammer-community.com/sundaypreview-jan04-40k-necnightbringer-ugsisgyhba.jpg",
+    "crop": [
+      60,
+      12,
+      822,
+      1194
+    ]
+  },
+  "guard": {
+    "file": "../cut02/assets/photos/guard.webp",
+    "source": "https://www.warhammer-community.com/en-gb/articles/vUJHzBD6/blood-angels-reveals-angelic-visions-descend-to-rout-the-enemies-of-baal/",
+    "url": "https://assets.warhammer-community.com/img/2iikvhffctmuhkqc.png?width=2560&format=webp",
+    "crop": [
+      290,
+      66,
+      550,
+      922
+    ]
+  },
+  "bike": {
+    "file": "photos/bike.jpg",
+    "crop": null,
+    "source": "https://www.ebay.com/itm/303787015720",
+    "url": "https://i.ebayimg.com/images/g/TiUAAOSwp91fNvk6/s-l1600.jpg"
+  },
+  "chaplain": {
+    "file": "photos/chaplain.jpg",
+    "crop": [
+      815,
+      1040,
+      1440,
+      1130
+    ],
+    "source": "https://forge.miniwargaming.com/products/warhammer-40-000-blood-angels-painted-primaris-fast-attack-force",
+    "url": "https://forge.miniwargaming.com/cdn/shop/files/20260910_122252.jpg?v=1789060053"
+  },
+  "immortal": {
+    "file": "../cut02/assets/photos/immortal.webp",
+    "source": "https://www.warhammer-community.com/en-gb/articles/qlu1xaks/saturday-pre-orders-get-sneaking-and-smashing-with-the-new-kill-team-expansion/",
+    "url": "https://assets.warhammer-community.com/img/pre-orders-dec07-kt-image13-hierotekcircle-hma5jzq8vc.jpg?width=2560&format=webp",
+    "crop": [
+      690,
+      144,
+      218,
+      246
+    ]
+  },
+  "ophydian": {
+    "file": "../cut02/assets/photos/ophydian.jpg",
+    "source": "https://www.warhammer-community.com/en-gb/articles/v0ohrzf9/saturday-pre-orders-reclaim-the-500-worlds-of-ultramar-with-captain-titus/",
+    "url": "https://assets.warhammer-community.com/sundaypreview-jan04-40k-necbattalion-fdyg2uji5o.jpg",
+    "crop": [
+      64,
+      40,
+      202,
+      272
+    ]
+  },
+  "vets": {
+    "file": "photos/vets.jpg",
+    "crop": [
+      188,
+      62,
+      270,
+      308
+    ],
+    "source": "https://cadia122.blogspot.com/2011/02/vanguard-veterans-finally-finished.html",
+    "url": "https://1.bp.blogspot.com/_3b-CDl_uY-I/TUw8yGjiXFI/AAAAAAAAASA/5hl6ICSSjlc/s1600/Blood%2BAngel%2BVanguard%2BVeteran%2B9.JPG"
+  },
+  "nekrosor": {
+    "file": "../cut02/assets/photos/nekrosor.jpg",
+    "source": "https://www.warhammer-community.com/en-gb/articles/v0ohrzf9/saturday-pre-orders-reclaim-the-500-worlds-of-ultramar-with-captain-titus/",
+    "url": "https://assets.warhammer-community.com/sundaypreview-jan04-40k-necammentar-i7xtsbv8fq.jpg",
+    "crop": [
+      66,
+      36,
+      840,
+      948
+    ]
+  },
+  "speeder": {
+    "file": "photos/speeder.jpg",
+    "crop": null,
+    "source": "https://www.ebay.co.uk/itm/306218967449",
+    "url": "https://i.ebayimg.com/images/g/EqIAAOSwR1Fn7pVg/s-l960.jpg"
+  },
+  "ruins": {
+    "file": "../cut02/assets/photos/ruins.webp",
+    "source": "https://www.warhammer-community.com/en-gb/articles/ivigo0zm/the-ctan-shard-of-the-nightbringer-rises-from-its-tomb/",
+    "url": "https://assets.warhammer-community.com/img/image3_wide-1755192577-zcos4eyjzr.jpg?width=2560&format=webp",
+    "crop": null
+  },
+  "tomb": {
+    "file": "../cut02/assets/photos/tomb.webp",
+    "source": "https://www.warhammer-community.com/en-gb/articles/numknigp/warhammer-40000-faction-focus-necrons/",
+    "url": "https://assets.warhammer-community.com/img/40k_necronsfaction-may29-image3_wide-gcihxpdoed.jpg?width=2560&format=webp",
+    "crop": null
+  },
+  "captain": {
+    "file": "../cut02/assets/photos/captain.webp",
+    "source": "https://www.warhammer-community.com/en-gb/articles/sL9FSIEc/sunday-preview-hark-the-sons-of-sanguinius/",
+    "url": "https://assets.warhammer-community.com/img/sundaypreview-sep29-40k_05-bacaptain.jpg?width=2560&format=webp",
+    "crop": [
+      108,
+      80,
+      744,
+      656
+    ]
+  },
+  "atv": {
+    "file": "photos/atv.jpg",
+    "crop": [
+      1100,
+      985,
+      825,
+      965
+    ],
+    "source": "https://forge.miniwargaming.com/products/warhammer-40-000-blood-angels-painted-primaris-fast-attack-force",
+    "url": "https://forge.miniwargaming.com/cdn/shop/files/20260910_122256.jpg?v=1789060053"
+  }
+}

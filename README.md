@@ -1,5 +1,11 @@
 # Battle Reports
 
+## The Empty Corner · review cut 03
+
+[Review the film](cut03/review/Review.html) locally or play the [720p video](cut03/review/Review-720p.mp4). Choose **Vox & CP** to audition the 11 unit lines and see four command decisions. At 01:09 check the Invader ATV tucked inside the upper-right ruin on John's home objective. At 00:30 the original painted Blood Angels bikes appear in the army introduction.
+
+The [Cut 03 notes](cut03/README.md) cover the new performance, local Dawn of War 4 mix, photographic credits, corrected positions and review checklist. The [next-report workflow](docs/next-report.md) records the lessons to carry forward. Cuts 01 and 02 remain available below.
+
 ## The Empty Corner · review cut 02
 
 [Open the review player](cut02/review/Review.html) locally or [watch the 720p film](cut02/review/Review-720p.mp4). The 6:55 cut adds an introduction, two army spotlights, a five-minute battle, three lessons and a closing invitation. The player has 34 scenes, 13 battlefield checkpoints, frame stepping, links to the original report and downloadable notes.
