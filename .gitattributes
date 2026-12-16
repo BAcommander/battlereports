@@ -1,0 +1,4 @@
+*.mp4 binary
+*.png binary
+*.wav binary
+*.srt text eol=crlf

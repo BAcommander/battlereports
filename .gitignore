@@ -1,0 +1,9 @@
+.venv/
+work/
+review/*
+!review/Review.html
+!review/Replay.srt
+__pycache__/
+*.mp4
+!review/Replay.mp4
+*.webm

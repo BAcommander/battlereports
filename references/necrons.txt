@@ -1,0 +1,116 @@
+Cryptek v1 (2000 points)
+
+Necrons
+Cryptek Conclave and Hand of the Dynasty (3 Detachment Points)
+Take and Hold
+Strike Force (2000 points)
+
+Attached Units
+Attached Unit 1
+
+Royal Warden (50 points)
+• Attached as: Leader (Character)
+  • 1x Close combat weapon
+    1x Relic gauss blaster
+
+Plasmancer (60 points)
+• Attached as: Support (Character)
+  • 1x Plasmic lance
+
+Immortals (135 points)
+• Attached as: Bodyguard (Battleline)
+  • 10x Immortal
+    • 10x Close combat weapon
+      10x Gauss blaster
+    • Enhancement: Tools of Dominion (Upgrade)
+
+Attached Unit 2
+
+Royal Warden (50 points)
+• Attached as: Leader (Character)
+  • 1x Close combat weapon
+    1x Relic gauss blaster
+
+Plasmancer (60 points)
+• Attached as: Support (Character)
+  • 1x Plasmic lance
+
+Immortals (135 points)
+• Attached as: Bodyguard (Battleline)
+  • 10x Immortal
+    • 10x Close combat weapon
+      10x Gauss blaster
+    • Enhancement: Tools of Dominion (Upgrade)
+
+Attached Unit 3
+
+Royal Warden (50 points)
+• Attached as: Leader (Character)
+  • 1x Close combat weapon
+    1x Relic gauss blaster
+
+Plasmancer (60 points)
+• Attached as: Support (Character)
+  • 1x Plasmic lance
+
+Immortals (135 points)
+• Attached as: Bodyguard (Battleline)
+  • 10x Immortal
+    • 10x Close combat weapon
+      10x Gauss blaster
+    • Enhancement: Tools of Dominion (Upgrade)
+
+
+CHARACTERS
+
+Catacomb Command Barge (120 points)
+  • Warlord
+  • 1x Gauss cannon
+    1x Overlord’s blade
+    1x Resurrection Orb
+
+C’tan Shard of the Nightbringer (360 points)
+  • 1x Gaze of death
+    1x Scythe of the Nightbringer
+
+Illuminor Szeras (175 points)
+  • 1x Eldritch Lance
+    1x Impaling legs
+
+Nekrosor Ammentar (195 points)
+  • 1x Blade tail and whip coils
+    1x Enmitic disintegrators
+    1x Nullstone Field Generator (Aura)
+    1x Unmaker Gauntlet
+
+
+OTHER DATASHEETS
+
+Canoptek Reanimator (75 points)
+  • 2x Atomiser beam
+    1x Reanimator’s claws
+
+Canoptek Tomb Crawlers (60 points)
+  • 2x Canoptek Tomb Crawlers
+    • 2x Claws
+      2x Twin gauss reaper
+
+Canoptek Tomb Crawlers (60 points)
+  • 2x Canoptek Tomb Crawlers
+    • 2x Claws
+      2x Twin gauss reaper
+
+Canoptek Tomb Crawlers (60 points)
+  • 2x Canoptek Tomb Crawlers
+    • 2x Claws
+      2x Twin gauss reaper
+
+Ophydian Destroyers (80 points)
+  • 3x Ophydian Destroyer
+    • 3x Ophydian hyperphase weapons
+
+Ophydian Destroyers (80 points)
+  • 3x Ophydian Destroyer
+    • 3x Ophydian hyperphase weapons
+
+Exported with App Version: v2.9.0 (154), Data Version: v1008
