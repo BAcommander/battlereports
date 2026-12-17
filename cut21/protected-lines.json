@@ -1,0 +1,105 @@
+{
+  "breach": [
+    "One gap in the Blood Angels’ defences.",
+    "A god of death slips through."
+  ],
+  "bikes": [
+    "Six Sanguinary Guard take to the skies.",
+    "Two Outrider squads. Two mounted Chaplains."
+  ],
+  "revive": [
+    "Leave one Immortal standing, and the Reanimator can revive the unit.",
+    "The Nightbringer waits in reserve."
+  ],
+  "home": [
+    "The Invader ATV guards the Blood Angels’ home objective, tucked behind the wall."
+  ],
+  "corner": [
+    "The wall hides the ATV."
+  ],
+  "target": [
+    "The ATV is their charge target, eight point one inches away."
+  ],
+  "hammers": [
+    "Five Assault Terminators with thunder hammers, led by a Chaplain."
+  ],
+  "range": [
+    "Twelve point one inches from the Nightbringer.",
+    "Just beyond maximum charge range."
+  ],
+  "gamble": [
+    "They need two nine-inch charges."
+  ],
+  "strike": [
+    "A gamble that pays off. Four wounds off the ATV!"
+  ],
+  "cost": [
+    "Blood Angels spend one command point to intervene!"
+  ],
+  "score": [
+    "A solid turn two puts Andrew on thirty-four points."
+  ],
+  "go": [
+    "John’s second turn is a go turn. Assault Doctrine!",
+    "The Sanguinary Guard race eighteen inches towards Andrew’s home."
+  ],
+  "shard": [
+    "Sixteen wounds. John spends a command point for Sustained Hits on the Thunderstrike."
+  ],
+  "shoot": [
+    "The Thunderstrike strips seven wounds. Nine left.",
+    "Overcharged plasma takes one more.",
+    "Vanguard Veterans charge alongside the remaining Terminators and their Chaplain."
+  ],
+  "guard": [
+    "The Sanguinary Guard need a charge. Six inches maximum."
+  ],
+  "thirst": [
+    "Thirsty for blood, the Guard surge forward.",
+    "They sweep Andrew’s home objective clean."
+  ],
+  "behind": [
+    "Two kills on Andrew’s turn. No Purge points.",
+    "John’s still well behind. A lot to do this turn."
+  ],
+  "centre": [
+    "The Vanguard Veterans jump to engage the Immortals in the centre."
+  ],
+  "loss": [
+    "Overwatch! Twenty shots. Four hits.",
+    "One Vanguard Veteran falls."
+  ],
+  "thirteen": [
+    "Thirteen dead Necrons.",
+    "Just the Plasmancer survives, on one wound.",
+    "Twenty-nine points. John leads by two!"
+  ],
+  "melta": [
+    "The ATV fires Overwatch."
+  ],
+  "second": [
+    "John’s second pack of Outriders races down the left."
+  ],
+  "three": [
+    "John holds the left flank, the central ruins…",
+    "and Andrew’s home objective."
+  ],
+  "cap": [
+    "That caps his primary, even if the last Destroyer survives."
+  ],
+  "screen": [
+    "Tucking the ATV so deep into cover left a gap in John’s deployment zone."
+  ],
+  "move": [
+    "Move the ATV a little further out."
+  ],
+  "ride": [
+    "[OUTRIDER]  The Angels of Death ride to war!"
+  ],
+  "wake": [
+    "[IMMORTAL]  Your Immortals awake."
+  ],
+  "armour": [
+    "[IMMORTAL]  Their armour means nothing."
+  ]
+}

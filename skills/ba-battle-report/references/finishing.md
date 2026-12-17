@@ -1,6 +1,14 @@
-# Production lessons from Cuts 12–20
+# Production lessons from Cuts 12–21
 
 Use these decisions for future games. The times, armies, score and audio readings are specific to this example. Match the user's runtime and preserve previous versions.
+
+## Cut 21 review
+
+- Preserve approved dialogue and requested unit radio as part of the edit. Compare the rendered timeline to the protected wording before publishing a new draft. Learn from corrections without importing another game's events.
+- Use two or three short profile cards only when the stats clarify a choice. Check the actual army list and edition against 39k.pro. Include equipped wargear, record the source and show starting wounds separately from current wounds. For the shooting sequence, listen for the running total after saves, modifiers and ignored damage. Link each change to its roll.
+- Show the verified deployment shape beneath the models in overhead orientation. Label any inferred boundary. Check all held objectives before making a kill a condition for scoring. In this game the third held objective is the Necron home, so the Destroyer can survive.
+- John wants Dawn of War music throughout. The orchestral tracks in the Cut 21 archive are superseded as a production choice. Use supplied Dawn of War tracks, check the credits and duck under dialogue. Check the opening, score transitions and final tail for stray music from earlier mixes. Leave gaps unscored when the source is missing.
+- Audition short acronyms in context in both voices. For these Kokoro blends, unpunctuated ATV worked. Check encoded peaks separately for the master, alternate, proxy and sample.
 
 ## Edit a decision around the players
 
@@ -19,7 +27,7 @@ Try the last turn **muted at phone size**. The viewer should be able to point to
 | --- | --- |
 | 07:49 · Two flanks | Hold the full board. Connect each unit to its own card and show the drop zone before a reserve arrival. Distinguish points available from points banked. Here the two five-point awards take John from 79 to 84 to 89. The amount still needed falls from 11 to 6 to 1. |
 | 08:08 · A possible tie | Keep the live 89–85 in place. Show Andrew's four pending points and the possible 89–89 separately. Count a pending award only on confirmation. |
-| 08:15 · Three objectives | Give map markers and ledger rows matching numbers. Hold conditional control in a distinct colour with its condition written out. Three objectives offer twelve, but the primary cap allows six. Show the calculation before posting the award. |
+| 08:15 · Three objectives | Give map markers and ledger rows matching numbers. Cut 21 corrects the third marker to the Necron home objective at 08:28. No kill is needed. Three objectives offer twelve, but the primary cap allows six. Show the calculation before posting the award. |
 | 08:25 · The final count | Apply the opponent's last four, then reveal the victory and margin. Check the round-by-round table against the end card. |
 | 08:46 · Two alternatives | Use one camera for the actual screen, suggested screen and proposed landing. Restore the original positions between separate hypotheses. Reveal the threat, response and supporting fire in spoken order. Keep the actual position identifiable. |
 | 09:18 · Why it mattered | Revisit both bike squads in sequence, with a source jump for each. Compare their different jobs. Credit the two scoring units for ten points in a six-point win. Avoid a second introduction to the same unit. End on a concrete tactical question, then let the final line finish over the painted army. |

@@ -1,6 +1,8 @@
 # Preparing the next BA Commander report
 
-For the current production, start with the [Cut 20 handoff](../PLAN.md) and [complete scene plan](../cut20/PLAN.md). See [Cuts 18–20](../skills/ba-battle-report/references/finishing.md#show-the-finish-on-the-board) for endgame scoring, audio overlap and chapter checks. See the [Cut 15–17 lessons](../skills/ba-battle-report/references/finishing.md#edit-a-decision-around-the-players) for using real table exchanges, tactical pauses, strength graphics and a post-game discussion. This guide covers decisions worth carrying into a different game.
+For the current production, start with the [Cut 21 music plan](../cut21/DOW-MUSIC-PLAN.md) and [complete scene plan](../cut21/PLAN.md). See [Cuts 18–20](../skills/ba-battle-report/references/finishing.md#show-the-finish-on-the-board) for endgame scoring, audio overlap and chapter checks. See the [Cut 15–17 lessons](../skills/ba-battle-report/references/finishing.md#edit-a-decision-around-the-players) for using real table exchanges, tactical pauses, strength graphics and a post-game discussion. This guide covers decisions worth carrying into a different game.
+
+John wants supplied Dawn of War music only. Leave gaps unscored if the tracks are unavailable. Keep earlier homemade cues and stock substitutes out of every part of the film, including transitions and the closing credits.
 
 ## Capture the game
 

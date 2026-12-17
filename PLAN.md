@@ -1,5 +1,13 @@
 # Battle report handoff
 
+**Next task, currently paused — [Revision 21 with Dawn of War music](cut21/DOW-MUSIC-PLAN.md).** Keep the 9:59 picture edit and protected dialogue. John wants Dawn of War music only. Start with the supplied library check in the plan.
+
+[Current Cut 21 player](cut21/review/Review.html) · [Timed script](cut21/PLAN.md) · [Feedback and checks](cut21/README.md) · [Protected wording](cut21/protected-lines.json)
+
+Cut 21 corrects the older conditional objective below. John holds Andrew's home objective and reaches the primary cap even if the last Destroyer survives.
+
+## Cut 20 archive
+
 **Cut 20 is ready for review.** [Player](cut20/review/Review.html) · [One-minute comparison](cut20/review/Highlights.mp4) · [Script](cut20/PLAN.md) · [Checks and rebuild](cut20/README.md)
 
 The three passes below are complete. All preserve the 9:49 clock. The projected finish begins at 07:49. The screen and landing alternatives begin at 08:46. Use the review player's source links for the individual table excerpts.
