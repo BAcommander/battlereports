@@ -28,7 +28,9 @@ class ReviewTests(unittest.TestCase):
         self.edit = dict(
             id=key, cut="cut01", title="Test", notice="Approximate routes", duration=6,
             scenes=[dict(sec=0, heading="Board", stream=9600)],
-            sources=[dict(sec=1, end=2, heading="Tray", stream=9999)],
+            sources=[dict(sec=1, end=2, heading="Tray", stream=9999),
+                     dict(sec=2.75, end=3, heading="Question", stream=5847.8),
+                     dict(sec=3.125, end=3.875, heading="Reply", stream=5853.48)],
             lines=[[0, 1, "Test"]],
         )
 
@@ -56,7 +58,7 @@ class ReviewTests(unittest.TestCase):
             review.verify(self.game, self.edit)
 
     def test_inserts(self):
-        for start, end, stream in [(1.5, 3, 1), (3, 3, 1), (3, 7, 1), (3, 4, 12000)]:
+        for start, end, stream in [(3.75, 4, 1), (4, 4, 1), (4, 7, 1), (4, 5, 12000)]:
             with self.subTest(start=start, end=end, stream=stream), self.assertRaises(ValueError):
                 second = dict(sec=start, end=end, stream=stream, heading="Next")
                 review.verify(self.game, {**self.edit, "sources": self.edit["sources"] + [second]})
@@ -86,7 +88,8 @@ const document={createElement:element,getElementById:id=>ui[id]??=element()}
 function Option(){}
 """
             check = """
-for(const [t,name,source] of [[.99,'Board',9600],[1,'Tray',9999],[2,'Board',9600]]){
+for(const [t,name,source] of [[.99,'Board',9600],[1,'Tray',9999],[2,'Board',9600],
+    [2.75,'Question',5847],[3,'Board',9600],[3.125,'Reply',5853],[3.875,'Board',9600]]){
  ui.player.currentTime=t
  ui.player.onseeked()
  assert.equal(ui.scene.textContent,name)

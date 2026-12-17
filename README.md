@@ -4,7 +4,13 @@
 
 Paste a YouTube battle report link into Codex in this checkout. The [BA Commander skill](skills/ba-battle-report/SKILL.md) uses a new folder per video, checks the footage against the lists and scorecard, and guides the edit through to an offline review package. For an explicit invocation, use `$ba-battle-report` followed by the URL.
 
-The [production workflow](skills/ba-battle-report/references/production.md) covers the renderer and evidence checks. The [data guide](skills/ba-battle-report/references/data.md) describes the reusable player. The intake helper needs yt-dlp for YouTube and FFmpeg for stills. Editing and rendering still require a Codex session. Follow the [Cut 14 production lessons](skills/ba-battle-report/references/finishing.md) for animation, scoring and final media checks. Run `python tools/test_battle_review.py` with Node and FFmpeg available to check scoring order, timed source links, portable packaging and media validation offline.
+The [production workflow](skills/ba-battle-report/references/production.md) covers the renderer and evidence checks. The [data guide](skills/ba-battle-report/references/data.md) describes the reusable player. The intake helper needs yt-dlp for YouTube and FFmpeg for stills. Editing and rendering still require a Codex session. Follow the [Cut 17 production lessons](skills/ba-battle-report/references/finishing.md) for animation, scoring and final media checks. Run `python tools/test_battle_review.py` with Node and FFmpeg available to check scoring order, timed source links, portable packaging and media validation offline.
+
+## Blood Angels vs Necrons · review cut 17
+
+[Open Cut 17](cut17/review/Review.html) · [Compare Cuts 14 and 17 in one minute](cut17/review/Highlights.mp4) · [Watch at 720p](cut17/review/Review-720p.mp4) · [Review guide](cut17/README.md) · [Timed script](cut17/PLAN.md)
+
+The 9:49 edit adds four tactical pauses and three conversations from the stream. [Cut 15](cut15/README.md) revises the story and [Cut 16](cut16/README.md) adds the map annotations and strength displays.
 
 ## Blood Angels vs Necrons · review cut 14
 

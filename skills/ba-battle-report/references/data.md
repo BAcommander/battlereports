@@ -36,6 +36,8 @@ Scenes start at zero, advance strictly and use `sec` for film time and `stream` 
 
 Use optional `sources` for cutaways whose evidence differs from the surrounding scene. For example, `[{"sec":7,"end":9.5,"stream":411,"heading":"The charge roll"}]` overrides the heading and stream link for playback and note capture from 7 seconds until just before 9.5 seconds. Order inserts by film time without overlaps. The player returns to the current scene automatically. Test both boundaries after retiming.
 
+For a conversation edited from separate takes, give each excerpt its own source interval. For example, within a scene starting at 192 seconds, a take starting at offset 0.14 and lasting 1.68 seconds has `sec=192.14` and `end=193.82`. Keep the exact original `stream=5847.8` in the data. The YouTube link starts at 5847 seconds so the first word is audible. Check the gap before the reply and the first frame of the reply in both the display and exported notes.
+
 When inserting time, split any interrupted scene and create a new entry with its own source. The resumed scene begins after the insert. Preserve the old source times and map film times from the same original clock for both narrator versions. See [timeline guidance](finishing.md#protect-the-timeline).
 
 Place output media in the cut's `review` subfolder. Use `Review-720p.mp4` as the portable copy. Optional file names are `Highlights.mp4` (linked in the footer and included in the ZIP), `Master.mp4`, `Poster.jpg`, `Male-narration.m4a` (complete alternative mix, same start and length) and `Portraits.png` (one horizontal strip of square tiles with a zero-based `idx` per roster item). Omit unavailable options. Keep the film and notes at 24 fps for this template.

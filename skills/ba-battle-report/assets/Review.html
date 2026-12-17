@@ -53,7 +53,7 @@ const el=id=>document.getElementById(id),v=el('player'),list=el('list'),notes=el
 const pad=n=>String(n).padStart(2,'0'),fmt=t=>pad(Math.floor(t/60))+':'+pad(Math.floor(t)%60)
 const frame=()=>Math.min({{LAST}},Math.floor(v.currentTime*24+.001)),stamp=()=>fmt(frame()/24)+':'+pad(frame()%24)
 const time=t=>new Date(t*1000).toISOString().slice(11,19)
-const url=t=>'https://www.youtube.com/watch?v={{ID}}&t='+t+'s'
+const url=t=>'https://www.youtube.com/watch?v={{ID}}&t='+Math.floor(t)+'s'
 const other=el('alternate')
 let mode='scenes',last=-2,external=false,priorMute=false
 function align(force=false){
