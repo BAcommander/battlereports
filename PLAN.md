@@ -1,6 +1,8 @@
 # Battle report handoff
 
-**Cut 08 is the current review edit.** [Open the player](cut08/review/Review.html) · [Watch the one-minute reel](cut08/review/Highlights.mp4) · [Read the 42-scene script](cut08/PLAN.md) · [Review the 17 notes](cut08/feedback.txt) · [Rebuild the film](cut08/README.md#rebuild-on-windows)
+**Cut 11 is ready for review.** [Open the player](cut11/review/Review.html) · [Compare Cut 08 and Cut 11](cut11/review/Highlights.mp4) · [Read the 42-scene script](cut11/PLAN.md) · [Check scoring and decisions](cut09/evidence.md) · [Rebuild the film](cut11/README.md#rebuild-on-windows)
+
+The original [Cut 08 player](cut08/review/Review.html) and [17 notes](cut08/feedback.txt) remain available. The [Cut 11 production record](cut11/README.md) lists the changes, checks and limits.
 
 ## Pick up Cut 08 on another PC
 
@@ -8,9 +10,9 @@ Open the local player after pulling. The 8:59 film, alternate voice, poster, cap
 
 The [Cut 08 notes](cut08/README.md) explain the 07:35 projected objectives, the 07:41 scorecard and the 08:46 return to the table. The [production guide](docs/next-report.md#lessons-from-cut-08) covers future games. Prior instructions below refer to the earlier edits and their original clocks.
 
-## Proposed independent passes after Cut 08
+## Independent passes after Cut 08
 
-Use the [Cut 08 script](cut08/PLAN.md) as the baseline. Keep the current 8:59 running time, overhead orientation, both voices and the 95–89 result. These are proposed passes. Save comparison clips for each and make one combined review cut after the three passes.
+The three passes below used the [Cut 08 script](cut08/PLAN.md) as the baseline. [Cut 09](cut09/README.md) covers accuracy, [Cut 10](cut10/README.md) covers pictures and [Cut 11](cut11/README.md) combines those passes with the mix and final checks. They preserve the 8:59 running time, overhead orientation, both voices and the 95–89 result.
 
 ### 1. Make the score follow the game
 

@@ -6,6 +6,12 @@ Paste a YouTube battle report link into Codex in this checkout. The [BA Commande
 
 The [production workflow](skills/ba-battle-report/references/production.md) covers the renderer and evidence checks. The [data guide](skills/ba-battle-report/references/data.md) describes the reusable player. The intake helper needs yt-dlp for YouTube and FFmpeg for stills. Editing and rendering still require a Codex session.
 
+## Blood Angels vs Necrons · review cut 11
+
+[Review Cut 11](cut11/review/Review.html) · [Compare Cuts 08 and 11 in one minute](cut11/review/Highlights.mp4) · [Watch at 720p](cut11/review/Review-720p.mp4) · [Read the changes](cut11/README.md) · [Check the evidence](cut09/evidence.md)
+
+The 8:59 combined cut follows three passes on scoring, pictures and sound. Use **Review a moment** for the charges, four table rolls, end-of-turn score changes and the projected finish.
+
 ## Blood Angels vs Necrons · review cut 08
 
 [Open the local player](cut08/review/Review.html) · [One-minute highlights](cut08/review/Highlights.mp4) · [Watch at 720p](cut08/review/Review-720p.mp4) · [Timed script](cut08/PLAN.md) · [Edit notes and rebuild](cut08/README.md)
