@@ -1,12 +1,18 @@
 # Battle report handoff
 
+**Cut 20 is ready for review.** [Player](cut20/review/Review.html) · [One-minute comparison](cut20/review/Highlights.mp4) · [Script](cut20/PLAN.md) · [Checks and rebuild](cut20/README.md)
+
+The three passes below are complete. All preserve the 9:49 clock. The projected finish begins at 07:49. The screen and landing alternatives begin at 08:46. Use the review player's source links for the individual table excerpts.
+
+## Cut 17 archive
+
 **Cut 17 is ready for review.** [Open the player](cut17/review/Review.html) · [Compare Cuts 14 and 17](cut17/review/Highlights.mp4) · [Read the 52-scene script](cut17/PLAN.md) · [Check scoring and decisions](cut09/evidence.md) · [Rebuild the review package](cut17/README.md#after-a-fresh-pull)
 
 The [Cut 17 guide](cut17/README.md) uses the 9:49 clock. The [story edit](cut15/README.md) and [tactical graphics](cut16/README.md) share that clock. For any notes on a previous film, use that version's player and script.
 
-## Proposed passes after Cut 17
+## Original brief after Cut 17
 
-These are proposals. Times refer to Cut 17. Keep the next version under ten minutes and retain both narrator choices.
+Times refer to Cut 17. Keep the next version under ten minutes and retain both narrator choices.
 
 1. **Cut 18 · Let the decisions land.** At 03:12 let the live interrupt answer carry the decision. Use the resumed narration to explain its cost and show the three casualties. At 07:49 introduce the two routes once. At 09:18 replace the repeated reminder with the payoff of ten points in a six-point win. Put the time saved into the overlapping speech at 09:11 and the last objective count. Listen through each join in both voices.
 2. **Cut 19 · Show the winning calculation on the board.** From 07:49 keep distinct identifiers on the bikes and Inceptors until their cards score. At 08:08 show the four pending points separately. Link the three projected objectives to the twelve available points and the six remaining under the cap. Leave home conditional on removing the Destroyer. Reveal 95–89 only on the call. Test at phone size with audio muted.

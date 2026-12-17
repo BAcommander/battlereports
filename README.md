@@ -6,6 +6,12 @@ Paste a YouTube battle report link into Codex in this checkout. The [BA Commande
 
 The [production workflow](skills/ba-battle-report/references/production.md) covers the renderer and evidence checks. The [data guide](skills/ba-battle-report/references/data.md) describes the reusable player. The intake helper needs yt-dlp for YouTube and FFmpeg for stills. Editing and rendering still require a Codex session. Follow the [Cut 17 production lessons](skills/ba-battle-report/references/finishing.md) for animation, scoring and final media checks. Run `python tools/test_battle_review.py` with Node and FFmpeg available to check scoring order, timed source links, portable packaging and media validation offline.
 
+## Blood Angels vs Necrons · review cut 20
+
+[Open Cut 20](cut20/review/Review.html) · [Compare Cuts 17 and 20 in one minute](cut20/review/Highlights.mp4) · [Watch at 720p](cut20/review/Review-720p.mp4) · [Review guide](cut20/README.md) · [Timed script](cut20/PLAN.md)
+
+The 9:49 cut follows the final scoring on the map and compares the two landing choices during the players’ discussion. [Cut 18](cut18/README.md) revises commentary and [Cut 19](cut19/README.md) rebuilds battlefield graphics.
+
 ## Blood Angels vs Necrons · review cut 17
 
 [Open Cut 17](cut17/review/Review.html) · [Compare Cuts 14 and 17 in one minute](cut17/review/Highlights.mp4) · [Watch at 720p](cut17/review/Review-720p.mp4) · [Review guide](cut17/README.md) · [Timed script](cut17/PLAN.md)
