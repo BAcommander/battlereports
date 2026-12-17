@@ -92,8 +92,11 @@ function build(m){
  }
  sync()
 }
+function sceneAt(t){
+ return edit.sources?.find(r=>r.sec<=t&&t<r.end)||edit.scenes.findLast(r=>r.sec<=t)||edit.scenes[0]
+}
 function sync(){
- const t=v.currentTime,scene=edit.scenes.findLast(r=>r.sec<=t)||edit.scenes[0]
+ const t=v.currentTime,scene=sceneAt(t)
  el('clock').textContent=stamp()
  el('chapters').value=edit.chapters.findLast(c=>c[0]<=t)[0]
  el('scene').textContent=scene.heading
@@ -122,7 +125,7 @@ function save(){try{localStorage.setItem(key,notes.value);el('status').textConte
 notes.oninput=save
 el('note').onclick=()=>{
  v.pause()
- const s=edit.scenes.findLast(r=>r.sec<=v.currentTime)
+ const s=sceneAt(v.currentTime)
  notes.value+=(notes.value?'\n':'')+stamp()+'  '+s.heading+'  [source '+time(s.stream)+']  — '
  notes.focus();notes.setSelectionRange(notes.value.length,notes.value.length);notes.scrollTop=notes.scrollHeight;save()
 }

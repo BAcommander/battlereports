@@ -113,7 +113,7 @@ def main():
     if not game.exists():
         write(game, {"id":key, "url":url, "source_duration":duration, "title":info.get("title"),
                      "players":[], "mission":None, "first_player":None, "orientation":None,
-                     "units":[], "events":[], "scores":[], "final":None, "unresolved":[]})
+                     "units":[], "events":[], "scores":[], "score_checks":[], "final":None, "unresolved":[]})
     available = [lang for source in ("subtitles", "automatic_captions")
                  for lang in (info.get(source) or {}) if re.fullmatch("en(?:-[a-zA-Z]+)?",lang)]
     def find_caps():

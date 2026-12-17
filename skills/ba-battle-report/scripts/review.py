@@ -20,6 +20,10 @@ def number(n):
     return type(n) in (float, int) and math.isfinite(n)
 
 
+def points(pair):
+    return isinstance(pair, list) and len(pair) == 2 and all(type(n) is int for n in pair)
+
+
 def verify(game, edit):
     key = video_id(game["url"])
     require(game["id"] == key == edit["id"], "Mismatched game or edit")
@@ -41,14 +45,23 @@ def verify(game, edit):
     previous = 0
     for row in game["scores"]:
         source(row["source_s"])
-        require(row["reason"].strip() and all(type(n) is int for n in row["delta"])
-                and len(row["delta"]) == 2, "Identify both deltas and the reason")
+        require(row["reason"].strip() and points(row["delta"]) and points(row["total"]),
+                "Identify both deltas, totals and the reason")
         score = [a+b for a,b in zip(score,row["delta"])]
         require(score == row["total"], f"Score mismatch at {row['source_s']}s, expected {score}")
         require(number(row["film_s"]) and previous <= row["film_s"] < duration, "Scoring order")
         previous = row["film_s"]
+    # Equal awards can be reversed without changing a single running total.
+    remaining = iter(game["scores"])
+    for check in game.get("score_checks", []):
+        source(check["source_s"])
+        reason, total = check["reason"], check["total"]
+        require(reason.strip() and points(total), "Invalid score checkpoint")
+        require(any(row["reason"] == reason and row["total"] == total for row in remaining),
+                f"Missing or out-of-order award at {check['source_s']}s: {reason} to {total}")
     if game.get("final") is not None:
-        require(game["scores"] and score == game["final"], "Ledger disagrees with end card")
+        require(game["scores"] and points(game["final"]) and score == game["final"],
+                "Ledger disagrees with end card")
     else:
         require(game.get("unresolved"), "Log the unconfirmed score")
         print("Unconfirmed score. Disclose uncertainty on screen.")
@@ -63,6 +76,13 @@ def verify(game, edit):
             if field != "moments":
                 source(item["stream"])
             previous = t
+    previous = 0
+    for item in edit.setdefault("sources", []):
+        start, end = item["sec"], item["end"]
+        require(number(start) and number(end) and previous <= start < end <= duration
+                and item["heading"].strip(), "Invalid or overlapping source insert")
+        source(item["stream"])
+        previous = end
     edit.setdefault("chapters", [[s["sec"],s["heading"]] for s in edit["scenes"]])
     require(edit["chapters"] and edit["chapters"][0][0] == 0, "Chapter zero missing")
     previous = -1
@@ -86,8 +106,10 @@ def build(game, edit, out, pack):
     out.mkdir(exist_ok=True,parents=True)
     page = (Path(__file__).resolve().parents[1]/"assets"/"Review.html").read_text(encoding="utf8")
     files = ["Review.html","review-data.js","Captions.srt","Review-720p.mp4"]
-    optional = ["Poster.jpg","Male-narration.m4a","Portraits.png"]
+    optional = ["Poster.jpg","Male-narration.m4a","Portraits.png","Highlights.mp4"]
     files.extend(n for n in optional if (out/n).is_file())
+    if "Highlights.mp4" in files:
+        page = page.replace("</footer>", ' · <a href="Highlights.mp4">Highlights</a></footer>')
     edit["alternate"] = "Male-narration.m4a" in files
     edit["portraits"] = "Portraits.png" in files
     if not edit["alternate"]:

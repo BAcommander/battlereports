@@ -4,13 +4,13 @@
 
 Paste a YouTube battle report link into Codex in this checkout. The [BA Commander skill](skills/ba-battle-report/SKILL.md) uses a new folder per video, checks the footage against the lists and scorecard, and guides the edit through to an offline review package. For an explicit invocation, use `$ba-battle-report` followed by the URL.
 
-The [production workflow](skills/ba-battle-report/references/production.md) covers the renderer and evidence checks. The [data guide](skills/ba-battle-report/references/data.md) describes the reusable player. The intake helper needs yt-dlp for YouTube and FFmpeg for stills. Editing and rendering still require a Codex session.
+The [production workflow](skills/ba-battle-report/references/production.md) covers the renderer and evidence checks. The [data guide](skills/ba-battle-report/references/data.md) describes the reusable player. The intake helper needs yt-dlp for YouTube and FFmpeg for stills. Editing and rendering still require a Codex session. Run `python tools/test_battle_review.py` with Node available to check scoring order, timed source links and portable packaging offline.
 
 ## Blood Angels vs Necrons · review cut 11
 
 [Review Cut 11](cut11/review/Review.html) · [Compare Cuts 08 and 11 in one minute](cut11/review/Highlights.mp4) · [Watch at 720p](cut11/review/Review-720p.mp4) · [Read the changes](cut11/README.md) · [Check the evidence](cut09/evidence.md)
 
-The 8:59 combined cut follows three passes on scoring, pictures and sound. Use **Review a moment** for the charges, four table rolls, end-of-turn score changes and the projected finish.
+The 8:59 combined cut follows three passes on [scoring](cut09/README.md), [picture](cut10/README.md) and [sound and delivery](cut11/README.md). Each cut includes its 720p review film. The 1080p masters and rebuildable review ZIPs stay local. Use **Review a moment** for the charges, four table rolls, end-of-turn score changes and the projected finish.
 
 ## Blood Angels vs Necrons · review cut 08
 

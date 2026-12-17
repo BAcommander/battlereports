@@ -1,0 +1,86 @@
+"""Offline regression checks for the new-game skill. Run with Python and Node."""
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+import unittest
+from zipfile import ZipFile
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "skills/ba-battle-report/scripts"))
+import review
+
+
+class ReviewTests(unittest.TestCase):
+    def setUp(self):
+        key = "OsyarzuMzEA"
+        self.game = dict(
+            id=key, url="https://youtu.be/" + key, source_duration=12000,
+            players=["John", "Andrew"], units=[], events=[], final=[58, 71],
+            scores=[
+                dict(source_s=9600, film_s=0, reason="Prior score", delta=[58, 61], total=[58, 61]),
+                dict(source_s=10520, film_s=2, reason="Two cards", delta=[0, 5], total=[58, 66]),
+                dict(source_s=10520, film_s=4, reason="Forward Position", delta=[0, 5], total=[58, 71]),
+            ],
+            score_checks=[dict(source_s=10520, reason="Forward Position", total=[58, 71])],
+        )
+        self.edit = dict(
+            id=key, cut="cut01", title="Test", notice="Approximate routes", duration=6,
+            scenes=[dict(sec=0, heading="Board", stream=9600)],
+            sources=[dict(sec=1, end=2, heading="Tray", stream=9999)],
+            lines=[[0, 1, "Test"]],
+        )
+
+    def test_swapped_awards(self):
+        review.verify(self.game, self.edit)
+        a, b = self.game["scores"][1:]
+        a["reason"], b["reason"] = b["reason"], a["reason"]
+        with self.assertRaisesRegex(ValueError, "Forward Position"):
+            review.verify(self.game, self.edit)
+
+    def test_inserts(self):
+        for start, end, stream in [(1.5, 3, 1), (3, 3, 1), (3, 7, 1), (3, 4, 12000)]:
+            with self.subTest(start=start, end=end, stream=stream), self.assertRaises(ValueError):
+                second = dict(sec=start, end=end, stream=stream, heading="Next")
+                review.verify(self.game, {**self.edit, "sources": self.edit["sources"] + [second]})
+
+    def test_portable_player(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "review"
+            out.mkdir()
+            for media in ("Master.mp4", "Review-720p.mp4", "Highlights.mp4"):
+                (out / media).write_bytes(b"fixture")
+            review.build(self.game, self.edit, out, True)
+            with ZipFile(next(out.parent.glob("*.zip"))) as bundle:
+                page = bundle.read("Review.html").decode()
+                self.assertNotIn("Master.mp4", page)
+                self.assertIn("Highlights.mp4", bundle.namelist())
+                self.assertIn('href="Highlights.mp4"', page)
+                data = bundle.read("review-data.js").decode()
+            controller = page.split("<script>")[1].split("</script>")[0]
+            mock = """
+const assert = require("node:assert/strict"), ui = {}
+function element(){
+ return {currentTime:0,children:[],previousElementSibling:{},classList:{toggle(){}},
+   querySelectorAll(){return [{}]},add(){},append(){},setAttribute(){},pause(){},
+   addEventListener(){},replaceChildren(){},focus(){},setSelectionRange(){}}
+}
+const document={createElement:element,getElementById:id=>ui[id]??=element()}
+function Option(){}
+"""
+            check = """
+for(const [t,name,source] of [[.99,'Board',9600],[1,'Tray',9999],[2,'Board',9600]]){
+ ui.player.currentTime=t
+ ui.player.onseeked()
+ assert.equal(ui.scene.textContent,name)
+ assert.ok(ui.source.href.endsWith('&t='+source+'s'))
+ ui.notes.value=''
+ ui.note.onclick()
+ assert.ok(ui.notes.value.includes(name+'  [source '+time(source)+']'))
+}
+"""
+            subprocess.run(["node", "-"], input=mock + data + controller + check,
+                           encoding="utf8", check=True)
+
+
+if __name__ == "__main__":
+    unittest.main()

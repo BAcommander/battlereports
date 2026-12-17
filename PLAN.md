@@ -4,11 +4,19 @@
 
 The original [Cut 08 player](cut08/review/Review.html) and [17 notes](cut08/feedback.txt) remain available. The [Cut 11 production record](cut11/README.md) lists the changes, checks and limits.
 
-## Pick up Cut 08 on another PC
+## Pick up Cut 11 on another PC
 
-Open the local player after pulling. The 8:59 film, alternate voice, poster, captions and model cards work offline at 720p. Export notes before switching machines. The player prefers the 1080p master if present. To recreate the portable ZIP, run `python cut08/review.py --pack`. With FFmpeg on PATH, verify it with `python cut08/check.py --decode --pack`. Keep the older cuts because the renderer imports their tracks and assets.
+After pulling, open [the local player](cut11/review/Review.html). The 8:59 film, alternate voice, comparison, poster, captions and model cards work offline at 720p. Export notes before switching machines. The player prefers the 1080p master if present. Keep earlier cuts because the renderer imports their tracks and assets.
 
-The [Cut 08 notes](cut08/README.md) explain the 07:35 projected objectives, the 07:41 scorecard and the 08:46 return to the table. The [production guide](docs/next-report.md#lessons-from-cut-08) covers future games. Prior instructions below refer to the earlier edits and their original clocks.
+To recreate and verify the portable ZIP, use a PowerShell session at the repository root with FFmpeg on PATH.
+
+```powershell
+$env:BA_PASS='11'
+python cut09/review.py --pack
+python cut09/check.py --decode --pack
+```
+
+See [the production guide](docs/next-report.md#lessons-from-cuts-0911) for future games and [the Cut 08 notes](cut08/README.md) for the previous review version. The three briefs below describe the work commissioned against Cut 08 and use its clock.
 
 ## Independent passes after Cut 08
 
