@@ -43,6 +43,18 @@ class ReviewTests(unittest.TestCase):
                             "sine=frequency=440:sample_rate=48000:duration=1",
                             "-c:v", "libx264", "-c:a", "aac", str(clip)], check=True)
             check_media.check(clip, 24, 1)
+            metadata = Path(tmp) / "chapters.txt"
+            metadata.write_text(";FFMETADATA1\n[CHAPTER]\nTIMEBASE=1/1000\nSTART=0\nEND=750\ntitle=Setup\n"
+                                "[CHAPTER]\nTIMEBASE=1/1000\nSTART=750\nEND=1000\ntitle=Award\n")
+            marked = Path(tmp) / "marked.mp4"
+            subprocess.run(["ffmpeg", "-v", "error", "-i", str(clip), "-i", str(metadata),
+                            "-map_chapters", "1", "-c", "copy", str(marked)], check=True)
+            chapters = [[0, "Setup"], [.75, "Award"]]
+            check_media.check(marked, 24, chapters=chapters)
+            with self.assertRaisesRegex(ValueError, "expected 2 chapters"):
+                check_media.check(clip, 24, chapters=chapters)
+            with self.assertRaisesRegex(ValueError, "chapter 1"):
+                check_media.check(marked, 24, chapters=[[0, "Setup"], [.5, "Award"]])
             with self.assertRaisesRegex(ValueError, "decoded 24 frames"):
                 check_media.check(clip, 48)
             with self.assertRaisesRegex(ValueError, "expected 2 audio tracks"):

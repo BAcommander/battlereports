@@ -1,6 +1,6 @@
 # Preparing the next BA Commander report
 
-For the current production, start with the [Cut 17 handoff](../PLAN.md) and [complete scene plan](../cut17/PLAN.md). See the [Cut 15–17 lessons](../skills/ba-battle-report/references/finishing.md#edit-a-decision-around-the-players) for using real table exchanges, tactical pauses, strength graphics and a post-game discussion. This guide covers decisions worth carrying into a different game.
+For the current production, start with the [Cut 20 handoff](../PLAN.md) and [complete scene plan](../cut20/PLAN.md). See [Cuts 18–20](../skills/ba-battle-report/references/finishing.md#show-the-finish-on-the-board) for endgame scoring, audio overlap and chapter checks. See the [Cut 15–17 lessons](../skills/ba-battle-report/references/finishing.md#edit-a-decision-around-the-players) for using real table exchanges, tactical pauses, strength graphics and a post-game discussion. This guide covers decisions worth carrying into a different game.
 
 ## Capture the game
 

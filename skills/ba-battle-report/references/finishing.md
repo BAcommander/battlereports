@@ -1,4 +1,4 @@
-# Production lessons from Cuts 12–17
+# Production lessons from Cuts 12–20
 
 Use these decisions for future games. The times, armies, score and audio readings are specific to this example. Match the user's runtime and preserve previous versions.
 
@@ -10,6 +10,27 @@ Use these decisions for future games. The times, armies, score and audio reading
 - **Distinguish similar squads.** Carry stable IDs and flank names through narrative, counters and combat. At 04:07 the restored Immortals in the centre are distinct from those attacked on the left. The first bike squad faces the firing line. The second later scores. Show only confirmed quantities, name whether a count means models, wounds or damage and distinguish attached leaders. Change pips on the frame the models disappear together. Avoid covering the radio, CP card or tray.
 - **Reconcile the call with the previous frame.** Count an award once. Before the 05:32.75 break the visible total already includes three points for Purge. Hold 45–56 through the players' confirmation, then add five each for Assassination and Plunder to reach 55–56. Check the first resumed frame as well as the breakdown. An opponent's turn can change eligibility even when a unit dies.
 - **Separate the debrief from the replay.** Introduce a quiet scoring unit early, then compare its actual contribution with the winning margin. Here two cards scored ten points in a six-point win. At 08:54 two players discuss a different landing. Use their actual words, keep the observed location visible, mark the hypothetical position and distinguish suggested movement from supporting fire. Do not claim a different winner. Finish with a question specific to the game and leave room after the final words over real models.
+
+## Show the finish on the board
+
+Try the last turn **muted at phone size**. The viewer should be able to point to who scored, where, how many points changed hands and what still has to happen. Keep the scoreboard, map and spoken result on the same award event. These times refer to the 9:49 Cut 20.
+
+| Example | Reusable direction |
+| --- | --- |
+| 07:49 · Two flanks | Hold the full board. Connect each unit to its own card and show the drop zone before a reserve arrival. Distinguish points available from points banked. Here the two five-point awards take John from 79 to 84 to 89. The amount still needed falls from 11 to 6 to 1. |
+| 08:08 · A possible tie | Keep the live 89–85 in place. Show Andrew's four pending points and the possible 89–89 separately. Count a pending award only on confirmation. |
+| 08:15 · Three objectives | Give map markers and ledger rows matching numbers. Hold conditional control in a distinct colour with its condition written out. Three objectives offer twelve, but the primary cap allows six. Show the calculation before posting the award. |
+| 08:25 · The final count | Apply the opponent's last four, then reveal the victory and margin. Check the round-by-round table against the end card. |
+| 08:46 · Two alternatives | Use one camera for the actual screen, suggested screen and proposed landing. Restore the original positions between separate hypotheses. Reveal the threat, response and supporting fire in spoken order. Keep the actual position identifiable. |
+| 09:18 · Why it mattered | Revisit both bike squads in sequence, with a source jump for each. Compare their different jobs. Credit the two scoring units for ten points in a six-point win. Avoid a second introduction to the same unit. End on a concrete tactical question, then let the final line finish over the painted army. |
+
+## Revise commentary and pictures together
+
+- Let a clear table decision stand. Spend the next sentence on its cost and consequence. At 03:12 the players agree to interrupt. At 03:18 the commentary explains the two CP and how five waiting Veterans become two. At 04:07 it connects the surviving Immortals to the danger for the bikes.
+- Keep a stable number on each duplicate squad’s map label. Keep attached leaders out of bodyguard counts. Derive the display from verified model visibility at the same board time as the picture, including simultaneous removals. Compare both sides of a casualty, close-up and flank switch. Do not infer losses from an obstructed marker.
+- For an edit that fits the old duration, keep the clock and replace only affected windows. Rebuild the new narrator over the same clean backing and preserve real calls inside split scenes. Reuse verified encoded segments for unchanged shots. Redraw changed map shots from native positions and vector artwork. If replacing only captions, protect the progress strip and align overlay coordinates to the video’s chroma grid.
+- For overlapping speech on one microphone, use separate caption lines and avoid guessing speaker identities. A modest pitch-preserving slowdown can help if there is room. Cut 20 used 0.91× on one excerpt. Divide local offsets by playback speed, then add the new start. Update the source override end, captions and associated map cues together. Check the last word, the gap before narration resumes and both mixes. Keep the shared recording intact.
+- Use a short recurring musical phrase for a score and its later explanation. Pull the bed down around player voices, allow a beat before a decisive impact and listen for clipping and masked consonants in the encoded result.
 
 ## Give the viewer a tactical question
 
@@ -44,14 +65,16 @@ Use the skill's `scripts/check_media.py` with FFmpeg on PATH. Give it the frame 
 ```powershell
 $check='skills/ba-battle-report/scripts/check_media.py'
 python $check work/cut12/new0.mp4 --frames 144 --tracks 0
-python $check cut17/review/Review-720p.mp4 --frames 14136 --tracks 1
-python $check cut17/review/Male-narration.m4a --frames 14136 --tracks 1 --audio-only
+python $check cut20/review/Review-720p.mp4 --frames 14136 --tracks 1
+python $check cut20/review/Male-narration.m4a --frames 14136 --tracks 1 --audio-only
 ```
 
-For a new game, substitute `--edit reports/VIDEO_ID/cut01/edit.json` for `--frames` when checking the complete film. Supply the actual planned track count for each deliverable.
+For a new game, substitute `--edit reports/VIDEO_ID/cut01/edit.json` for `--frames` when checking the complete film. Supply the actual planned track count for each deliverable. With an explicit `chapters` list the check compares every chapter start and end in the encoded video against the edit, including the final duration. Use it on the master and review film. Verify titles separately. For the legacy film run `python cut18/check20.py 20 --review-only` after pulling.
+
+Cut 17's Purge chapter was 750 ms early despite correct captions and duration. Cut 20 writes `round(seconds * 1000)` with a 1/1000 time base. At 24 fps the corrected 332.750 seconds is frame 7986, displayed as 05:32:18. Test actual seeking and note stamps at a fractional boundary, including the previous frame.
 
 1. Wait for the encoders. Check every segment against its expected length before assembly. A still-open MP4 once caused FFmpeg to end the concatenation early and return success. Decode the complete assembled video and verify the expected frame count before making proxies.
 2. Mix dry speech and separate music, radio, table and effects tracks where possible. Let real voices finish, cut stray syllables and leave space before a major hit. Reuse older backing only within the same match and disclose any residual material.
 3. Check stereo and mono. Measure each encoded audio track independently, including the portable alternate. A clean PCM peak can overshoot after AAC compression. Locate transients, soften only the offending window with short ramps, re-encode from PCM and check again. Aim for about 1 dB of true-peak headroom. Rebuild every dependent comparison and package after a fix.
-4. Test the actual local player and a separate ZIP extraction in a fresh browser profile. Seek to live and inserted scenes, switch voices during playback, step both ways, capture and export a note, reload it and check narrow-screen overflow. Confirm the portable version plays without a master. Adapt `cut15/browser17.cjs` to the game's own times, labels and source links.
+4. Test the actual local player and a separate ZIP extraction in a fresh browser profile. Seek to live and inserted scenes, switch voices during playback, step both ways, capture and export a note, reload it and check narrow-screen overflow. Confirm the portable version plays without a master. Adapt `cut18/browser20.cjs` to the game's own times, labels and source links. Only create test notes in a disposable profile. When opening the film for the user, leave the visible player ready for feedback with their existing notes preserved.
 5. For an authorised push, confirm the index contains all intended review copies. Rebuild from an isolated index export. Keep local masters, downloads and generated ZIPs out of Git according to the project's convention. For a requested share link, verify access and size on the remote MP4. A raw GitHub URL may download the film. Never send it to someone else unless asked to do so.

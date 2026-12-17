@@ -19,7 +19,25 @@ def run(media, args):
     return progress, result.stderr
 
 
-def check(media, frames, tracks=None, audio_only=False):
+def check_chapters(media, header, chapters, frames):
+    """Check the input metadata only. FFmpeg may repeat it for the output."""
+    intervals = re.findall(r"Chapter #0:\d+: start ([\d.]+), end ([\d.]+)",
+                           header.split("Stream mapping:")[0])
+    if not chapters or len(intervals) != len(chapters):
+        raise ValueError(f"{media}: expected {len(chapters)} chapters, found {len(intervals)}")
+    edges = [round(start * 1000) for start, _ in chapters] + [round(frames * 1000 / 24)]
+    if edges[0] != 0 or any(a >= b for a, b in zip(edges, edges[1:])):
+        raise ValueError(f"{media}: invalid planned chapter boundaries")
+    for idx, (start, end) in enumerate(intervals):
+        expected = edges[idx:idx+2]
+        actual = [round(float(t) * 1000) for t in (start, end)]
+        if actual != expected:
+            raise ValueError(f"{media}: chapter {idx+1} ({chapters[idx][1]}) "
+                             f"covers {actual} ms, expected {expected} ms")
+    print(f"{media}: {len(chapters)} chapter intervals match the edit")
+
+
+def check(media, frames, tracks=None, audio_only=False, chapters=None):
     if frames <= 0 or (tracks is not None and tracks < 0) or (audio_only and tracks == 0):
         raise ValueError("Invalid frame or audio track count")
     if not audio_only:
@@ -32,6 +50,8 @@ def check(media, frames, tracks=None, audio_only=False):
         if abs(int(progress["out_time_us"]) / 1e6 - frames / 24) > 1 / 24:
             raise ValueError(f"{media}: video clock disagrees with frame count")
         print(f"{media}: {frames} frames at 24 fps")
+        if chapters is not None:
+            check_chapters(media, log, chapters, frames)
     if tracks is None and not audio_only:
         return
     # Measure tracks separately so a long mix cannot hide a truncated one.
@@ -65,9 +85,12 @@ if __name__ == "__main__":
     parser.add_argument("--audio-only", action="store_true", help="Check a standalone alternate mix")
     args = parser.parse_args()
     expected = args.frames
+    chapters = None
     if args.edit:
-        target = json.loads(args.edit.read_text(encoding="utf8"))["duration"] * 24
+        edit = json.loads(args.edit.read_text(encoding="utf8"))
+        target = edit["duration"] * 24
+        chapters = edit.get("chapters")
         expected = round(target)
         if abs(target - expected) > .00001:
             parser.error("Duration must end on a 24 fps frame")
-    check(args.media, expected, args.tracks, args.audio_only)
+    check(args.media, expected, args.tracks, args.audio_only, chapters)
