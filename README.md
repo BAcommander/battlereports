@@ -1,5 +1,11 @@
 # Battle Reports
 
+## Blood Angels vs Necrons · review cut 05
+
+[Open the review player](cut05/review/Review.html) or [play the 720p film](cut05/review/Review-720p.mp4). Choose **Review a moment** to jump to the new 12-second arrival at 01:40, the Ballistus, the Thunderstrike or any of the four rolls. This cut keeps the 8:40 runtime, both voices, all 23 portraits and John's banner.
+
+The dice now play at their original pixel size in the 1080p master. The [Cut 05 notes](cut05/README.md) cover the tray footage, map effects, 20 unit lines and the rebuild. See the [next-report workflow](docs/next-report.md) for capture tips.
+
 ## Blood Angels vs Necrons · review cut 04
 
 [Open the review player](cut04/review/Review.html) locally or [watch the 720p film](cut04/review/Review-720p.mp4). The 8:40 cut opens on the two armies. It adds four live dice-camera moments, ten command decisions, 19 unit lines and John’s animated subscribe banner.

@@ -4,6 +4,20 @@
 
 Keep the original report link or file, both army lists including attachments, mission, deployment, starting points, end card and any corrections from the players. Note who plays first. A clean overhead at deployment, after each player turn and after any important reserve arrival or casualty makes the reconstruction much easier. Keep the same orientation. Record both the spoken result and what the camera actually shows if the players talk through the end.
 
+### Dice coverage
+
+Record the tray camera separately at full resolution if possible. Keep a steady overhead angle, lock focus on the pips, diffuse the lights and use contrasting dice. Roll near the centre and leave the dice untouched for a beat after the call. Record a shared clap or other sync cue with the commentary.
+
+When the broadcast inset is all that survives, measure its pixel dimensions in the highest-quality source. In Cut 04 the 320 × 176 crop filled 860 × 473 pixels. In Cut 05 the tray measures 492 × 270 in the 1080p stream and occupies that same area in the master. Check the master at 100% as well as the review copy on a phone.
+
+Hold the clearest real frame for the count, keep the table microphones, then bring in the confirmed total as type. Avoid inferring individual pips from a blurred image. Distinguish successive rolls on the same card and wait for the players to call each result. Keep the source timestamp and any skipped discussion in the edit notes.
+
+### Map effects and reserve arrivals
+
+Draw movement from the history of each visible model. Break trails at teleports or changes of identity. Anchor wrecks to the last sighting, place smoke below live models and keep labels, captions and scores steady. Use faction colours to clarify a fight for an objective, leaving uncertain control in brass. Confirm scoring from the players and scorecard.
+
+For a major reserve arrival, plan the music dip, ground effect, push towards the landing point, portrait hit and return to the map together. Keep the voice reply clear of the narrator. Time short effects against the final audio clock, especially when the reconstruction slows for a dice insert. Review the transitions on both voice tracks.
+
 ## Build the map
 
 1. Extract [Andrew's tools](../references/Replay-map-tools.zip) and open **Map-layout.html**. The default is the corrected layout from Blood Angels vs Necrons. Compare **Original footage** with **Current ruins** using opacity. The supplied layout has 36 wall segments and eight tower bases.
