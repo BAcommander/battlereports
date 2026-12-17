@@ -1,6 +1,12 @@
 # Battle report handoff
 
-**Cut 11 is ready for review.** [Open the player](cut11/review/Review.html) · [Compare Cut 08 and Cut 11](cut11/review/Highlights.mp4) · [Read the 42-scene script](cut11/PLAN.md) · [Check scoring and decisions](cut09/evidence.md) · [Rebuild the film](cut11/README.md#rebuild-on-windows)
+**Cut 14 is ready for review.** [Open the player](cut14/review/Review.html) · [Compare Cuts 11 and 14](cut14/review/Highlights.mp4) · [Read the 47-scene script](cut14/PLAN.md) · [Check scoring and decisions](cut09/evidence.md) · [Rebuild the films](cut12/README.md#build-all-three-versions)
+
+Use the [Cut 14 review guide](cut14/README.md) for the 9:32 edit. The [story](cut12/README.md) and [animation](cut13/README.md) passes remain available separately. Earlier notes below use the 8:59 clock.
+
+## Cut 11 archive
+
+[Open the player](cut11/review/Review.html) · [Compare Cut 08 and Cut 11](cut11/review/Highlights.mp4) · [Read the 42-scene script](cut11/PLAN.md) · [Rebuild the film](cut11/README.md#rebuild-on-windows)
 
 The original [Cut 08 player](cut08/review/Review.html) and [17 notes](cut08/feedback.txt) remain available. The [Cut 11 production record](cut11/README.md) lists the changes, checks and limits.
 

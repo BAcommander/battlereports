@@ -6,6 +6,12 @@ Paste a YouTube battle report link into Codex in this checkout. The [BA Commande
 
 The [production workflow](skills/ba-battle-report/references/production.md) covers the renderer and evidence checks. The [data guide](skills/ba-battle-report/references/data.md) describes the reusable player. The intake helper needs yt-dlp for YouTube and FFmpeg for stills. Editing and rendering still require a Codex session. Run `python tools/test_battle_review.py` with Node available to check scoring order, timed source links and portable packaging offline.
 
+## Blood Angels vs Necrons · review cut 14
+
+[Open Cut 14](cut14/review/Review.html) · [Compare Cuts 11 and 14 in one minute](cut14/review/Highlights.mp4) · [Watch at 720p](cut14/review/Review-720p.mp4) · [Review guide](cut14/README.md) · [Timed script](cut14/PLAN.md)
+
+The 9:32 edit adds the [story pass](cut12/README.md), [battlefield animation](cut13/README.md) and [final mix and display changes](cut14/README.md). The local player supports two narrators and timestamped notes.
+
 ## Blood Angels vs Necrons · review cut 11
 
 [Review Cut 11](cut11/review/Review.html) · [Compare Cuts 08 and 11 in one minute](cut11/review/Highlights.mp4) · [Watch at 720p](cut11/review/Review-720p.mp4) · [Read the changes](cut11/README.md) · [Check the evidence](cut09/evidence.md)
