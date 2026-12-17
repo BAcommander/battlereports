@@ -1,5 +1,7 @@
 # Preparing the next BA Commander report
 
+For the current production, start with the [Cut 05 handoff](../PLAN.md) and [complete scene plan](../cut05/PLAN.md). This guide covers decisions worth carrying into a different game.
+
 ## Capture the game
 
 Keep the original report link or file, both army lists including attachments, mission, deployment, starting points, end card and any corrections from the players. Note who plays first. A clean overhead at deployment, after each player turn and after any important reserve arrival or casualty makes the reconstruction much easier. Keep the same orientation. Record both the spoken result and what the camera actually shows if the players talk through the end.
@@ -47,11 +49,11 @@ When commentary, live overlay and scoreboard disagree, log the discrepancy. Chec
 
 ## Shape and review the film
 
-Use the first 20 seconds to pose the question the battle answers. Give each army 20 seconds to introduce its plan and the units that matter later. Keep five minutes for deployment, the decisive actions and the scorecard. Allow 45 seconds for three lessons, each backed by a moment on the board. Close with an invitation to comment and subscribe.
+Use the first 20 seconds to introduce the matchup and mission. Give each army 20 seconds to introduce its plan and the units that matter later. The compact format allows five minutes for deployment, the decisive actions and the scorecard. Cut 05 extends the whole film to 8:40 for close rolls, decisions and consequences. Allow 45 seconds for three lessons, each backed by a moment on the board. Close with an invitation to comment and subscribe.
 
 Use photographs of painted models with recorded sources or simple tactical icons. Keep colours consistent, highlight the relevant base, then show the consequence on the score. Check the framing at phone size. Keep a clean voice take, a separate music and effects mix, editable captions and source links.
 
-For the current game, **Battlefield-positions.html** has Andrew's 13 original stills. Use the arrows or slider, then select a miniature to see its squad. Its replay links expect `Blood-Angels-vs-Necrons-Miniatures-1080p.mp4` beside the HTML. For the extended version use [the new review player](../cut02/review/Review.html). Compare the scene and checkpoint links against the original report, add notes at the relevant frames and download the notes.
+For the current game, **Battlefield-positions.html** has Andrew's 13 original stills. Use the arrows or slider, then select a miniature to see its squad. Its replay links expect `Blood-Angels-vs-Necrons-Miniatures-1080p.mp4` beside the HTML. For the extended version use [the Cut 05 review player](../cut05/review/Review.html). Compare the scene and checkpoint links against the original report, add notes at the relevant frames and download the notes.
 
 ## Lessons from Cut 03
 
@@ -71,6 +73,39 @@ For the current game, **Battlefield-positions.html** has Andrew's 13 original st
 - **Keep the two voices comparable.** Use the same script and sound bed. Align both performances to sentence boundaries. Check for clipped consonants and reserve the entire player reaction. Drop the music before a reveal, give the impact a beat, then return to the exact point on the board. Use distinctive firing and impact sounds sparingly so the listener can tell which side is acting.
 - **Collect the channel assets.** Ask for the latest banner, check any baked-in subscriber number, key it over a clean dark background and leave its original click and bell intact. Keep game WAVs external. Track source and release status separately for the broadcast, portraits, music, voices and branded assets.
 
+## Lessons from Cut 05
+
+### Directing the sequence
+
+- **Keep the viewer oriented.** Establish the route, show a decision, let the audience see or hear its outcome, then update the score. Keep the affected unit's portrait beside the action. A support character can change the result and deserves a card even if attached to a squad.
+- **Protect the surprise everywhere.** The poster, opening frame, chapter list and review player can all spoil the result. Show the current spoken line under the player. Reveal a result on the call, including any second throw. Use the full script for production review only.
+- **Give one event room.** The [reserve sequence](../cut05/PLAN.md#scene-09) takes 12 seconds. From 01:40, spend two seconds falling quiet and dark, two on the rumble and fractures, two pushing towards the actual position, three on the photographic reveal and three back on the board. The music hits at 106.69 seconds, the name at 106.98 and the radio at 109.70. Use that rhythm selectively.
+- **Leave room around an impact.** A label can slide into the gap left by a destroyed model. Reserve space through the explosion and the first smoke frames. Check before, during and after the hit. Keep shake small and confined to the playing surface. Treat smoke, trails, embers, wrecks and reanimation as illustrations. The on-screen effects are drawn in Skia. Dawn of War provides sound.
+- **Respect different clocks.** The broadcast, Andrew's replay, the board animation and the final film have different timings. Use stable model IDs and board coordinates for trails and debris. Use final film seconds for transients, subtitles, VOX and music. A slow board during a live roll should never freeze the flash or stretch the player's voice.
+- **Test a minute before the long render.** The [sample edit](../cut05/sample.py) uses seven selections with short audio and picture fades. After rendering those scenes and mixing the audio, check the first sighting, action, all four dice cards, the return to the board and the last reaction. A full run still needs the score, lessons and banner checked separately.
+
+### Narration and sound
+
+Use short sentences and a brisk, low, controlled read. Let quiet and contrast carry the menace. Keep the original microphones for genuine reactions. The current English Kokoro blends are Lily, Alice and Nicole at 65/23/12 by default, with George, Daniel and Fenrir in the same proportions for the alternate. Both follow the same time slots. Pronunciation needs a listening pass even when the subtitle is correct. “Andrew scores ten more” fixed a mispronounced ending. The synthesis spelling can differ from the written name. Keep the canonical names in the captions.
+
+Record dry narration at 24 kHz, mix stereo at 48 kHz and preserve a third speech-free track. The [mixer](../cut05/mixdown.py) adds a low secondary voice, short room reflections, radio filtering and music ducking. Reserve a complete gap for each VOX line. Match each sound to the acting side and check that the words fit the action. Treat the Dreadnought's “Multiple enemies!” as dramatised dialogue. The [cue sheet](../cut05/audio-cues.csv) lists 21 music placements, seven atmosphere placements, 202 effects and 20 unit lines. Times are film seconds, offset is within the source and an empty effect span plays the clip to its end. Cue gains precede the mixer's adjustments. Table audio, the banner bell and the generated bass swell are separate.
+
+The original extraction on 16 December 2026 reported 27,756 WAVs across 27 source bundles, about 7.4 GB. Most were 48 kHz 16-bit PCM and 378 were 44.1 kHz. Verification was mostly by count and file size. Audition individual clips. Low, Mid and High gameplay music files are intensity layers with differing lengths. Listen before combining or crossfading them. Audio embedded in the 63 cutscene videos was outside the extraction.
+
+| Search location | Use |
+| --- | --- |
+| `Music`, `Atmo`, `Ambience` | Themes and stings, sustained environments and short loops |
+| `VO_Shouts`, `VO`, `VO_Profile` | Unit replies grouped by speaker, campaign dialogue and quotes |
+| `Units`, `UnitEngine`, `Structures`, `DeployDrops` | Movement, mechanical texture, abilities, arrivals and deaths |
+| `Weapons`, `Impacts`, `Destruction` | Distinct source and impact sounds, followed by debris |
+| `UI`, `Stratagems` | Restrained callouts at the decision |
+
+Prefixes are `spm` for Space Marines, `nec` for Necrons, `ork` for Orks, `adm` for Adeptus Mechanicus, `imp` for Imperial and `com` for common. Campaign names use `cXXmYY`. The full library's `HANDOFF.md` records the source build and extraction steps. Preserve `_extracted_files.csv` and the relative paths. The full library also holds `_tools/clips.csv`, `scan_dirs.py`, `index_audio.py`, `extract.py` and `_source_bundles`. The extraction used Python 3.12 and UnityPy 1.25.4. A patch can change bundle names. Re-extraction can overwrite matching WAVs. Use a separate destination for a new version. The [private transfer](../PLAN.md#private-audio-for-a-full-remix) contains the current mix inputs and reduced index only.
+
+### Handing over the next cut
+
+Test the project from tracked files without the production cache. Check every portrait, both voices, timing of dice reveals, number of frames, soundtracks, final totals, source links and ZIP contents. Keep the plan with the commit that changes the timeline. Document any local-only inputs, their expected location and how to replace them. A mobile review copy can hide faults in the master. Compare the encoded tray pixels at their original scale and check at least one frame on either side of every key transition.
+
 ## Copy for a new handoff
 
-> The game is [players, armies, points, mission]. The report is [link or file]. Attached are both lists, the clean overhead, map JSON, marked PNG and final scorecard. The board orientation is [orientation]. The players' corrections, hidden deployments and any agreed moves are [details]. The available model photos and credits are [files or sources]. Build the terrain preview, link each sighting to a source time and track models and scoring separately. Use the extended BA Commander format with accurately painted miniatures, the brisk Cut 03 narrator, a dramatic mix, captioned unit lines and a review player. Call out stratagems and verified CP costs. Flag estimates and unresolved scoring questions.
+> The game is [players, armies, points, mission]. The report is [link or file]. Attached are both lists, the clean overhead, map JSON, marked PNG and final scorecard. The board orientation is [orientation]. The players' corrections, hidden deployments and any agreed moves are [details]. The available model photos, credits, original dice camera, table microphones and channel assets are [files or sources]. Build a terrain preview, link sightings to source times and track models and scoring separately. Use Cut 05 as the reference. Open on both armies without spoilers. Use genuine photographs in the correct faction colours, both brisk narrator options, a dramatic mix, captioned unit lines and a review player. Call out declared stratagems and verified CP costs. Give important rolls space, show the real tray at native scale and wait for the call. Flag estimates and unresolved scoring questions. Save the scene plan, cue sheet and learnings with the edit.

@@ -1,5 +1,7 @@
 # Battle Reports
 
+**[Pick up Cut 05 on another PC](PLAN.md)** · [Full scene plan and script](cut05/PLAN.md) · [Audio cues](cut05/audio-cues.csv) · [Production learnings](docs/next-report.md)
+
 ## Blood Angels vs Necrons · review cut 05
 
 [Open the review player](cut05/review/Review.html) or [play the 720p film](cut05/review/Review-720p.mp4). Choose **Review a moment** to jump to the new 12-second arrival at 01:40, the Ballistus, the Thunderstrike or any of the four rolls. This cut keeps the 8:40 runtime, both voices, all 23 portraits and John's banner.

@@ -1,5 +1,7 @@
 # Blood Angels vs Necrons · Cut 05
 
+[Other PC setup and project status](../PLAN.md) · [42-scene plan with dialogue and source times](PLAN.md) · [All 250 game audio cues](audio-cues.csv) · [Lessons to carry forward](../docs/next-report.md#lessons-from-cut-05)
+
 [Open the review player](review/Review.html) or [watch the 720p review copy](review/Review-720p.mp4). The local files `review/Blood-Angels-vs-Necrons-Cut05.mp4` and `review/Highlights.mp4` are the full 8:40 master and a one-minute detail check at 1920 × 1080 and 24 fps. The master has female and male narration mixes, a third music and effects track and timed English captions. The review player also supports both voices, frame stepping and timecoded notes. Extract the portable review ZIP before opening its HTML file.
 
 ## What to review
@@ -26,6 +28,8 @@ The [Cut 04 source notes](../cut04/README.md) cover both lists, the ten decision
 Red and green objective arcs show the editorial reading of control. Split arcs mark a fight around the point. Brass leaves control unspecified. These cues, flight paths, wrecks, intermediate positions and timing are illustrative. The score comes from the existing reconstruction and scorecard. Review any uncertain decisions against the source links before release. The final agreed moves remain labelled.
 
 ## Rebuild on Windows
+
+The [private audio transfer instructions](../PLAN.md#private-audio-for-a-full-remix) cover the 109 source files used here. A clean export of the tracked dependencies was tested with that subset in a different folder. All three remixed WAVs and nine freshly rendered reference frames matched the production files by SHA-256. The 720p review copy also decoded and passed the portable ZIP checks with no master present.
 
 Use the [Cut 04 dependencies](../cut04/README.md#rebuild) and keep Cuts 02–04 in place. The checked-in replacement takes and four short tray crops are sufficient. The full local mix needs the Dawn of War library and its index under `G:\AI\dow4 sounds` or `DOW4_SOUNDS`. From the repo root run the following commands.
 
