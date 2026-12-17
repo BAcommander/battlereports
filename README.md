@@ -4,7 +4,7 @@
 
 Paste a YouTube battle report link into Codex in this checkout. The [BA Commander skill](skills/ba-battle-report/SKILL.md) uses a new folder per video, checks the footage against the lists and scorecard, and guides the edit through to an offline review package. For an explicit invocation, use `$ba-battle-report` followed by the URL.
 
-The [production workflow](skills/ba-battle-report/references/production.md) covers the renderer and evidence checks. The [data guide](skills/ba-battle-report/references/data.md) describes the reusable player. The intake helper needs yt-dlp for YouTube and FFmpeg for stills. Editing and rendering still require a Codex session. Run `python tools/test_battle_review.py` with Node available to check scoring order, timed source links and portable packaging offline.
+The [production workflow](skills/ba-battle-report/references/production.md) covers the renderer and evidence checks. The [data guide](skills/ba-battle-report/references/data.md) describes the reusable player. The intake helper needs yt-dlp for YouTube and FFmpeg for stills. Editing and rendering still require a Codex session. Follow the [Cut 14 production lessons](skills/ba-battle-report/references/finishing.md) for animation, scoring and final media checks. Run `python tools/test_battle_review.py` with Node and FFmpeg available to check scoring order, timed source links, portable packaging and media validation offline.
 
 ## Blood Angels vs Necrons · review cut 14
 

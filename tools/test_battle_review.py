@@ -1,6 +1,7 @@
 """Offline regression checks for the new-game skill. Run with Python and Node."""
 from pathlib import Path
 import subprocess
+import shutil
 import sys
 import tempfile
 import unittest
@@ -8,6 +9,7 @@ from zipfile import ZipFile
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "skills/ba-battle-report/scripts"))
 import review
+import check_media
 
 
 class ReviewTests(unittest.TestCase):
@@ -29,6 +31,22 @@ class ReviewTests(unittest.TestCase):
             sources=[dict(sec=1, end=2, heading="Tray", stream=9999)],
             lines=[[0, 1, "Test"]],
         )
+
+    @unittest.skipUnless(shutil.which("ffmpeg"), "Requires FFmpeg on PATH")
+    def test_media_delivery(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            clip = Path(tmp) / "sample.mp4"
+            subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i",
+                            "color=black:s=64x36:r=24:d=1", "-f", "lavfi", "-i",
+                            "sine=frequency=440:sample_rate=48000:duration=1",
+                            "-c:v", "libx264", "-c:a", "aac", str(clip)], check=True)
+            check_media.check(clip, 24, 1)
+            with self.assertRaisesRegex(ValueError, "decoded 24 frames"):
+                check_media.check(clip, 48)
+            with self.assertRaisesRegex(ValueError, "expected 2 audio tracks"):
+                check_media.check(clip, 24, 2)
+            with self.assertRaisesRegex(ValueError, "audio 0 lasts"):
+                check_media.check(clip, 48, 1, audio_only=True)
 
     def test_swapped_awards(self):
         review.verify(self.game, self.edit)

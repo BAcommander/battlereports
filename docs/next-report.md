@@ -1,6 +1,6 @@
 # Preparing the next BA Commander report
 
-For the current production, start with the [Cut 11 handoff](../PLAN.md) and [complete scene plan](../cut11/PLAN.md). This guide covers decisions worth carrying into a different game.
+For the current production, start with the [Cut 14 handoff](../PLAN.md) and [complete scene plan](../cut14/PLAN.md). This guide covers decisions worth carrying into a different game.
 
 ## Capture the game
 
@@ -131,6 +131,13 @@ Test the project from tracked files without the production cache. Check every po
 - **Watch the busiest pairs.** The [geometry audit](../cut09/audit.py) flagged a pair that spent over a minute overlapping. Separating lanes and adjusting the middle of moves reduced the worst pair to 6.5 seconds. Keep evidenced endpoints and check the result on a small screen.
 - **Review the encoded result.** [Cut 11](../cut11/README.md) gives the original microphones priority, fixes the time strip over reused clips and pairs seven excerpts with the previous review for comparison. Follow the [three editorial checks](../skills/ba-battle-report/references/production.md#three-editorial-checks) for a new match.
 
+## Lessons from Cuts 12–14
+
+- **Spend extra seconds on the stakes.** [Cut 12](../cut12/README.md) added a preview, a 21-point swing, a possible tie and an alternative screen in 33 seconds. The observed ATV remains visible beside the hypothetical move. Listen across edits for repeated explanations.
+- **Keep movement measurable.** [Cut 13](../cut13/README.md) reduced the worst pair's cumulative overlap to 30 frames. Compare model IDs, radii, visibility, wall crossings and motion extremes at film frame rate. Keep both ends of a volley on screen.
+- **Separate the turn from the reaction.** [Cut 14](../cut14/README.md) keeps the turn owner visible when an opponent speaks or spends CP. Use the sidebar for the margin or the target when the tray already shows the result.
+- **Verify every handoff.** [The finishing guide](../skills/ba-battle-report/references/finishing.md) covers unfinished segments, audio peaks after AAC encoding, relocated source links and browser tests against a separate extraction. Rebuild dependent media after an audio or timing fix.
+
 ## Copy for a new handoff
 
-> The game is [players, armies, points, mission]. The report is [link or file]. Attached are both lists, the clean overhead, map JSON, marked PNG and final scorecard. The board orientation is [orientation]. The players' corrections, hidden deployments and any agreed moves are [details]. The available model photos, credits, original dice camera, table microphones and channel assets are [files or sources]. Build a terrain preview, link sightings to source times and track models and scoring separately. Use Cut 11 as the reference. Open on both armies without spoilers. Use genuine photographs in the correct faction colours, both brisk narrator options, a dramatic mix, captioned unit lines and a review player. Call out declared stratagems and verified CP costs. Give important rolls space, show the real tray and wait for the call before displaying the tally. Flag estimates and unresolved scoring questions. Save the scene plan, cue sheet and learnings with the edit.
+> The game is [players, armies, points, mission]. The report is [link or file]. Attached are both lists, the clean overhead, map JSON, marked PNG and final scorecard. The board orientation is [orientation]. The players' corrections, hidden deployments and any agreed moves are [details]. The available model photos, credits, original dice camera, table microphones and channel assets are [files or sources]. Build a terrain preview, link sightings to source times and track models and scoring separately. Use Cut 14 as the reference. Preview a tactical problem without spoilers and introduce both armies. Use genuine photographs in the correct faction colours, both brisk narrator options, a dramatic mix, captioned unit lines and a review player. Call out declared stratagems and verified CP costs. Give important rolls space, show the real tray and wait for the call before displaying the tally. Flag estimates and unresolved scoring questions. Save the scene plan, cue sheet and learnings with the edit.

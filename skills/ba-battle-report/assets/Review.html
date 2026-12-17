@@ -25,6 +25,9 @@ nav{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}nav #cues{grid-colu
 .roster small{display:block;font-weight:normal;font-size:12px;letter-spacing:0;color:#b6bab9;margin-top:3px;text-transform:none}
 #stage{margin:9px 0}
 #voice{margin-left:auto}
+select{max-width:100%;min-width:0}header .bar{max-width:100%}
+@media(max-width:620px){.bar{gap:7px}main{margin-top:12px}select,button{font-size:15px}
+ header h1{font-size:21px}#moments{width:100%}#line{font-size:18px}header .bar{width:100%}}
 </style></head>
 <body><header><div class="bar" style="margin:0"><small>BA Commander</small><h1>{{TITLE}}</h1></div><div class="bar" style="margin:0"><span class="tag">{{CUT}}</span><select aria-label="Jump to chapter" id="chapters"></select></div></header>
 <main><section>
