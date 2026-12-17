@@ -1,0 +1,1656 @@
+const edit = {
+  "lines": [
+    [
+      0.8,
+      3.197,
+      "Blood Angels versus Necrons."
+    ],
+    [
+      3.8,
+      6.377,
+      "On one side, the sons of Sanguinius."
+    ],
+    [
+      6.6,
+      9.775,
+      "On the other, an army that refuses to stay dead."
+    ],
+    [
+      10.3,
+      12.773,
+      "Andrew wins ground by holding it."
+    ],
+    [
+      13.0,
+      16.139,
+      "John must wipe out whole units on his own turn."
+    ],
+    [
+      16.8,
+      19.409,
+      "Leave one Necron standing at your peril."
+    ],
+    [
+      20.3,
+      22.14,
+      "John brings forty Blood Angels."
+    ],
+    [
+      22.35,
+      24.939,
+      "A Captain leads six Sanguinary Guard."
+    ],
+    [
+      25.417,
+      27.702,
+      "[CHAPLAIN]  For the glory of the Imperium!"
+    ],
+    [
+      28.03,
+      29.8,
+      "Five Chaplains march to war."
+    ],
+    [
+      30.36,
+      32.77,
+      "[OUTRIDER]  The Angels of Death ride to war!"
+    ],
+    [
+      33.0,
+      36.026,
+      "Two Outrider squads. Two mounted Chaplains."
+    ],
+    [
+      36.25,
+      39.795,
+      "Vanguard Veterans with jump packs. Terminators with hammers."
+    ],
+    [
+      40.36,
+      42.18,
+      "[IMMORTAL]  Your Immortals awake."
+    ],
+    [
+      42.56,
+      44.784,
+      "Andrew brings thirty Immortals."
+    ],
+    [
+      45.0,
+      49.337,
+      "Three blocks of ten, each led by a Royal Warden and a Plasmancer."
+    ],
+    [
+      50.4,
+      52.364,
+      "Szeras walks among them."
+    ],
+    [
+      52.8,
+      55.833,
+      "The Reanimator can rebuild a broken line."
+    ],
+    [
+      56.15,
+      59.002,
+      "Andrew keeps a C’tan Shard in reserve."
+    ],
+    [
+      60.35,
+      63.599,
+      "Both players start with ten points for a painted army."
+    ],
+    [
+      64.15,
+      67.369,
+      "Blood Angels to the north. Necrons to the south."
+    ],
+    [
+      67.9,
+      72.795,
+      "The Invader ATV is tucked deep into the bottom left of John's home ruin."
+    ],
+    [
+      73.45,
+      75.121,
+      "Andrew moves first."
+    ],
+    [
+      75.623,
+      76.686,
+      "[IMMORTAL]  We march."
+    ],
+    [
+      77.0,
+      80.292,
+      "The Immortals spread out. Szeras takes the ruins."
+    ],
+    [
+      80.8,
+      84.381,
+      "Three points before either side draws blood in turn one."
+    ],
+    [
+      85.36,
+      86.42,
+      "[OUTRIDER]  Full speed!"
+    ],
+    [
+      86.83,
+      89.145,
+      "John's bikes sweep down the right."
+    ],
+    [
+      89.45,
+      92.291,
+      "The Ballistus Dreadnought guards the ruin."
+    ],
+    [
+      93.257,
+      95.826,
+      "[DREADNOUGHT]  Hear the voice of angels!"
+    ],
+    [
+      96.1,
+      97.772,
+      "Look past that wall."
+    ],
+    [
+      98.12,
+      100.984,
+      "Two objectives give Andrew ten for Take and Hold."
+    ],
+    [
+      101.18,
+      104.005,
+      "Behind the Angels’ lines, something ancient stirs."
+    ],
+    [
+      104.2,
+      106.302,
+      "A fragment of a murdered god."
+    ],
+    [
+      106.98,
+      108.306,
+      "The Nightbringer."
+    ],
+    [
+      109.7,
+      111.266,
+      "[DREADNOUGHT]  Multiple enemies!"
+    ],
+    [
+      111.79,
+      114.454,
+      "Three Ophydian Destroyers follow."
+    ],
+    [
+      115.14,
+      117.178,
+      "The ATV holds the objective."
+    ],
+    [
+      117.38,
+      119.562,
+      "Beyond the wall, open ground."
+    ],
+    [
+      120.38,
+      122.837,
+      "John answers with Rapid Ingress."
+    ],
+    [
+      123.458,
+      125.498,
+      "[TERMINATOR]  We are death, come among you."
+    ],
+    [
+      125.85,
+      129.882,
+      "Twelve point one inches separate the Terminators from the Nightbringer."
+    ],
+    [
+      130.1,
+      132.623,
+      "Beyond charge range. In plain sight."
+    ],
+    [
+      133.21,
+      136.009,
+      "The Nightbringer shoots two Terminators dead."
+    ],
+    [
+      136.4,
+      140.492,
+      "He sweeps past the ATV and into the Ballistus Dreadnought."
+    ],
+    [
+      140.976,
+      142.536,
+      "[DREADNOUGHT]  Under melee assault!"
+    ],
+    [
+      142.96,
+      145.8,
+      "The Ophydian Destroyers charge the ATV."
+    ],
+    [
+      146.36,
+      148.6,
+      "[CHAPLAIN]  Emperor, guide my blows!"
+    ],
+    [
+      148.87,
+      152.09,
+      "One command point. Heroic Intervention from the Outriders."
+    ],
+    [
+      152.3,
+      154.701,
+      "Their Chaplain kills all three Destroyers."
+    ],
+    [
+      154.9,
+      158.786,
+      "Behind Enemy Lines and Bring It Down put Andrew on thirty-four."
+    ],
+    [
+      159.819,
+      161.965,
+      "[OUTRIDER]  Scythe down the undying!"
+    ],
+    [
+      162.27,
+      165.564,
+      "John's second turn. The bikes drive into the centre."
+    ],
+    [
+      166.0,
+      171.034,
+      "The Sanguinary Guard advance eighteen inches towards Andrew's home objective."
+    ],
+    [
+      172.36,
+      176.59,
+      "John spends a command point for Sustained Hits on the Thunderstrike."
+    ],
+    [
+      176.9,
+      181.167,
+      "The Inceptors return. Overcharged plasma rips into the Nightbringer."
+    ],
+    [
+      181.38,
+      183.342,
+      "Three Terminators close in."
+    ],
+    [
+      183.54,
+      184.57,
+      "[TERMINATOR]  Charge!"
+    ],
+    [
+      185.34,
+      187.305,
+      "Nine thunder hammer attacks."
+    ],
+    [
+      187.526,
+      190.916,
+      "[JOHN] [Dice roll]"
+    ],
+    [
+      190.916,
+      192.326,
+      "[JOHN] Six hits."
+    ],
+    [
+      192.53,
+      194.209,
+      "One wound gets through."
+    ],
+    [
+      194.41,
+      196.399,
+      "The Chaplain swings next."
+    ],
+    [
+      197.32,
+      199.749,
+      "The Nightbringer survives the assault."
+    ],
+    [
+      200.22,
+      203.149,
+      "Andrew spends two command points to interrupt."
+    ],
+    [
+      203.37,
+      208.04,
+      "A poor roll. He kills just three Vanguard Veterans before they can strike."
+    ],
+    [
+      209.32,
+      211.99,
+      "On the left, the Sanguinary Guard pile in."
+    ],
+    [
+      212.5,
+      215.524,
+      "They cut through the Immortals. A handful survive."
+    ],
+    [
+      216.35,
+      220.441,
+      "John hasn't wiped out a single unit. Nothing for Purge the Foe."
+    ],
+    [
+      221.32,
+      222.936,
+      "Andrew's third turn."
+    ],
+    [
+      223.13,
+      227.616,
+      "One command point for Insane Bravery. The Immortals pass Battle-shock."
+    ],
+    [
+      227.83,
+      232.426,
+      "They can reanimate before scoring. The Reanimator adds a second die."
+    ],
+    [
+      233.83,
+      236.97,
+      "[ANDREW] So it's two D3 for the Immortals."
+    ],
+    [
+      236.97,
+      237.86,
+      "[ANDREW] Gives them three…"
+    ],
+    [
+      237.86,
+      239.18,
+      "[ANDREW] Five guys back."
+    ],
+    [
+      239.42,
+      241.823,
+      "Five return. Andrew scores fifteen."
+    ],
+    [
+      242.03,
+      245.794,
+      "Then the resurrection orb and Reanimator restore eight more wounds."
+    ],
+    [
+      246.32,
+      248.734,
+      "The Royal Warden orders a retreat."
+    ],
+    [
+      248.95,
+      251.466,
+      "He lets the Immortals fall back and shoot."
+    ],
+    [
+      251.669,
+      253.229,
+      "[IMMORTAL]  They shall be dust."
+    ],
+    [
+      253.5,
+      257.253,
+      "The bikes and their Chaplain fall. Five for Assassination."
+    ],
+    [
+      259.3,
+      262.314,
+      "John spends two command points on Heroic Intervention."
+    ],
+    [
+      262.54,
+      265.896,
+      "The Sanguinary Guard are within six inches and hungry for blood."
+    ],
+    [
+      266.092,
+      268.402,
+      "[JOHN] And it is…"
+    ],
+    [
+      268.402,
+      270.192,
+      "[JOHN] An eight. They love it."
+    ],
+    [
+      270.49,
+      273.233,
+      "The Golden Host charge back into the fray!"
+    ],
+    [
+      273.45,
+      276.302,
+      "They sweep Andrew's home objective clean."
+    ],
+    [
+      277.564,
+      279.944,
+      "[TERMINATOR]  The abomination shall be brought low!"
+    ],
+    [
+      280.22,
+      283.803,
+      "In the far corner the Terminators struggle to land a blow."
+    ],
+    [
+      284.55,
+      288.067,
+      "Their Chaplain steps in. Five attacks. All five hit."
+    ],
+    [
+      288.58,
+      290.454,
+      "Four saves for Andrew."
+    ],
+    [
+      291.83,
+      293.54,
+      "[TABLE] [Dice roll]"
+    ],
+    [
+      293.54,
+      296.54,
+      "[TABLE] Oh, four ones! There we go, come on!"
+    ],
+    [
+      296.54,
+      298.4,
+      "[TABLE] Five ups."
+    ],
+    [
+      298.4,
+      299.48,
+      "[TABLE] Dead."
+    ],
+    [
+      299.75,
+      303.054,
+      "Two kills on Andrew's turn. Nothing for Purge the Foe."
+    ],
+    [
+      303.26,
+      306.79,
+      "As his turn ends, John's Inceptors return to Deep Strike."
+    ],
+    [
+      307.12,
+      309.743,
+      "John's third turn. The Veterans advance."
+    ],
+    [
+      309.945,
+      311.919,
+      "[IMMORTAL]  Their armour means nothing."
+    ],
+    [
+      312.17,
+      315.322,
+      "Andrew calls Overwatch. Twenty shots. Four hits."
+    ],
+    [
+      315.77,
+      318.782,
+      "One Vanguard Veteran falls before the charge."
+    ],
+    [
+      319.26,
+      323.041,
+      "Another command point for Sustained Hits on the Thunderstrike."
+    ],
+    [
+      323.64,
+      325.112,
+      "[OUTRIDER]  Death to the xenos!"
+    ],
+    [
+      325.36,
+      329.548,
+      "The Outriders kill the Nekrosor. Five for Assassination."
+    ],
+    [
+      331.16,
+      335.334,
+      "Andrew spends a command point for a four-plus invulnerable save."
+    ],
+    [
+      336.041,
+      337.286,
+      "[CHAPLAIN]  Slay them!"
+    ],
+    [
+      337.52,
+      341.19,
+      "Sanguinary Guard and Vanguard Veterans charge the centre."
+    ],
+    [
+      342.12,
+      346.38,
+      "Of the entire Necron block, only a Plasmancer remains, on one wound."
+    ],
+    [
+      346.58,
+      349.1,
+      "John scores twenty-nine. He's two ahead."
+    ],
+    [
+      350.15,
+      354.982,
+      "Andrew's fourth turn. More Ophydian Destroyers burrow onto John's home objective."
+    ],
+    [
+      355.18,
+      357.556,
+      "John calls Overwatch with the ATV."
+    ],
+    [
+      357.76,
+      360.362,
+      "The multi-melta needs sixes. Nothing."
+    ],
+    [
+      360.57,
+      362.692,
+      "Now Andrew opens fire."
+    ],
+    [
+      363.25,
+      365.912,
+      "Five Sanguinary Guardsmen stand exposed."
+    ],
+    [
+      366.113,
+      367.083,
+      "[IMMORTAL]  We fire."
+    ],
+    [
+      367.33,
+      371.335,
+      "Fifteen damage. Eleven finish the Guard. Four hit their Captain."
+    ],
+    [
+      371.61,
+      373.414,
+      "Just two wounds left."
+    ],
+    [
+      374.12,
+      377.351,
+      "The Tomb Crawlers take both. The squad is wiped out."
+    ],
+    [
+      377.55,
+      380.687,
+      "The Red Thirst grips the surviving Blood Angels."
+    ],
+    [
+      381.3,
+      385.357,
+      "On John's home ground, the Destroyers secure Forward Position."
+    ],
+    [
+      385.6,
+      388.19,
+      "Five points. Andrew is thirteen ahead."
+    ],
+    [
+      389.506,
+      390.262,
+      "[TERMINATOR]  Forward!"
+    ],
+    [
+      390.6,
+      392.292,
+      "Look to the far left."
+    ],
+    [
+      393.15,
+      396.781,
+      "John's fourth turn. The Outriders race down the left flank."
+    ],
+    [
+      397.0,
+      399.593,
+      "The Veterans charge again. Szeras falls."
+    ],
+    [
+      399.8,
+      405.805,
+      "Inceptors land on Andrew's home objective. They hold fire to stay hidden behind enemy lines."
+    ],
+    [
+      406.17,
+      409.664,
+      "Andrew's fifth turn. A command point buys a redraw."
+    ],
+    [
+      410.0,
+      412.398,
+      "The new card is Burden of Trust."
+    ],
+    [
+      413.0,
+      417.448,
+      "He assigns the Command Barge and Reanimator to guard objectives."
+    ],
+    [
+      418.18,
+      423.653,
+      "The Immortals move towards the centre. Their fire wipes out one Vanguard Veteran squad."
+    ],
+    [
+      423.87,
+      429.783,
+      "Only a Chaplain survives in the other. He's the charge target Andrew needs to reach the centre."
+    ],
+    [
+      430.17,
+      433.075,
+      "Centre Ground puts Andrew on eighty-five."
+    ],
+    [
+      433.32,
+      436.553,
+      "Four points from Burden of Trust hang in the balance."
+    ],
+    [
+      437.04,
+      440.63,
+      "John lifts the Inceptors and draws his last two cards."
+    ],
+    [
+      442.11,
+      444.919,
+      "John needs eleven points to guarantee victory."
+    ],
+    [
+      445.12,
+      447.169,
+      "The Outriders carry the Beacon south."
+    ],
+    [
+      447.369,
+      448.679,
+      "[OUTRIDER]  Objective locked."
+    ],
+    [
+      448.9,
+      451.403,
+      "Inceptors drop opposite for Outflank."
+    ],
+    [
+      451.61,
+      454.8,
+      "Five each. Ten quick points take John to eighty-nine."
+    ],
+    [
+      455.07,
+      459.699,
+      "Holding three objectives gives John the last six points before his primary cap."
+    ],
+    [
+      459.9,
+      461.936,
+      "Four for Andrew's Burden of Trust."
+    ],
+    [
+      462.13,
+      464.794,
+      "Blood Angels win, ninety-five to eighty-nine."
+    ],
+    [
+      465.25,
+      466.99,
+      "[BLOOD ANGELS]  Victory! For the Blood!"
+    ],
+    [
+      467.21,
+      472.001,
+      "Tucking the ATV so deep into cover left a gap in John's deployment zone."
+    ],
+    [
+      472.2,
+      475.54,
+      "The Nightbringer took a Dreadnought and two Terminators."
+    ],
+    [
+      476.17,
+      479.078,
+      "That could have been a costly mistake on turn one."
+    ],
+    [
+      480.4,
+      483.538,
+      "Andrew drew half the Blood Angels into the corner."
+    ],
+    [
+      484.1,
+      487.018,
+      "But the Nightbringer was too far from the Immortals."
+    ],
+    [
+      487.9,
+      491.734,
+      "They couldn't support him or punish John for committing so much."
+    ],
+    [
+      492.1,
+      494.313,
+      "The C’tan Shard died alone."
+    ],
+    [
+      495.32,
+      497.946,
+      "Remember the second squad of Outriders?"
+    ],
+    [
+      498.89,
+      502.636,
+      "They barely fought, but they were still fast enough to carry the Beacon."
+    ],
+    [
+      504.1,
+      507.397,
+      "On the last turn, those Outriders helped win the game."
+    ],
+    [
+      510.19,
+      512.774,
+      "Did you enjoy our first report like this?"
+    ],
+    [
+      512.98,
+      515.534,
+      "Tell us how we could improve it in the comments."
+    ],
+    [
+      515.75,
+      519.794,
+      "BA Commander. The premier dedicated Blood Angels YouTube channel."
+    ]
+  ],
+  "cues": [
+    {
+      "sec": 25.417,
+      "heading": "Vox · Chaplain",
+      "stream": 320,
+      "description": "For the glory of the Imperium!"
+    },
+    {
+      "sec": 30.36,
+      "heading": "Vox · Outrider",
+      "stream": 325,
+      "description": "The Angels of Death ride to war!"
+    },
+    {
+      "sec": 40.36,
+      "heading": "Vox · Immortal",
+      "stream": 540,
+      "description": "Your Immortals awake."
+    },
+    {
+      "sec": 75.623,
+      "heading": "Vox · Immortal",
+      "stream": 1960,
+      "description": "We march."
+    },
+    {
+      "sec": 85.36,
+      "heading": "Vox · Outrider",
+      "stream": 2420,
+      "description": "Full speed!"
+    },
+    {
+      "sec": 93.257,
+      "heading": "Vox · Dreadnought",
+      "stream": 2420,
+      "description": "Hear the voice of angels!"
+    },
+    {
+      "sec": 109.7,
+      "heading": "Vox · Dreadnought",
+      "stream": 2500,
+      "description": "Multiple enemies!"
+    },
+    {
+      "sec": 120.2,
+      "heading": "Rapid Ingress",
+      "stream": 3280,
+      "description": "John · TERMINATORS"
+    },
+    {
+      "sec": 123.458,
+      "heading": "Vox · Terminator",
+      "stream": 3280,
+      "description": "We are death, come among you."
+    },
+    {
+      "sec": 140.976,
+      "heading": "Vox · Dreadnought",
+      "stream": 3540,
+      "description": "Under melee assault!"
+    },
+    {
+      "sec": 146.36,
+      "heading": "Vox · Chaplain",
+      "stream": 3740,
+      "description": "Emperor, guide my blows!"
+    },
+    {
+      "sec": 148.7,
+      "heading": "Heroic Intervention",
+      "stream": 3740,
+      "description": "John · 1 CP   /   OUTRIDERS"
+    },
+    {
+      "sec": 159.819,
+      "heading": "Vox · Outrider",
+      "stream": 4480,
+      "description": "Scythe down the undying!"
+    },
+    {
+      "sec": 172.2,
+      "heading": "Sustained Hits",
+      "stream": 4925,
+      "description": "John · 1 CP   /   THUNDERSTRIKE"
+    },
+    {
+      "sec": 183.54,
+      "heading": "Vox · Terminator",
+      "stream": 4925,
+      "description": "Charge!"
+    },
+    {
+      "sec": 197.2,
+      "heading": "Interrupt",
+      "stream": 5855,
+      "description": "Andrew · 2 CP   /   NIGHTBRINGER"
+    },
+    {
+      "sec": 221.2,
+      "heading": "Insane Bravery",
+      "stream": 6806,
+      "description": "Andrew · 1 CP   /   BATTLE-SHOCK"
+    },
+    {
+      "sec": 251.669,
+      "heading": "Vox · Immortal",
+      "stream": 7220,
+      "description": "They shall be dust."
+    },
+    {
+      "sec": 259.2,
+      "heading": "Heroic Intervention",
+      "stream": 7606,
+      "description": "John · 2 CP   /   GUARD"
+    },
+    {
+      "sec": 277.564,
+      "heading": "Vox · Terminator",
+      "stream": 7990,
+      "description": "The abomination shall be brought low!"
+    },
+    {
+      "sec": 309.945,
+      "heading": "Vox · Immortal",
+      "stream": 8360,
+      "description": "Their armour means nothing."
+    },
+    {
+      "sec": 312.0,
+      "heading": "Overwatch",
+      "stream": 8699,
+      "description": "Andrew · 1 CP   /   IMMORTALS"
+    },
+    {
+      "sec": 319.2,
+      "heading": "Sustained Hits",
+      "stream": 8798,
+      "description": "John · 1 CP   /   THUNDERSTRIKE"
+    },
+    {
+      "sec": 323.64,
+      "heading": "Vox · Outrider",
+      "stream": 8798,
+      "description": "Death to the xenos!"
+    },
+    {
+      "sec": 331.2,
+      "heading": "Invulnerable save",
+      "stream": 9096,
+      "description": "Andrew · 1 CP   /   4+ SAVE"
+    },
+    {
+      "sec": 336.041,
+      "heading": "Vox · Chaplain",
+      "stream": 9096,
+      "description": "Slay them!"
+    },
+    {
+      "sec": 355.0,
+      "heading": "Overwatch",
+      "stream": 9758,
+      "description": "John · INVADER ATV"
+    },
+    {
+      "sec": 366.113,
+      "heading": "Vox · Immortal",
+      "stream": 10125,
+      "description": "We fire."
+    },
+    {
+      "sec": 389.506,
+      "heading": "Vox · Terminator",
+      "stream": 10555,
+      "description": "Forward!"
+    },
+    {
+      "sec": 406.2,
+      "heading": "Discard and redraw",
+      "stream": 11817,
+      "description": "Andrew · 1 CP   /   SECONDARY"
+    },
+    {
+      "sec": 447.369,
+      "heading": "Vox · Outrider",
+      "stream": 12720,
+      "description": "Objective locked."
+    },
+    {
+      "sec": 465.25,
+      "heading": "Vox · Blood Angels",
+      "stream": 12840,
+      "description": "Victory! For the Blood!"
+    }
+  ],
+  "rolls": [
+    {
+      "sec": 187.526,
+      "heading": "9 Hammer Attacks",
+      "stream": 5789,
+      "description": "Six hits."
+    },
+    {
+      "sec": 233.83,
+      "heading": "Reanimation   /   2D3",
+      "stream": 6877,
+      "description": "So it's two D3 for the Immortals. Gives them three… five guys back."
+    },
+    {
+      "sec": 266.092,
+      "heading": "Heroic Intervention",
+      "stream": 7623,
+      "description": "And it is… an eight. They love it."
+    },
+    {
+      "sec": 291.83,
+      "heading": "Saves and 5+ Feel No Pain",
+      "stream": 8021,
+      "description": "Oh, four ones! There we go, come on! Five ups. Dead."
+    }
+  ],
+  "roster": [
+    {
+      "sec": 203.34,
+      "stream": 5855,
+      "heading": "Vanguard Veterans",
+      "description": "John · Blood Angels · 2 × 100 pts",
+      "idx": 0
+    },
+    {
+      "sec": 120.34,
+      "stream": 3280,
+      "heading": "Assault Terminators",
+      "description": "John · Blood Angels · 1 × 220 pts",
+      "idx": 1
+    },
+    {
+      "sec": 209.34,
+      "stream": 6250,
+      "heading": "Sanguinary Guard",
+      "description": "John · Blood Angels · 1 × 290 pts",
+      "idx": 2
+    },
+    {
+      "sec": 177.64000000000001,
+      "stream": 4925,
+      "heading": "Inceptors",
+      "description": "John · Blood Angels · 1 × 130 pts",
+      "idx": 3
+    },
+    {
+      "sec": 195.04,
+      "stream": 5780,
+      "heading": "Terminator Chaplain",
+      "description": "John · Blood Angels · 1 × 75 pts",
+      "idx": 4
+    },
+    {
+      "sec": 85.34,
+      "stream": 2420,
+      "heading": "Outriders",
+      "description": "John · Blood Angels · 2 × 90 pts",
+      "idx": 5
+    },
+    {
+      "sec": 152.34,
+      "stream": 3740,
+      "heading": "Bike Chaplain",
+      "description": "John · Blood Angels · 2 × 85 pts",
+      "idx": 6
+    },
+    {
+      "sec": 89.34,
+      "stream": 2420,
+      "heading": "Ballistus Dreadnought",
+      "description": "John · Blood Angels · 1 × 150 pts",
+      "idx": 7
+    },
+    {
+      "sec": 60.34,
+      "stream": 1540,
+      "heading": "Land Speeder",
+      "description": "John · Blood Angels · 1 × 115 pts",
+      "idx": 8
+    },
+    {
+      "sec": 66.74000000000001,
+      "stream": 1540,
+      "heading": "Invader ATV",
+      "description": "John · Blood Angels · 1 × 70 pts",
+      "idx": 9
+    },
+    {
+      "sec": 172.34,
+      "stream": 4925,
+      "heading": "Storm Speeder Thunderstrike",
+      "description": "John · Blood Angels · 1 × 155 pts",
+      "idx": 19
+    },
+    {
+      "sec": 63.34,
+      "stream": 1540,
+      "heading": "Jump Captain",
+      "description": "John · Blood Angels · 1 × 90 pts",
+      "idx": 20
+    },
+    {
+      "sec": 335.84,
+      "stream": 9096,
+      "heading": "Jump Chaplain",
+      "description": "John · Blood Angels · 2 × 75 pts",
+      "idx": 21
+    },
+    {
+      "sec": 221.34,
+      "stream": 6806,
+      "heading": "Immortals",
+      "description": "Andrew · Necrons · 3 × 135 pts",
+      "idx": 10
+    },
+    {
+      "sec": 246.34,
+      "stream": 7220,
+      "heading": "Royal Warden",
+      "description": "Andrew · Necrons · 3 × 50 pts",
+      "idx": 11
+    },
+    {
+      "sec": 110.64,
+      "stream": 2500,
+      "heading": "Ophydian Destroyers",
+      "description": "Andrew · Necrons · 2 × 80 pts",
+      "idx": 12
+    },
+    {
+      "sec": 227.84,
+      "stream": 6806,
+      "heading": "Canoptek Reanimator",
+      "description": "Andrew · Necrons · 1 × 75 pts",
+      "idx": 13
+    },
+    {
+      "sec": 240.44,
+      "stream": 6875,
+      "heading": "Catacomb Command Barge",
+      "description": "Andrew · Necrons · 1 × 120 pts",
+      "idx": 14
+    },
+    {
+      "sec": 106.99000000000001,
+      "stream": 2500,
+      "heading": "Nightbringer",
+      "description": "Andrew · Necrons · 1 × 360 pts",
+      "idx": 15
+    },
+    {
+      "sec": 73.34,
+      "stream": 1960,
+      "heading": "Illuminor Szeras",
+      "description": "Andrew · Necrons · 1 × 175 pts",
+      "idx": 16
+    },
+    {
+      "sec": 326.34,
+      "stream": 8798,
+      "heading": "Nekrosor Ammentar",
+      "description": "Andrew · Necrons · 1 × 195 pts",
+      "idx": 17
+    },
+    {
+      "sec": 342.34,
+      "stream": 9450,
+      "heading": "Plasmancer",
+      "description": "Andrew · Necrons · 3 × 60 pts",
+      "idx": 18
+    },
+    {
+      "sec": 374.34,
+      "stream": 10155,
+      "heading": "Canoptek Tomb Crawlers",
+      "description": "Andrew · Necrons · 3 × 60 pts",
+      "idx": 22
+    }
+  ],
+  "chapters": [
+    [
+      0,
+      "Blood Angels vs Necrons"
+    ],
+    [
+      20,
+      "John • Blood Angels"
+    ],
+    [
+      40,
+      "Andrew • Necrons"
+    ],
+    [
+      60,
+      "Round 1 • Deployment"
+    ],
+    [
+      98,
+      "Round 2 • Behind the lines"
+    ],
+    [
+      185,
+      "The first roll"
+    ],
+    [
+      221,
+      "Round 3 • Reanimation"
+    ],
+    [
+      259,
+      "The intervention"
+    ],
+    [
+      307,
+      "Into the centre"
+    ],
+    [
+      350,
+      "Round 4 • Overwatch"
+    ],
+    [
+      406,
+      "Round 5 • The redraw"
+    ],
+    [
+      455,
+      "Final score"
+    ],
+    [
+      465,
+      "Lessons from the battle"
+    ],
+    [
+      510,
+      "BA Commander"
+    ]
+  ],
+  "stages": [
+    {
+      "sec": 64,
+      "heading": "Deployment",
+      "stream": 1540,
+      "round": 1,
+      "description": "The Blood Angels deploy along the top edge. Three Immortal units form a line across the south. John's Invader ATV is inside the home ruin."
+    },
+    {
+      "sec": 80,
+      "heading": "First claim",
+      "stream": 2070,
+      "round": 1,
+      "description": "Szeras moves towards the lower central objective. The Inceptors are still at the top right, about to enter reserve."
+    },
+    {
+      "sec": 93,
+      "heading": "The open corner",
+      "stream": 2420,
+      "round": 1,
+      "description": "The Outriders sweep into the right-hand ruins. The Ballistus holds the corner of the upper platform. The ATV is still holding the home objective."
+    },
+    {
+      "sec": 116,
+      "heading": "Reserves arrive",
+      "stream": 3300,
+      "round": 2,
+      "description": "The Nightbringer and three Ophydian Destroyers appear behind the Blood Angels. A second group of Destroyers returns near the lower edge."
+    },
+    {
+      "sec": 151,
+      "heading": "The countercharge",
+      "stream": 4240,
+      "round": 2,
+      "description": "The bikes have cleared the Ophydians from the home objective. The Nightbringer remains after destroying the Ballistus."
+    },
+    {
+      "sec": 184,
+      "heading": "Two fronts",
+      "stream": 5690,
+      "round": 2,
+      "description": "The Guard close on the lower-left ruins. The other assault converges on the Nightbringer in the upper right."
+    },
+    {
+      "sec": 245,
+      "heading": "Reanimation",
+      "stream": 7140,
+      "round": 3,
+      "description": "The central Immortals return to strength around the broken wall, facing the surviving bikes."
+    },
+    {
+      "sec": 300,
+      "heading": "Both flanks turn",
+      "stream": 8180,
+      "round": 3,
+      "description": "The Guard occupy the lower-left platform. The Nightbringer has fallen at the opposite corner."
+    },
+    {
+      "sec": 346,
+      "heading": "The centre closes",
+      "stream": 9420,
+      "round": 3,
+      "description": "The Veterans press in from the north. The Guard reach the central ruins from the south-west."
+    },
+    {
+      "sec": 386,
+      "heading": "The home objective",
+      "stream": 10440,
+      "round": 4,
+      "description": "The Ophydians line up on the right edge of the home objective. The last full Immortal unit has moved in from the right."
+    },
+    {
+      "sec": 404,
+      "heading": "After the charge",
+      "stream": 11570,
+      "round": 4,
+      "description": "The bikes are on the left boundary and the Inceptors sit below them. The Necrons cluster around the lower central ruins."
+    },
+    {
+      "sec": 430,
+      "heading": "Centre Ground",
+      "stream": 12270,
+      "round": 5,
+      "description": "The Command Barge moves up to the diagonal wall. The Immortals wrap around the central ruins."
+    },
+    {
+      "sec": 452,
+      "heading": "Opposite edges",
+      "stream": 12850,
+      "round": 5,
+      "description": "The bikes carry the Beacon south and the Inceptors line the opposite edge. The players discuss the final attack here."
+    }
+  ],
+  "scenes": [
+    {
+      "sec": 0,
+      "stream": 0,
+      "heading": "Blood Angels vs Necrons",
+      "round": 0,
+      "narration": "Blood Angels versus Necrons. / On one side, the sons of Sanguinius. / On the other, an army that refuses to stay dead.",
+      "end": 10
+    },
+    {
+      "sec": 10,
+      "stream": 320,
+      "heading": "The mission",
+      "round": 0,
+      "narration": "Andrew wins ground by holding it. / John must wipe out whole units on his own turn. / Leave one Necron standing at your peril.",
+      "end": 20
+    },
+    {
+      "sec": 20,
+      "stream": 320,
+      "heading": "Blood Angels",
+      "round": 0,
+      "narration": "John brings forty Blood Angels. / A Captain leads six Sanguinary Guard. / [CHAPLAIN]  For the glory of the Imperium! / Five Chaplains march to war.",
+      "end": 30
+    },
+    {
+      "sec": 30,
+      "stream": 325,
+      "heading": "Blood Angels",
+      "round": 0,
+      "narration": "[OUTRIDER]  The Angels of Death ride to war! / Two Outrider squads. Two mounted Chaplains. / Vanguard Veterans with jump packs. Terminators with hammers.",
+      "end": 40
+    },
+    {
+      "sec": 40,
+      "stream": 540,
+      "heading": "Necrons",
+      "round": 0,
+      "narration": "[IMMORTAL]  Your Immortals awake. / Andrew brings thirty Immortals. / Three blocks of ten, each led by a Royal Warden and a Plasmancer.",
+      "end": 50
+    },
+    {
+      "sec": 50,
+      "stream": 545,
+      "heading": "Necrons",
+      "round": 0,
+      "narration": "Szeras walks among them. / The Reanimator can rebuild a broken line. / Andrew keeps a C’tan Shard in reserve.",
+      "end": 60
+    },
+    {
+      "sec": 60,
+      "stream": 1540,
+      "heading": "Deployment",
+      "round": 1,
+      "narration": "Both players start with ten points for a painted army. / Blood Angels to the north. Necrons to the south. / The Invader ATV is tucked deep into the bottom left of John's home ruin.",
+      "end": 73
+    },
+    {
+      "sec": 73,
+      "stream": 1960,
+      "heading": "First claim",
+      "round": 1,
+      "narration": "Andrew moves first. / [IMMORTAL]  We march. / The Immortals spread out. Szeras takes the ruins. / Three points before either side draws blood in turn one.",
+      "end": 85
+    },
+    {
+      "sec": 85,
+      "stream": 2420,
+      "heading": "The opening",
+      "round": 1,
+      "narration": "[OUTRIDER]  Full speed! / John's bikes sweep down the right. / The Ballistus Dreadnought guards the ruin. / [DREADNOUGHT]  Hear the voice of angels! / Look past that wall.",
+      "end": 98
+    },
+    {
+      "sec": 98,
+      "stream": 2500,
+      "heading": "The breach",
+      "round": 2,
+      "narration": "Two objectives give Andrew ten for Take and Hold. / Behind the Angels’ lines, something ancient stirs. / A fragment of a murdered god. / The Nightbringer. / [DREADNOUGHT]  Multiple enemies! / Three Ophydian Destroyers follow. / The ATV holds the objective. / Beyond the wall, open ground.",
+      "end": 120
+    },
+    {
+      "sec": 120,
+      "stream": 3280,
+      "heading": "Rapid Ingress",
+      "round": 2,
+      "narration": "John answers with Rapid Ingress. / [TERMINATOR]  We are death, come among you. / Twelve point one inches separate the Terminators from the Nightbringer. / Beyond charge range. In plain sight.",
+      "end": 133
+    },
+    {
+      "sec": 133,
+      "stream": 3540,
+      "heading": "First blood",
+      "round": 2,
+      "narration": "The Nightbringer shoots two Terminators dead. / He sweeps past the ATV and into the Ballistus Dreadnought. / [DREADNOUGHT]  Under melee assault! / The Ophydian Destroyers charge the ATV.",
+      "end": 146
+    },
+    {
+      "sec": 146,
+      "stream": 3740,
+      "heading": "Heroic Intervention",
+      "round": 2,
+      "narration": "[CHAPLAIN]  Emperor, guide my blows! / One command point. Heroic Intervention from the Outriders. / Their Chaplain kills all three Destroyers. / Behind Enemy Lines and Bring It Down put Andrew on thirty-four.",
+      "end": 159
+    },
+    {
+      "sec": 159,
+      "stream": 4480,
+      "heading": "Two fronts",
+      "round": 2,
+      "narration": "[OUTRIDER]  Scythe down the undying! / John's second turn. The bikes drive into the centre. / The Sanguinary Guard advance eighteen inches towards Andrew's home objective.",
+      "end": 172
+    },
+    {
+      "sec": 172,
+      "stream": 4925,
+      "heading": "Fire in the ruins",
+      "round": 2,
+      "narration": "John spends a command point for Sustained Hits on the Thunderstrike. / The Inceptors return. Overcharged plasma rips into the Nightbringer. / Three Terminators close in. / [TERMINATOR]  Charge!",
+      "end": 185
+    },
+    {
+      "sec": 185,
+      "stream": 5780,
+      "heading": "Nine hammers",
+      "round": 2,
+      "narration": "Nine thunder hammer attacks. / [JOHN]  Six hits. / One wound gets through. / The Chaplain swings next.",
+      "end": 197
+    },
+    {
+      "sec": 197,
+      "stream": 5855,
+      "heading": "The interrupt",
+      "round": 2,
+      "narration": "The Nightbringer survives the assault. / Andrew spends two command points to interrupt. / A poor roll. He kills just three Vanguard Veterans before they can strike.",
+      "end": 209
+    },
+    {
+      "sec": 209,
+      "stream": 6250,
+      "heading": "The last few",
+      "round": 2,
+      "narration": "On the left, the Sanguinary Guard pile in. / They cut through the Immortals. A handful survive. / John hasn't wiped out a single unit. Nothing for Purge the Foe.",
+      "end": 221
+    },
+    {
+      "sec": 221,
+      "stream": 6806,
+      "heading": "Insane Bravery",
+      "round": 3,
+      "narration": "Andrew's third turn. / One command point for Insane Bravery. The Immortals pass Battle-shock. / They can reanimate before scoring. The Reanimator adds a second die.",
+      "end": 233
+    },
+    {
+      "sec": 233,
+      "stream": 6875,
+      "heading": "They rise again",
+      "round": 3,
+      "narration": "[ANDREW]  So it's two D3 for the Immortals. Gives them three… five guys back. / Five return. Andrew scores fifteen. / Then the resurrection orb and Reanimator restore eight more wounds.",
+      "end": 246
+    },
+    {
+      "sec": 246,
+      "stream": 7220,
+      "heading": "The trap closes",
+      "round": 3,
+      "narration": "The Royal Warden orders a retreat. / He lets the Immortals fall back and shoot. / [IMMORTAL]  They shall be dust. / The bikes and their Chaplain fall. Five for Assassination.",
+      "end": 259
+    },
+    {
+      "sec": 259,
+      "stream": 7606,
+      "heading": "The intervention",
+      "round": 3,
+      "narration": "John spends two command points on Heroic Intervention. / The Sanguinary Guard are within six inches and hungry for blood. / [JOHN]  And it is… an eight. They love it. / The Golden Host charge back into the fray! / They sweep Andrew's home objective clean.",
+      "end": 277
+    },
+    {
+      "sec": 277,
+      "stream": 7990,
+      "heading": "The last chance",
+      "round": 3,
+      "narration": "[TERMINATOR]  The abomination shall be brought low! / In the far corner the Terminators struggle to land a blow. / Their Chaplain steps in. Five attacks. All five hit. / Four saves for Andrew.",
+      "end": 291
+    },
+    {
+      "sec": 291,
+      "stream": 8021,
+      "heading": "The shard falls",
+      "round": 3,
+      "narration": "[TABLE]  Oh, four ones! There we go, come on! Five ups. Dead. / Two kills on Andrew's turn. Nothing for Purge the Foe. / As his turn ends, John's Inceptors return to Deep Strike.",
+      "end": 307
+    },
+    {
+      "sec": 307,
+      "stream": 8360,
+      "heading": "Caught in the open",
+      "round": 3,
+      "narration": "John's third turn. The Veterans advance. / [IMMORTAL]  Their armour means nothing. / Andrew calls Overwatch. Twenty shots. Four hits. / One Vanguard Veteran falls before the charge.",
+      "end": 319
+    },
+    {
+      "sec": 319,
+      "stream": 8798,
+      "heading": "A fresh target",
+      "round": 3,
+      "narration": "Another command point for Sustained Hits on the Thunderstrike. / [OUTRIDER]  Death to the xenos! / The Outriders kill the Nekrosor. Five for Assassination.",
+      "end": 331
+    },
+    {
+      "sec": 331,
+      "stream": 9096,
+      "heading": "Into the centre",
+      "round": 3,
+      "narration": "Andrew spends a command point for a four-plus invulnerable save. / [CHAPLAIN]  Slay them! / Sanguinary Guard and Vanguard Veterans charge the centre.",
+      "end": 342
+    },
+    {
+      "sec": 342,
+      "stream": 9450,
+      "heading": "One wound",
+      "round": 3,
+      "narration": "Of the entire Necron block, only a Plasmancer remains, on one wound. / John scores twenty-nine. He's two ahead.",
+      "end": 350
+    },
+    {
+      "sec": 350,
+      "stream": 9600,
+      "heading": "Burrowing in",
+      "round": 4,
+      "narration": "Andrew's fourth turn. More Ophydian Destroyers burrow onto John's home objective. / John calls Overwatch with the ATV. / The multi-melta needs sixes. Nothing. / Now Andrew opens fire.",
+      "end": 363
+    },
+    {
+      "sec": 363,
+      "stream": 10125,
+      "heading": "Exposed",
+      "round": 4,
+      "narration": "Five Sanguinary Guardsmen stand exposed. / [IMMORTAL]  We fire. / Fifteen damage. Eleven finish the Guard. Four hit their Captain. / Just two wounds left.",
+      "end": 374
+    },
+    {
+      "sec": 374,
+      "stream": 10155,
+      "heading": "The last two",
+      "round": 4,
+      "narration": "The Tomb Crawlers take both. The squad is wiped out. / The Red Thirst grips the surviving Blood Angels.",
+      "end": 381
+    },
+    {
+      "sec": 381,
+      "stream": 10555,
+      "heading": "Forward Position",
+      "round": 4,
+      "narration": "On John's home ground, the Destroyers secure Forward Position. / Five points. Andrew is thirteen ahead. / [TERMINATOR]  Forward! / Look to the far left.",
+      "end": 393
+    },
+    {
+      "sec": 393,
+      "stream": 10840,
+      "heading": "Behind the lines",
+      "round": 4,
+      "narration": "John's fourth turn. The Outriders race down the left flank. / The Veterans charge again. Szeras falls. / Inceptors land on Andrew's home objective. They hold fire to stay hidden behind enemy lines.",
+      "end": 406
+    },
+    {
+      "sec": 406,
+      "stream": 11817,
+      "heading": "The redraw",
+      "round": 5,
+      "narration": "Andrew's fifth turn. A command point buys a redraw. / The new card is Burden of Trust. / He assigns the Command Barge and Reanimator to guard objectives.",
+      "end": 418
+    },
+    {
+      "sec": 418,
+      "stream": 12100,
+      "heading": "The last hold",
+      "round": 5,
+      "narration": "The Immortals move towards the centre. Their fire wipes out one Vanguard Veteran squad. / Only a Chaplain survives in the other. He's the charge target Andrew needs to reach the centre.",
+      "end": 430
+    },
+    {
+      "sec": 430,
+      "stream": 12560,
+      "heading": "Six behind",
+      "round": 5,
+      "narration": "Centre Ground puts Andrew on eighty-five. / Four points from Burden of Trust hang in the balance. / John lifts the Inceptors and draws his last two cards.",
+      "end": 442
+    },
+    {
+      "sec": 442,
+      "stream": 12720,
+      "heading": "Opposite edges",
+      "round": 5,
+      "narration": "John needs eleven points to guarantee victory. / The Outriders carry the Beacon south. / [OUTRIDER]  Objective locked. / Inceptors drop opposite for Outflank. / Five each. Ten quick points take John to eighty-nine.",
+      "end": 455
+    },
+    {
+      "sec": 455,
+      "stream": 12700,
+      "heading": "Final score",
+      "round": 5,
+      "narration": "Holding three objectives gives John the last six points before his primary cap. / Four for Andrew's Burden of Trust. / Blood Angels win, ninety-five to eighty-nine.",
+      "end": 465
+    },
+    {
+      "sec": 465,
+      "stream": 12840,
+      "heading": "The cost of the gap",
+      "round": 6,
+      "narration": "[BLOOD ANGELS]  Victory! For the Blood! / Tucking the ATV so deep into cover left a gap in John's deployment zone. / The Nightbringer took a Dreadnought and two Terminators. / That could have been a costly mistake on turn one.",
+      "end": 480
+    },
+    {
+      "sec": 480,
+      "stream": 12840,
+      "heading": "Beyond support",
+      "round": 6,
+      "narration": "Andrew drew half the Blood Angels into the corner. / But the Nightbringer was too far from the Immortals. / They couldn't support him or punish John for committing so much. / The C’tan Shard died alone.",
+      "end": 495
+    },
+    {
+      "sec": 495,
+      "stream": 12720,
+      "heading": "The second pack",
+      "round": 6,
+      "narration": "Remember the second squad of Outriders? / They barely fought, but they were still fast enough to carry the Beacon. / On the last turn, those Outriders helped win the game.",
+      "end": 510
+    },
+    {
+      "sec": 510,
+      "stream": 12820,
+      "heading": "BA Commander",
+      "round": 7,
+      "narration": "Did you enjoy our first report like this? / Tell us how we could improve it in the comments. / BA Commander. The premier dedicated Blood Angels YouTube channel.",
+      "end": 520
+    }
+  ]
+};

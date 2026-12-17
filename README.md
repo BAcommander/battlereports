@@ -1,5 +1,19 @@
 # Battle Reports
 
+## Blood Angels vs Necrons · review cut 07
+
+[Open the local player](cut07/review/Review.html) · [One-minute highlights](cut07/review/Highlights.mp4) · [Watch at 720p](cut07/review/Review-720p.mp4) · [Timed script](cut07/PLAN.md) · [Edit notes and rebuild](cut07/README.md) · [Lessons for the next report](docs/next-report.md#lessons-from-cuts-06-and-07)
+
+The 8:43 cut adds the Veterans’ arrival, a hammer hit tally, the Nightbringer’s wound count and death effect, the Outriders’ volley and a longer sign-off. Use **Review a moment** for 17 jumps. The player keeps Cut 06 notes separate.
+
+## Blood Angels vs Necrons · review cut 06
+
+[Open the local player](cut06/review/Review.html) · [Watch at 720p](cut06/review/Review-720p.mp4) · [Read the timed script](cut06/PLAN.md) · [Review the changes and rebuild](cut06/README.md)
+
+John’s [53 notes](cut06/feedback.txt) shaped this 8:40 edit. **Review a moment** jumps to the measurement, charges, score banners, dice and closing debrief. Each cut keeps its own browser notes.
+
+## Cut 05 handoff
+
 **[Pick up Cut 05 on another PC](PLAN.md)** · [Full scene plan and script](cut05/PLAN.md) · [Audio cues](cut05/audio-cues.csv) · [Production learnings](docs/next-report.md)
 
 ## Blood Angels vs Necrons · review cut 05

@@ -17,6 +17,11 @@ __pycache__/
 !cut05/shots/*.mp4
 !cut05/review/Review-720p.mp4
 /cut05/Blood-Angels-vs-Necrons-Cut05-Review.zip
+!cut06/review/Review-720p.mp4
+/cut06/Blood-Angels-vs-Necrons-Cut06-Review.zip
+!cut07/review/Review-720p.mp4
+!cut07/review/Highlights.mp4
+/cut07/Blood-Angels-vs-Necrons-Cut07-Review.zip
 *.webm
 /incoming/
 /analysis/

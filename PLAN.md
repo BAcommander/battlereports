@@ -1,4 +1,16 @@
-# Pick up Cut 05 on another PC
+# Battle report handoff
+
+**Cut 07** is the current review edit. [Open the player](cut07/review/Review.html), [read the 42-scene script](cut07/PLAN.md) or [rebuild the film](cut07/README.md#rebuild-on-windows). It uses [Cut 06](cut06/README.md) for the backing and unchanged scenes. The instructions below preserve the original Cut 05 workflow and private audio transfer.
+
+## Pick up Cut 07 on another PC
+
+Open [Review.html](cut07/review/Review.html) from disk after cloning or pulling. The player falls back to the included 720p copy when the local 1080p master is absent. The [one-minute reel](cut07/review/Highlights.mp4) gives a quick check of thirteen changes. Export browser notes separately before switching machines.
+
+The [Cut 06 feedback](cut06/feedback.txt), [Cut 07 change log](cut07/README.md#johns-review-notes) and [production lessons](docs/next-report.md#lessons-from-cuts-06-and-07) explain the decisions. Both cuts include the dry takes needed for playback and rebuilding. The original microphone and unit dialogue slots stay fixed. The backing comes from the two Cut 05 mixes and can contain residual narration.
+
+For a portable ZIP from the checkout, run `python cut07/review.py --pack` from the repo root. Substitute `cut06` for the earlier cut. To check a fresh checkout with FFmpeg on PATH, run `python cut07/check.py --decode --pack` after packaging. For the full 1080p render, follow the [Cut 07 rebuild](cut07/README.md#rebuild-on-windows).
+
+## Pick up Cut 05 on another PC
 
 **Blood Angels vs Necrons** · BA Commander · 8:40 · 1080p24 · 17 December 2026
 
@@ -15,7 +27,7 @@ Cut 05 is finished and ready for review. The film and production files landed in
 
 ## What to do next
 
-The next pass is editorial review. No Cut 06 changes have been agreed. Check the four dice moments at full resolution, listen for unit dialogue over the score, check camera shake and confirm the score changes against the broadcast. Keep John's corrected ATV and the spoiler-free opening. Collect feedback with film time, source time and the intended change.
+John’s [Cut 05 review notes](cut06/feedback.txt) led to [Cut 06](cut06/README.md). Check the four dice moments at full resolution, listen for unit dialogue over the score and confirm the score changes against the broadcast. Collect feedback with film time, source time and the intended change.
 
 The original five-minute battle idea grew to 8:40 to give the actual table calls, reactions and score consequences time to land. Keep a short edit possible by cutting repetition first. Preserve the reason each roll matters.
 
