@@ -1,0 +1,4 @@
+interface:
+  display_name: "BA Commander Battle Report"
+  short_description: "Turn a YouTube battle report into a top-down replay"
+  default_prompt: "Use $ba-battle-report to make a narrated top-down replay from this YouTube link."

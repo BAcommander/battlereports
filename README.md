@@ -1,5 +1,17 @@
 # Battle Reports
 
+## Start a new report
+
+Paste a YouTube battle report link into Codex in this checkout. The [BA Commander skill](skills/ba-battle-report/SKILL.md) uses a new folder per video, checks the footage against the lists and scorecard, and guides the edit through to an offline review package. For an explicit invocation, use `$ba-battle-report` followed by the URL.
+
+The [production workflow](skills/ba-battle-report/references/production.md) covers the renderer and evidence checks. The [data guide](skills/ba-battle-report/references/data.md) describes the reusable player. The intake helper needs yt-dlp for YouTube and FFmpeg for stills. Editing and rendering still require a Codex session.
+
+## Blood Angels vs Necrons · review cut 08
+
+[Open the local player](cut08/review/Review.html) · [One-minute highlights](cut08/review/Highlights.mp4) · [Watch at 720p](cut08/review/Review-720p.mp4) · [Timed script](cut08/PLAN.md) · [Edit notes and rebuild](cut08/README.md)
+
+The 8:59 edit follows both charges, enlarges the actual dice, adds two unit voices and shows the three projected objectives before the score. The film ends with a shot of the models from the stream.
+
 ## Blood Angels vs Necrons · review cut 07
 
 [Open the local player](cut07/review/Review.html) · [One-minute highlights](cut07/review/Highlights.mp4) · [Watch at 720p](cut07/review/Review-720p.mp4) · [Timed script](cut07/PLAN.md) · [Edit notes and rebuild](cut07/README.md) · [Lessons for the next report](docs/next-report.md#lessons-from-cuts-06-and-07)

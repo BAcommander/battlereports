@@ -1,6 +1,38 @@
 # Battle report handoff
 
-**Cut 07** is the current review edit. [Open the player](cut07/review/Review.html), [read the 42-scene script](cut07/PLAN.md) or [rebuild the film](cut07/README.md#rebuild-on-windows). It uses [Cut 06](cut06/README.md) for the backing and unchanged scenes. The instructions below preserve the original Cut 05 workflow and private audio transfer.
+**Cut 08 is the current review edit.** [Open the player](cut08/review/Review.html) · [Watch the one-minute reel](cut08/review/Highlights.mp4) · [Read the 42-scene script](cut08/PLAN.md) · [Review the 17 notes](cut08/feedback.txt) · [Rebuild the film](cut08/README.md#rebuild-on-windows)
+
+## Pick up Cut 08 on another PC
+
+Open the local player after pulling. The 8:59 film, alternate voice, poster, captions and model cards work offline at 720p. Export notes before switching machines. The player prefers the 1080p master if present. To recreate the portable ZIP, run `python cut08/review.py --pack`. With FFmpeg on PATH, verify it with `python cut08/check.py --decode --pack`. Keep the older cuts because the renderer imports their tracks and assets.
+
+The [Cut 08 notes](cut08/README.md) explain the 07:35 projected objectives, the 07:41 scorecard and the 08:46 return to the table. The [production guide](docs/next-report.md#lessons-from-cut-08) covers future games. Prior instructions below refer to the earlier edits and their original clocks.
+
+## Proposed independent passes after Cut 08
+
+Use the [Cut 08 script](cut08/PLAN.md) as the baseline. Keep the current 8:59 running time, overhead orientation, both voices and the 95–89 result. These are proposed passes. Save comparison clips for each and make one combined review cut after the three passes.
+
+### 1. Make the score follow the game
+
+Start with [06:21–06:33](cut08/PLAN.md#scene-31). In the [table discussion](https://www.youtube.com/watch?v=OsyarzuMzEA&t=10520s), Engage on All Fronts and No Prisoners precede Forward Position. The [inherited ledger](cut06/timeline.py) has the two five-point entries in the opposite order. The score reaches the right total either way. Show the earlier cards taking Andrew to 66, then the five for taking John's home bringing him to 71 against 58. Land “thirteen ahead” on that second change.
+
+Check each remaining VP award and all 11 command decisions against the calls, including the active player and whether the spend was declared. Keep the last home objective conditional. Show why three objectives yield six more points under the cap, then Andrew's four. Verify the order of named awards as well as all five round totals. Mark uncertain timings in the notes.
+
+### 2. Make each action easy to follow on a phone
+
+Review each charge, reserve arrival and casualty at normal speed and frame by frame. Flag any model crossing a wall or another base for inspection against footage. Distinguish legal jumps and reserves from ordinary movement. Compare the three Destroyers at 02:21 and the bikes at 06:33 against the last reliable overhead before and after.
+
+Check all 23 radio cues against the portrait and target. At 02:26 a Chaplain speaks over the Ophydian card. At 02:50 the Guard speak over the Jump Captain. At 06:28 the Terminator speaks over a Necron portrait. Use the speaker’s portrait or make an intentional reaction shot clear. At 05:33 keep the Land Speeder identifiable while Andrew spends his CP. Keep score banners clear of targets.
+
+For all four table inserts, inspect the encoded phone-size copy with sound off. Show the required roll before the throw if supported. Hold on the best real frame and display the count on the call. Use the pickup as evidence where possible. At 03:07 compare the current enlarged crops with a layout that keeps the original tray visible beside a large 6/9 tally. Do not assign unreadable pips.
+
+### 3. Tighten the mix, pacing and delivery
+
+Listen to both narrators in mono and stereo around table reactions, VOX, the interrupt and the last line. The Cut 08 master measures −13.8 and −13.9 LUFS integrated using FFmpeg ebur128. Both have a loudness range of 2.4 LU. Check local masking first. Duck music under words, let the tray microphone lead, then give major impacts a short gap to land. Keep the final spoken phrase clear of the fade.
+
+Drive the progress bar from one clock. The inherited shots use 520 seconds and the extended ending uses 539, which can make the bar jump back at the inserted map. Check the transition into the map at 07:35, the score at 07:41 and the tabletop shot at 08:46. Verify source links, note times, chapters, caption boundaries and the last frame. Compare the encoded 720p and 1080p versions, decode all tracks and check the portable package without a production cache.
+
+**Review once.** Deliver the combined cut with a one-minute comparison reel and a short list of any questions the footage cannot resolve. Keep broader changes to the visual style, voice casting and running time for a creative decision.
 
 ## Pick up Cut 07 on another PC
 

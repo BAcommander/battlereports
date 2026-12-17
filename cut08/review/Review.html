@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blood Angels vs Necrons · BA Commander</title>
+<style>
+:root{color-scheme:dark;--gold:#ebc585;--paper:#f5ebd7;--dim:#a9b5b6;--line:#344146;--ink:#0b1013;font:16px/1.45 "Segoe UI",sans-serif;color:var(--paper);background:var(--ink)}
+*{box-sizing:border-box}body{margin:0}header,.bar,nav,.tools,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid #6c573a;padding:16px 3vw;background:#101619}
+h1,h2,p{margin:0}h1{font:normal 30px Georgia,serif}h2{font:normal 22px Georgia,serif}
+small,time,.tag,#clock{font:600 14px/1.3 Consolas,monospace;color:var(--gold)}small,.tag{letter-spacing:2px;text-transform:uppercase}main{margin:24px 3vw;display:grid;grid-template-columns:minmax(0,1fr) clamp(310px,26vw,420px);gap:26px}
+video{width:100%;background:#060606;aspect-ratio:16/9;display:block;border:1px solid #806840}
+button,select,textarea,a{font:inherit;color:inherit;background:#151e22;border:1px solid #455155;border-radius:4px;padding:8px 12px;text-decoration:none}button,select,a{cursor:pointer}button:hover,a:hover,button[aria-pressed=true]{background:#332b20;border-color:var(--gold);color:var(--gold)}button:focus-visible,a:focus-visible,textarea:focus-visible{outline:2px solid #66edca}a{color:var(--gold)}
+.bar{margin:12px 0 18px}.bar a{margin-left:auto}#clock{min-width:90px;font-size:17px}#status,p,#message{color:var(--dim);font-size:14px}#line{font:20px/1.5 Georgia,serif;margin:9px 0;color:#ded4bf}section,aside{min-width:0}
+aside{border-left:1px solid var(--line);padding-left:20px}nav{gap:6px;margin-bottom:12px}nav button{font-size:15px;flex:1;padding:9px 6px}
+#list{overflow:auto;max-height:61vh;scrollbar-width:thin;border-top:1px solid var(--line)}#list button{border-radius:0;border:0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:56px 1fr;align-items:center;width:100%;background:transparent;text-align:left;padding:12px 8px}
+#list button:hover{background:#212a2e}#list button.current{background:#33271e;box-shadow:inset 3px 0 var(--gold)}
+#list time{font-weight:400}#list span{font:18px Georgia,serif}#stage{margin:14px 0;display:grid;gap:12px}#stage:empty{display:none}#stage a{font-size:14px;text-align:center}
+.tools{padding-top:16px;border-top:1px solid var(--line);margin-top:18px}.tools button:first-child{color:#1a1713;background:var(--gold);font-weight:600}textarea{width:100%;height:146px;resize:vertical;margin:10px 0 4px;font:15px/1.55 Consolas,monospace}.row{justify-content:space-between}
+#message:empty{display:none}#message{padding:12px;border:1px solid #ab7255}
+footer{padding:16px 3vw;border-top:1px solid var(--line);font-size:14px;color:var(--dim)}footer a{background:none;border:0;padding:0}
+@media(max-width:980px){main{grid-template-columns:1fr}aside{padding:0;border:0}#list{max-height:40vh}header{padding:12px 3vw}.bar a{margin-left:0}h1{font-size:25px}}
+nav{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}nav #cues{grid-column:span 2}
+#list button.roster{grid-template-columns:46px 1fr;gap:11px;padding:9px 7px}
+.roster b{width:46px;height:46px;background: url('Portraits.png') no-repeat;background-size:1058px 46px}
+.roster small{display:block;font-weight:normal;font-size:12px;letter-spacing:0;color:#b6bab9;margin-top:3px;text-transform:none}
+#stage{margin:9px 0}
+#voice{margin-left:auto}
+</style></head>
+<body><header><div class="bar" style="margin:0"><small>BA Commander</small><h1>Blood Angels vs Necrons</h1></div><div class="bar" style="margin:0"><span class="tag">Review cut 08</span><select aria-label="Jump to chapter" id="chapters"></select></div></header>
+<main><section>
+<video id="player" controls playsinline preload="metadata" poster="Poster.jpg"><source src="Blood-Angels-vs-Necrons-Cut08.mp4" type="video/mp4"><source src="Review-720p.mp4" type="video/mp4"></video>
+<audio id="alternate" preload="metadata" src="Male-narration.m4a"></audio>
+<div class="bar"><small>Voice</small><button id="female" aria-pressed="true">Female</button><button id="male" aria-pressed="false">Male</button><select id="moments" aria-label="Review a Cut 08 moment"><option value="">Review a moment</option><option value="138">02:18 · Two risky charges</option><option value="151.8">02:31 · Chaplain vox</option><option value="165.85">02:45 · Sanguinary Guard vox</option><option value="187.5">03:07 · Nine hammers</option><option value="203.1">03:23 · Nightbringer sound</option><option value="282.4">04:42 · Three wounds left</option><option value="303.25">05:03 · End of Andrew’s turn</option><option value="331">05:31 · Land Speeder</option><option value="337.5">05:37 · Charge the Immortals</option><option value="385.45">06:25 · Thirteen ahead</option><option value="389.5">06:29 · Left flank</option><option value="393">06:33 · Turn four moves</option><option value="455">07:35 · John’s three objectives</option><option value="461">07:41 · Final score</option><option value="493.85">08:13 · Beyond support</option><option value="516">08:36 · Sign-off</option><option value="526">08:46 · Closing shot</option></select><button id="voice" aria-label="Replay the last 8 seconds">↶ 8 seconds</button></div>
+<p id="message" role="alert"></p>
+<div class="bar"><span id="clock">00:00:00</span><button id="prev" title="Previous frame" aria-label="Previous frame">−1 frame</button><button id="next" title="Next frame" aria-label="Next frame">+1 frame</button><select aria-label="Speed" id="speed"><option value=".5">½ speed</option><option value=".75">¾ speed</option><option value="1" selected>1× speed</option><option value="1.25">1.25× speed</option></select><a id="source" target="_blank" rel="noreferrer">Original report ↗</a></div>
+<div class="row"><h2 id="scene"></h2><span id="quality" class="tag"></span></div>
+<p id="line"></p>
+<div class="tools"><button id="note">Pause &amp; add note</button><button id="save">Download notes</button><span id="status" role="status"></span></div>
+<textarea id="notes" aria-label="Review notes" placeholder="Pause &amp; add note records the scene, frame and source time. Type your feedback here."></textarea>
+<p>Timecode shows minutes, seconds and frames at 24 fps. Download your notes to keep a copy.</p>
+</section>
+<aside><nav><button aria-pressed="true" id="scenes">Scenes</button><button aria-pressed="false" id="stages">13 stages</button><button id="rolls" aria-pressed="false">Dice</button><button id="cues" aria-pressed="false">Vox &amp; CP</button><button id="roster" aria-pressed="false">Armies</button></nav>
+<div id="list"></div><div id="stage"></div>
+<p>Dice plays four rolls from the live table. Armies jumps to each portrait. Vox &amp; CP covers unit dialogue and command decisions. Routes and obscured positions are estimated. From 07:22 the players discuss the finish. The map shows projected control. Checkpoints match Andrew's approximate stages of play.</p></aside>
+</main>
+<footer>Cut 08 · two narrator mixes &nbsp; / &nbsp; John · Blood Angels &nbsp; / &nbsp; Andrew · Necrons &nbsp; · &nbsp; <a href="Blood-Angels-vs-Necrons-Cut08.srt">Captions</a> &nbsp; · &nbsp; <a href="../../references/blood.txt">Blood Angels list</a> &nbsp; · &nbsp; <a href="../../references/necrons.txt">Necrons list</a> &nbsp; · &nbsp; <a href="../../cut04/photos.json">Photo sources</a></footer>
+<script src="review-data.js"></script>
+<script>
+const el=id=>document.getElementById(id),v=el('player'),list=el('list'),notes=el('notes'),key='ba-angels-necrons-cut08-v1'
+const pad=n=>String(n).padStart(2,'0'),fmt=t=>pad(Math.floor(t/60))+':'+pad(Math.floor(t)%60)
+const frame=()=>Math.min(12935,Math.floor(v.currentTime*24+.001)),stamp=()=>fmt(frame()/24)+':'+pad(frame()%24)
+const time=t=>new Date(t*1000).toISOString().slice(11,19)
+const url=t=>'https://www.youtube.com/watch?v=OsyarzuMzEA&t='+t+'s'
+const other=el('alternate')
+let mode='scenes',last=-2,external=false,priorMute=false
+function align(force=false){
+ if(!external){other.pause();return}
+ if(force||Math.abs(other.currentTime-v.currentTime)>.14)other.currentTime=v.currentTime
+ other.playbackRate=v.playbackRate;other.volume=v.volume
+ if(v.paused||v.ended||v.seeking){other.pause();return}
+ if(other.paused)other.play().catch(err=>{if(err.name!=='AbortError'){choose(false);el('message').textContent='Alternate audio unavailable. Keep Male-narration.m4a beside the player.'}})
+}
+function choose(alt){
+ if(alt&&!external)priorMute=v.muted
+ if(alt)v.muted=true
+ else if(external)v.muted=priorMute
+ external=alt
+ el('female').setAttribute('aria-pressed',String(!alt))
+ el('male').setAttribute('aria-pressed',String(alt))
+ align(true)
+}
+el('female').onclick=()=>choose(false);el('male').onclick=()=>choose(true)
+el('moments').onchange=e=>{if(e.target.value!==''){play(+e.target.value);e.target.value=''}}
+el('voice').onclick=()=>play(Math.max(0,v.currentTime-8))
+for(const e of ['pause','waiting','seeking','ended'])v.addEventListener(e,()=>other.pause())
+for(const e of ['playing','seeked','ratechange'])v.addEventListener(e,()=>align(true))
+v.addEventListener('timeupdate',()=>align())
+v.addEventListener('volumechange',()=>{other.volume=v.volume;if(external&&!v.muted){priorMute=false;choose(false)}})
+const cueStart=(m,r)=>(m==='cues'||m==='rolls')?Math.max(0,r.sec-.10):r.sec
+function jump(t){v.currentTime=t;sync();align(true)}
+function play(t){jump(t);v.play().catch(()=>{})}
+function build(m){
+ mode=m;last=-2;list.replaceChildren()
+ for(const k of ['scenes','stages','rolls','cues','roster'])el(k).setAttribute('aria-pressed',String(k===mode))
+ for(const r of edit[m]){
+  const b=document.createElement('button'),t=document.createElement('time'),s=document.createElement('span')
+  t.textContent=fmt(r.sec);s.textContent=r.heading;if(m==='roster'){
+   b.className='roster';const badge=document.createElement('b'),info=document.createElement('small')
+   badge.style.backgroundPosition=(-46*r.idx)+'px 0';info.textContent=r.description;s.append(info);b.append(badge,s)
+  }else b.append(t,s)
+  b.onclick=()=>{if(m==='stages'){v.pause();jump(r.sec)}else play(cueStart(m,r))};list.append(b)
+ }
+ sync()
+}
+function sceneAt(t){
+ const r=edit.scenes.findLast(r=>r.sec<=t)||edit.scenes[0]
+ if(t>=526)return {...r,heading:'From the table',stream:385}
+ if(t>=455&&t<461)return {...r,heading:'John’s three objectives',stream:12760}
+ return r
+}
+function sync(){
+ const t=v.currentTime,scene=sceneAt(t)
+ el('clock').textContent=stamp()
+ el('chapters').value=edit.chapters.findLast(c=>c[0]<=t)[0]
+ el('scene').textContent=scene.heading
+ const caption=edit.lines.findLast(r=>r[0]<=t)
+ el('line').textContent=caption&&t<caption[1]?caption[2]:'\u00a0'
+ el('source').href=url(scene.stream);el('source').textContent='Source '+time(scene.stream)+' ↗'
+ const i=mode==='roster'?edit.roster.findIndex(r=>t>=r.sec-.33&&t<r.sec+1.4):edit[mode].findLastIndex(r=>cueStart(mode,r)<=t+.00001)
+ if(i===last||mode==='roster'&&i<0)return
+ last=i
+ Array.from(list.children).forEach((b,j)=>b.classList.toggle('current',i===j))
+ const b=list.children[i]
+ if(b){const y=b.offsetTop-list.offsetTop;if(y<list.scrollTop||y+b.offsetHeight>list.scrollTop+list.clientHeight)list.scrollTop=y-65}
+ el('stage').replaceChildren()
+ if(mode!=='scenes'&&i>=0){
+  const r=edit[mode][i],p=document.createElement('p'),a=document.createElement('a')
+  p.textContent=mode==='rolls'?'Original dice camera and table audio':r.description;a.textContent=(mode==='stages'?'Checkpoint footage ':'Source scene ')+time(r.stream)+' ↗';a.href=url(r.stream);a.target='_blank';a.rel='noreferrer';el('stage').append(p,a)
+ }
+}
+for(const [sec,name] of edit.chapters)el('chapters').add(new Option(fmt(sec)+'  '+name,sec))
+el('chapters').onchange=e=>play(+e.target.value)
+el('speed').onchange=e=>v.playbackRate=+e.target.value
+for(const m of ['scenes','stages','rolls','cues','roster'])el(m).onclick=()=>build(m)
+for(const [id,d] of [['prev',-1],['next',1]])el(id).onclick=()=>{v.pause();jump(Math.min(12935,Math.max(0,frame()+d))/24+.0001)}
+try{notes.value=localStorage.getItem(key)||''}catch{}
+function save(){try{localStorage.setItem(key,notes.value);el('status').textContent='Saved in this browser'}catch{el('status').textContent='Download notes before closing'}}
+notes.oninput=save
+el('note').onclick=()=>{
+ v.pause()
+ const s=sceneAt(v.currentTime)
+ notes.value+=(notes.value?'\n':'')+stamp()+'  '+s.heading+'  [source '+time(s.stream)+']  — '
+ notes.focus();notes.setSelectionRange(notes.value.length,notes.value.length);notes.scrollTop=notes.scrollHeight;save()
+}
+el('save').onclick=()=>{
+ const a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob(['Blood Angels vs Necrons · Cut 08 · 24 fps\n\n',notes.value],{type:'text/plain;charset=utf-8'}))
+ a.download='Blood-Angels-Necrons-Cut-08-notes.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000)
+}
+v.onloadedmetadata=()=>{el('quality').textContent=v.videoHeight+'p  /  24 fps';sync()}
+v.ontimeupdate=v.onseeked=v.onpause=sync
+v.querySelectorAll('source')[1].onerror=()=>el('message').textContent='Open Review.html in the extracted review folder with the MP4 files beside it.'
+build('scenes')
+</script></body></html>
