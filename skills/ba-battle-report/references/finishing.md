@@ -1,4 +1,10 @@
-# Production lessons from Cuts 12–26
+# Production lessons from Cuts 12–27
+
+## Build the master from separate tracks
+
+Follow the [Cut 27 example](../../../cut27/README.md). Save a narrator-only print alongside music, table, effects, set-piece effects and radio, all starting at frame zero. Keep a picture-only master. Back up private tracks outside Git and record the file hashes. Check the source of each sample and compare the actual sound events with their cue sheets.
+
+When removing licensed audio, omit the whole channel. A caption can end before the last reflection and a crossfade can retain a fragment. Avoid carrying an old alternate mix into the player. Check every VOX insert against the approved WAV, including silent gaps. Compare video stream hashes, subtitle times, chapter boundaries, individual cue levels, integrated loudness and true peak after encoding.
 
 Use these decisions for future games. The times, armies, score and audio readings are specific to this example. Match the user's runtime and preserve previous versions.
 

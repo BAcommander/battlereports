@@ -1,6 +1,6 @@
 # Cut 26 · Sawyer · Grimdark · 09:59
 
-**Latest audio** · [Listen to all 22 new calls](vox/saved/All-22.mp3) · [Use the exact WAVs](vox/saved/README.md) · [Release checks](vox/RIGHTS.md)
+**[Current Cut 27 master](../cut27/README.md)** · [Listen to all 22 new calls](vox/saved/All-22.mp3) · [Use the exact WAVs](vox/saved/README.md) · [Release checks](vox/RIGHTS.md)
 
 The links below describe the original mix with 19 legacy game recordings. The separate VOX listening copy replaces all 22 calls and updates the Chaplain and “No Mercy!” captions. See the [rebuild notes](vox/audition/README.md).
 

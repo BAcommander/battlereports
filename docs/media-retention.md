@@ -1,6 +1,8 @@
 # Keeping review files small
 
-The two complete local players in this checkout are [Cut 26 with Sawyer](../cut26/review/Full.html) and [Cut 25 with local narration](../cut25/review/Review.html). Clone the project and open the HTML files locally. Each player includes a 720p film and the playback files it needs.
+Open the [Cut 27 player](../cut27/review/Review.html) from the checkout for the current 720p film. It uses the earlier picture assets and navigation data, with one new soundtrack. [Cut 26](../cut26/review/Full.html) and [Cut 25](../cut25/review/Review.html) remain internal references with historical radio.
+
+Back up the isolated narrator export and production stems privately. A Git pull restores the finished film, scripts, selected VOX and [checksums](../cut27/audio.json). See [Cut 27](../cut27/README.md) for the exact private path needed to reproduce the master.
 
 ## Future cuts
 

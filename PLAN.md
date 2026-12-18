@@ -1,10 +1,14 @@
 # Battle report handoff
 
-## Current handoff · Cut 26 with new VOX
+## Current handoff · Cut 27
+
+[Master](cut27/review/Blood-Angels-vs-Necrons-Cut27.mp4) · [Review player](cut27/review/Review.html) · [Rebuild and checks](cut27/README.md) · [Source hashes](cut27/audio.json)
+
+The master now uses six separate tracks. John supplied the original isolated Sawyer export from the recording PC. Keep `work/cut26/full-voice.wav` backed up privately on each production machine. The latest player has one mix and a dedicated No Mercy jump. Earlier players still reference game recordings.
 
 Start with the [22 saved calls](cut26/vox/saved/README.md), [listening reel](cut26/vox/saved/All-22.mp3) and [production notes](cut26/vox/audition/README.md). Six Combat selections plus R020 “No Mercy!” have explicit keeps. The other 15 calls have no separate verdict. Keep R014 human under the metal and R015 with the Chaplain. Sawyer and The Sixth Point stay in place.
 
-Before publication, work through the [rights checklist](cut26/vox/RIGHTS.md). The next master needs the saved VOX on a separate channel, verified pictures and a check of the matching captions. The full 720p VOX listening copy is local. The tracked Cut 26 film is the original reference. Earlier handoffs below describe previous cuts.
+Before publication, work through the [remaining rights checks](cut26/vox/RIGHTS.md), especially the [photo inventory](cut26/vox/Photo-checklist.csv). The VOX channel and caption checks are complete in Cut 27. Earlier handoffs below describe previous cuts.
 
 ## Cut 23 · Full review before paid narration
 
