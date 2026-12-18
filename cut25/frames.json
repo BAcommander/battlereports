@@ -1,0 +1,50 @@
+{
+  "fps": 24,
+  "burst": [
+    10991
+  ],
+  "shots": [
+    {
+      "volley": 1,
+      "shot": 1,
+      "launch": 10972,
+      "contact": 10977
+    },
+    {
+      "volley": 1,
+      "shot": 2,
+      "launch": 10979,
+      "contact": 10983
+    },
+    {
+      "volley": 1,
+      "shot": 3,
+      "launch": 10986,
+      "contact": 10990
+    },
+    {
+      "volley": 1,
+      "shot": 4,
+      "launch": 10992,
+      "contact": 10997
+    },
+    {
+      "volley": 2,
+      "shot": 1,
+      "launch": 11046,
+      "contact": 11052
+    },
+    {
+      "volley": 2,
+      "shot": 2,
+      "launch": 11057,
+      "contact": 11062
+    },
+    {
+      "volley": 2,
+      "shot": 3,
+      "launch": 11067,
+      "contact": 11072
+    }
+  ]
+}

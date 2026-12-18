@@ -1,0 +1,505 @@
+film_s,layer,duration,gain_db,pan
+136.722,Swing,0.235,-27.93,-0.36
+136.93,scythe,0.97,-20.93,0.36
+136.977,Wall reflection,0.97,-30.93,0.58
+137.051,Wall reflection,0.97,-34.93,-0.58
+137.0599,Metal fragments,0.32,-40.14,-0.34
+137.1056,Metal fragments,0.32,-35.92,0.74
+137.134,Wall reflection,0.97,-38.93,0.58
+137.1896,Metal fragments,0.32,-36.2,0.49
+137.2046,Metal fragments,0.32,-35.46,-0.15
+137.222,Metal fragments,0.32,-37.46,0.56
+137.3203,Metal fragments,0.32,-36.68,0.66
+137.3425,Metal fragments,0.32,-37.48,0.3
+137.832,Swing,0.235,-28.53,-0.36
+138.04,scythe,0.97,-21.53,0.36
+138.087,Wall reflection,0.97,-31.53,0.58
+138.1207,Metal fragments,0.32,-40.63,-0.48
+138.161,Wall reflection,0.97,-35.53,-0.58
+138.222,Metal fragments,0.32,-37.43,-0.27
+138.225,Metal fragments,0.32,-38.4,-0.28
+138.244,Wall reflection,0.97,-39.53,0.58
+138.2584,Metal fragments,0.32,-37.73,0.3
+138.3127,Metal fragments,0.32,-37.84,-0.3
+138.4164,Metal fragments,0.32,-38.38,-0.42
+138.4222,Metal fragments,0.32,-41.19,-0.42
+138.712,Swing,0.235,-27.69,-0.36
+138.92,scythe,0.97,-20.69,0.36
+138.967,Wall reflection,0.97,-30.69,0.58
+138.9746,Metal fragments,0.32,-35.15,0.62
+139.041,Wall reflection,0.97,-34.69,-0.58
+139.1039,Metal fragments,0.32,-36.66,-0.24
+139.1226,Metal fragments,0.32,-39.91,-0.24
+139.124,Wall reflection,0.97,-38.69,0.58
+139.1657,Metal fragments,0.32,-37.85,-0.24
+139.1834,Metal fragments,0.32,-35.06,0.62
+139.2863,Metal fragments,0.32,-37.28,0.05
+139.3108,Metal fragments,0.32,-36.86,0.26
+139.72,Ballistus detonation,2.32,-16.1,0.24
+139.7488,Metal fragments,0.32,-35.4,0.42
+139.7688,Metal fragments,0.32,-31.41,0.48
+139.791,Ballistus detonation,2.32,-21.6,-0.25
+139.7991,Metal fragments,0.32,-35.89,-0.36
+139.8092,Metal fragments,0.32,-32.89,0.51
+139.81,Burning hull,2.32,-32,0.24
+139.8409,Metal fragments,0.32,-33.69,0.55
+139.843,Metal fragments,0.32,-36.13,-0.0
+139.8464,Metal fragments,0.32,-33.58,-0.18
+139.8729,Metal fragments,0.32,-36.09,-0.16
+139.8889,Metal fragments,0.32,-31.49,0.08
+139.893,Ballistus detonation,2.32,-24.3,-0.24
+139.9111,Metal fragments,0.32,-36.22,0.29
+139.9147,Metal fragments,0.32,-34.62,0.69
+139.9525,Metal fragments,0.32,-34.7,0.6
+139.9703,Metal fragments,0.32,-34.15,-0.02
+139.9741,Metal fragments,0.32,-36.5,0.38
+139.9999,Metal fragments,0.32,-31.74,0.55
+140.0219,Metal fragments,0.32,-32.46,0.58
+140.0263,Metal fragments,0.32,-35.19,-0.48
+140.0281,Metal fragments,0.32,-33.87,-0.22
+140.0334,Metal fragments,0.32,-36.57,-0.24
+140.0432,Metal fragments,0.32,-36.95,-0.19
+140.052,Swing,0.235,-27.62,-0.36
+140.068,Metal fragments,0.32,-31.79,0.44
+140.0914,Metal fragments,0.32,-31.92,0.07
+140.1117,Metal fragments,0.32,-31.41,0.47
+140.1238,Metal fragments,0.32,-33.82,-0.09
+140.1265,Metal fragments,0.32,-34.42,0.24
+140.26,slice,0.97,-20.62,0.36
+140.298,Metal fragments,0.32,-39.2,-0.13
+140.3021,Metal fragments,0.32,-37.15,0.01
+140.307,Wall reflection,0.97,-30.62,0.58
+140.381,Wall reflection,0.97,-34.62,-0.58
+140.464,Wall reflection,0.97,-38.62,0.58
+140.5013,Metal fragments,0.32,-40.57,-0.08
+140.6113,Metal fragments,0.32,-39.66,-0.12
+140.6176,Metal fragments,0.32,-38.59,0.15
+140.6393,Metal fragments,0.32,-35.83,0.61
+140.6567,Metal fragments,0.32,-39.73,0.15
+140.892,Swing,0.235,-27.7,-0.36
+141.1,slice,0.97,-20.7,0.36
+141.1345,Metal fragments,0.32,-35.36,-0.03
+141.147,Wall reflection,0.97,-30.7,0.58
+141.2006,Metal fragments,0.32,-39.73,0.43
+141.221,Wall reflection,0.97,-34.7,-0.58
+141.304,Wall reflection,0.97,-38.7,0.58
+141.331,Metal fragments,0.32,-37.25,0.58
+141.3972,Metal fragments,0.32,-38.54,0.43
+141.4166,Metal fragments,0.32,-40.13,-0.28
+141.4676,Metal fragments,0.32,-40.01,0.23
+141.4701,Metal fragments,0.32,-35.78,0.74
+148.152,Swing,0.235,-24.13,-0.36
+148.36,maul,0.97,-17.13,0.36
+148.3835,Metal fragments,0.32,-34.14,-0.14
+148.3992,Metal fragments,0.32,-31.22,0.37
+148.407,Wall reflection,0.97,-27.13,0.58
+148.4345,Metal fragments,0.32,-35.08,0.36
+148.481,Wall reflection,0.97,-31.13,-0.58
+148.5281,Metal fragments,0.32,-33.23,0.32
+148.564,Wall reflection,0.97,-35.13,0.58
+148.6567,Metal fragments,0.32,-32.26,0.48
+148.6961,Metal fragments,0.32,-33.05,-0.23
+148.7161,Metal fragments,0.32,-32.59,0.24
+148.732,Swing,0.235,-24.71,-0.36
+148.94,maul,0.97,-17.71,0.36
+148.965,Metal fragments,0.32,-32.17,0.11
+148.987,Wall reflection,0.97,-27.71,0.58
+149.0456,Metal fragments,0.32,-35.55,-0.1
+149.061,Wall reflection,0.97,-31.71,-0.58
+149.0823,Metal fragments,0.32,-37.3,0.04
+149.0917,Metal fragments,0.32,-36.42,0.08
+149.144,Wall reflection,0.97,-35.71,0.58
+149.1447,Metal fragments,0.32,-31.77,-0.2
+149.1518,Metal fragments,0.32,-32.04,0.2
+149.2281,Metal fragments,0.32,-31.95,0.31
+149.392,Swing,0.235,-23.82,-0.36
+149.6,maul,0.97,-16.82,0.36
+149.647,Wall reflection,0.97,-26.82,0.58
+149.7042,Metal fragments,0.32,-32.8,0.13
+149.7142,Metal fragments,0.32,-33.46,0.21
+149.721,Wall reflection,0.97,-30.82,-0.58
+149.7294,Metal fragments,0.32,-33.3,-0.41
+149.7323,Metal fragments,0.32,-36.41,0.3
+149.804,Wall reflection,0.97,-34.82,0.58
+149.8901,Metal fragments,0.32,-32.63,-0.22
+149.8994,Metal fragments,0.32,-32.74,-0.02
+149.9173,Metal fragments,0.32,-35.74,-0.4
+211.352,Swing,0.235,-27.74,-0.36
+211.56,scythe,0.97,-20.74,0.36
+211.607,Wall reflection,0.97,-30.74,0.58
+211.681,Wall reflection,0.97,-34.74,-0.58
+211.7098,Metal fragments,0.32,-40.54,-0.43
+211.7131,Metal fragments,0.32,-38.08,-0.49
+211.752,Metal fragments,0.32,-34.85,0.52
+211.7535,Metal fragments,0.32,-39.14,0.52
+211.764,Wall reflection,0.97,-38.74,0.58
+211.7768,Metal fragments,0.32,-36.22,0.0
+211.8657,Metal fragments,0.32,-37.22,0.24
+211.9755,Metal fragments,0.32,-35.51,0.42
+212.102,Swing,0.235,-28.27,-0.36
+212.31,scythe,0.97,-21.27,0.36
+212.357,Wall reflection,0.97,-31.27,0.58
+212.4024,Metal fragments,0.32,-39.25,0.44
+212.431,Wall reflection,0.97,-35.27,-0.58
+212.5057,Metal fragments,0.32,-39.17,-0.43
+212.514,Wall reflection,0.97,-39.27,0.58
+212.5575,Metal fragments,0.32,-36.81,0.45
+212.5952,Metal fragments,0.32,-39.47,0.65
+212.6051,Metal fragments,0.32,-41.07,-0.23
+212.6575,Metal fragments,0.32,-37.33,-0.24
+212.7039,Metal fragments,0.32,-35.35,0.1
+212.872,Swing,0.235,-28.57,-0.36
+213.08,scythe,0.97,-21.57,0.36
+213.127,Wall reflection,0.97,-31.57,0.58
+213.1982,Metal fragments,0.32,-36.04,-0.21
+213.201,Wall reflection,0.97,-35.57,-0.58
+213.2231,Metal fragments,0.32,-37.62,0.61
+213.284,Wall reflection,0.97,-39.57,0.58
+213.3543,Metal fragments,0.32,-40.9,-0.41
+213.3577,Metal fragments,0.32,-36.91,0.72
+213.359,Metal fragments,0.32,-39.14,0.22
+213.4379,Metal fragments,0.32,-37.11,0.06
+213.4807,Metal fragments,0.32,-41.19,0.17
+215.302,Swing,0.235,-26.22,-0.36
+215.51,hammer,0.97,-19.22,0.36
+215.5348,Metal fragments,0.32,-37.2,-0.23
+215.557,Wall reflection,0.97,-29.22,0.58
+215.5672,Metal fragments,0.32,-34.52,-0.25
+215.6017,Metal fragments,0.32,-34.69,0.03
+215.631,Wall reflection,0.97,-33.22,-0.58
+215.6685,Metal fragments,0.32,-37.65,0.39
+215.669,Metal fragments,0.32,-36.83,0.47
+215.6862,Metal fragments,0.32,-38.92,-0.43
+215.714,Wall reflection,0.97,-37.22,0.58
+215.911,Metal fragments,0.32,-33.74,-0.3
+216.332,Swing,0.235,-26.42,-0.36
+216.54,hammer,0.97,-19.42,0.36
+216.5684,Metal fragments,0.32,-36.01,-0.35
+216.587,Wall reflection,0.97,-29.42,0.58
+216.5984,Metal fragments,0.32,-34.96,-0.21
+216.661,Wall reflection,0.97,-33.42,-0.58
+216.6869,Metal fragments,0.32,-36.21,-0.22
+216.7174,Metal fragments,0.32,-34.63,0.04
+216.744,Wall reflection,0.97,-37.42,0.58
+216.8031,Metal fragments,0.32,-36.92,-0.33
+216.8224,Metal fragments,0.32,-37.05,-0.34
+216.8886,Metal fragments,0.32,-38.25,-0.11
+219.272,Swing,0.235,-27.92,0.28
+219.48,slice,0.97,-20.92,-0.28
+219.5102,Metal fragments,0.32,-37.62,-0.2
+219.5124,Metal fragments,0.32,-39.65,-0.06
+219.5194,Metal fragments,0.32,-40.73,0.14
+219.527,Wall reflection,0.97,-30.92,0.42
+219.601,Wall reflection,0.97,-34.92,-0.42
+219.684,Wall reflection,0.97,-38.92,0.42
+219.7989,Metal fragments,0.32,-39.32,-0.14
+219.8664,Metal fragments,0.32,-37.83,-0.49
+219.883,Metal fragments,0.32,-36.26,-0.03
+219.8958,Metal fragments,0.32,-36.88,0.29
+220.612,Swing,0.235,-27.84,0.28
+220.82,slice,0.97,-20.84,-0.28
+220.8526,Metal fragments,0.32,-38.52,-0.26
+220.867,Wall reflection,0.97,-30.84,0.42
+220.9317,Metal fragments,0.32,-36.79,0.13
+220.9368,Metal fragments,0.32,-39.03,0.02
+220.941,Wall reflection,0.97,-34.84,-0.42
+221.024,Wall reflection,0.97,-38.84,0.42
+221.0761,Metal fragments,0.32,-36.36,0.37
+221.1011,Metal fragments,0.32,-37.47,-0.28
+221.1452,Metal fragments,0.32,-35.11,-0.47
+221.152,Swing,0.235,-27.86,0.28
+221.2207,Metal fragments,0.32,-35.39,-0.01
+221.36,slice,0.97,-20.86,-0.28
+221.407,Wall reflection,0.97,-30.86,0.42
+221.4279,Metal fragments,0.32,-39.31,0.11
+221.481,Wall reflection,0.97,-34.86,-0.42
+221.5602,Metal fragments,0.32,-35.96,-0.55
+221.564,Wall reflection,0.97,-38.86,0.42
+221.5976,Metal fragments,0.32,-37.43,-0.47
+221.6259,Metal fragments,0.32,-35.04,0.33
+221.6868,Metal fragments,0.32,-37.07,0.34
+221.6885,Metal fragments,0.32,-39.0,-0.05
+221.7621,Metal fragments,0.32,-39.68,0.22
+221.972,Swing,0.235,-28.55,0.28
+222.18,slice,0.97,-21.55,-0.28
+222.227,Wall reflection,0.97,-31.55,0.42
+222.301,Wall reflection,0.97,-35.55,-0.42
+222.3027,Metal fragments,0.32,-37.19,-0.61
+222.384,Wall reflection,0.97,-39.55,0.42
+222.3891,Metal fragments,0.32,-38.97,0.33
+222.3917,Metal fragments,0.32,-37.27,0.13
+222.402,Swing,0.235,-28.24,0.28
+222.4153,Metal fragments,0.32,-38.31,-0.06
+222.4545,Metal fragments,0.32,-39.08,-0.2
+222.4843,Metal fragments,0.32,-37.7,0.17
+222.5228,Metal fragments,0.32,-36.76,-0.56
+222.61,slice,0.97,-21.24,-0.28
+222.6342,Metal fragments,0.32,-37.38,0.4
+222.657,Wall reflection,0.97,-31.24,0.42
+222.685,Metal fragments,0.32,-41.06,-0.17
+222.731,Wall reflection,0.97,-35.24,-0.42
+222.814,Wall reflection,0.97,-39.24,0.42
+222.8169,Metal fragments,0.32,-37.17,0.36
+222.8521,Metal fragments,0.32,-39.23,-0.25
+222.9843,Metal fragments,0.32,-38.11,-0.58
+223.0046,Metal fragments,0.32,-36.39,-0.31
+223.0179,Metal fragments,0.32,-35.93,0.09
+329.18,gauss,0.81,-22.3,0.22
+329.354,Contact,0.81,-24.3,-0.16
+329.699,gauss,0.81,-22.07,0.31
+329.873,Contact,0.81,-24.07,-0.16
+330.218,gauss,0.81,-21.84,0.22
+330.392,Contact,0.81,-23.84,-0.16
+330.737,gauss,0.81,-22.3,0.31
+330.911,Contact,0.81,-24.3,-0.16
+331.312,Swing,0.235,-30,-0.11
+331.52,slice,0.97,-23,0.11
+331.5658,Metal fragments,0.32,-42.17,0.08
+331.567,Wall reflection,0.97,-33,0.52
+331.5806,Metal fragments,0.32,-40.69,-0.34
+331.6316,Metal fragments,0.32,-41.6,-0.28
+331.641,Wall reflection,0.97,-37,-0.52
+331.6546,Metal fragments,0.32,-42.12,-0.36
+331.7155,Metal fragments,0.32,-37.91,-0.24
+331.724,Wall reflection,0.97,-41,0.52
+331.7428,Metal fragments,0.32,-40.07,-0.46
+331.7487,Metal fragments,0.32,-42.53,-0.56
+335.57,cannon,0.81,-18.9,-0.07
+335.617,Wall reflection,0.81,-28.9,0.47
+335.691,Wall reflection,0.81,-32.9,-0.47
+335.774,Wall reflection,0.81,-36.9,0.47
+335.9,cannon,0.81,-18.9,-0.07
+335.92,Contact,0.81,-20.9,-0.32
+335.947,Wall reflection,0.81,-28.9,0.47
+336.021,Wall reflection,0.81,-32.9,-0.47
+336.104,Wall reflection,0.81,-36.9,0.47
+336.23,cannon,0.81,-18.9,-0.07
+336.25,Contact,0.81,-20.9,-0.32
+336.277,Wall reflection,0.81,-28.9,0.47
+336.351,Wall reflection,0.81,-32.9,-0.47
+336.372,Swing,0.235,-25.2,0.51
+336.434,Wall reflection,0.81,-36.9,0.47
+336.58,Contact,0.81,-20.9,-0.32
+336.58,wreck,0.97,-18.2,-0.51
+336.6037,Metal fragments,0.32,-36.58,0.34
+336.627,Wall reflection,0.97,-28.2,0.36
+336.701,Wall reflection,0.97,-32.2,-0.36
+336.7191,Metal fragments,0.32,-36.52,0.37
+336.7329,Metal fragments,0.32,-37.78,-0.2
+336.784,Wall reflection,0.97,-36.2,0.36
+336.7961,Metal fragments,0.32,-34.64,0.43
+336.8316,Metal fragments,0.32,-37.99,0.09
+336.9667,Metal fragments,0.32,-34.15,-0.31
+336.9904,Metal fragments,0.32,-36.75,-0.01
+337.38,missile,0.81,-23.8,-0.07
+337.608,missile,0.81,-23.8,-0.07
+337.8,Contact,0.81,-25.8,-0.32
+338.028,Contact,0.81,-25.8,-0.32
+339.3,bolter,0.81,-25.7,-0.38
+339.415,bolter,0.81,-25.7,-0.38
+339.52,Contact,0.81,-27.7,-0.32
+339.53,bolter,0.81,-25.7,-0.38
+339.635,Contact,0.81,-27.7,-0.32
+339.645,bolter,0.81,-25.7,-0.38
+339.75,Contact,0.81,-27.7,-0.32
+339.76,bolter,0.81,-25.7,-0.38
+339.865,Contact,0.81,-27.7,-0.32
+339.875,bolter,0.81,-25.7,-0.38
+339.98,Contact,0.81,-27.7,-0.32
+339.99,bolter,0.81,-25.7,-0.38
+340.095,Contact,0.81,-27.7,-0.32
+340.105,bolter,0.81,-25.7,-0.38
+340.21,Contact,0.81,-27.7,-0.32
+340.22,bolter,0.81,-25.7,-0.38
+340.325,Contact,0.81,-27.7,-0.32
+340.335,bolter,0.81,-25.7,-0.38
+340.44,Contact,0.81,-27.7,-0.32
+340.45,bolter,0.81,-25.7,-0.38
+340.555,Contact,0.81,-27.7,-0.32
+340.565,bolter,0.81,-25.7,-0.38
+340.67,Contact,0.81,-27.7,-0.32
+340.68,bolter,0.81,-25.7,-0.38
+340.785,Contact,0.81,-27.7,-0.32
+340.795,bolter,0.81,-25.7,-0.38
+340.9,Contact,0.81,-27.7,-0.32
+340.91,bolter,0.81,-25.7,-0.38
+341.015,Contact,0.81,-27.7,-0.32
+341.025,bolter,0.81,-25.7,-0.38
+341.13,Contact,0.81,-27.7,-0.32
+341.245,Contact,0.81,-27.7,-0.32
+341.362,Swing,0.235,-27.2,0.45
+341.57,hammer,0.97,-20.2,-0.45
+341.617,Wall reflection,0.97,-30.2,0.38
+341.6261,Metal fragments,0.32,-38.12,-0.23
+341.6318,Metal fragments,0.32,-39.86,-0.74
+341.6339,Metal fragments,0.32,-38.14,-0.02
+341.691,Wall reflection,0.97,-34.2,-0.38
+341.6974,Metal fragments,0.32,-38.04,0.04
+341.7177,Metal fragments,0.32,-34.63,-0.45
+341.7534,Metal fragments,0.32,-36.21,-0.22
+341.774,Wall reflection,0.97,-38.2,0.38
+341.7933,Metal fragments,0.32,-39.86,-0.73
+363.712,Swing,0.235,-26.48,-0.04
+363.92,hammer,0.97,-19.48,0.04
+363.967,Wall reflection,0.97,-29.48,0.5
+363.9904,Metal fragments,0.32,-39.21,-0.13
+364.041,Wall reflection,0.97,-33.48,-0.5
+364.0427,Metal fragments,0.32,-35.8,0.09
+364.106,Metal fragments,0.32,-39.29,-0.31
+364.124,Wall reflection,0.97,-37.48,0.5
+364.1986,Metal fragments,0.32,-34.89,-0.25
+364.1992,Metal fragments,0.32,-34.54,-0.13
+364.2468,Metal fragments,0.32,-38.8,-0.39
+364.3338,Metal fragments,0.32,-39.25,-0.1
+364.452,Swing,0.235,-26.4,-0.04
+364.66,hammer,0.97,-19.4,0.04
+364.707,Wall reflection,0.97,-29.4,0.5
+364.7133,Metal fragments,0.32,-35.45,0.31
+364.781,Wall reflection,0.97,-33.4,-0.5
+364.8078,Metal fragments,0.32,-33.5,-0.15
+364.8464,Metal fragments,0.32,-37.76,-0.12
+364.852,Swing,0.235,-27.85,-0.04
+364.864,Wall reflection,0.97,-37.4,0.5
+364.8973,Metal fragments,0.32,-35.95,-0.12
+364.9071,Metal fragments,0.32,-35.11,-0.13
+364.9429,Metal fragments,0.32,-33.62,0.22
+365.0109,Metal fragments,0.32,-37.51,0.57
+365.06,slice,0.97,-20.85,0.04
+365.107,Wall reflection,0.97,-30.85,0.5
+365.1226,Metal fragments,0.32,-39.07,-0.29
+365.1299,Metal fragments,0.32,-38.11,0.13
+365.144,Metal fragments,0.32,-39.38,-0.39
+365.181,Wall reflection,0.97,-34.85,-0.5
+365.264,Wall reflection,0.97,-38.85,0.5
+365.2666,Metal fragments,0.32,-39.19,0.34
+365.2868,Metal fragments,0.32,-38.42,-0.09
+365.342,Swing,0.235,-26.99,-0.04
+365.3875,Metal fragments,0.32,-37.25,0.25
+365.4135,Metal fragments,0.32,-39.83,-0.48
+365.55,hammer,0.97,-19.99,0.04
+365.597,Wall reflection,0.97,-29.99,0.5
+365.6137,Metal fragments,0.32,-34.67,-0.54
+365.6398,Metal fragments,0.32,-39.36,0.46
+365.6513,Metal fragments,0.32,-39.27,-0.04
+365.6651,Metal fragments,0.32,-36.44,-0.16
+365.671,Wall reflection,0.97,-33.99,-0.5
+365.7306,Metal fragments,0.32,-39.51,-0.1
+365.754,Wall reflection,0.97,-37.99,0.5
+365.832,Swing,0.235,-26.61,-0.04
+365.8524,Metal fragments,0.32,-37.76,0.49
+365.9376,Metal fragments,0.32,-35.68,0.02
+366.04,hammer,0.97,-19.61,0.04
+366.087,Wall reflection,0.97,-29.61,0.5
+366.1032,Metal fragments,0.32,-39.34,-0.4
+366.1185,Metal fragments,0.32,-34.95,-0.31
+366.161,Wall reflection,0.97,-33.61,-0.5
+366.2053,Metal fragments,0.32,-37.31,0.37
+366.244,Wall reflection,0.97,-37.61,0.5
+366.272,Swing,0.235,-28.02,-0.04
+366.2871,Metal fragments,0.32,-35.42,-0.14
+366.3442,Metal fragments,0.32,-35.29,-0.5
+366.4375,Metal fragments,0.32,-39.22,-0.05
+366.4466,Metal fragments,0.32,-39.55,-0.53
+366.48,slice,0.97,-21.02,0.04
+366.527,Wall reflection,0.97,-31.02,0.5
+366.5543,Metal fragments,0.32,-37.69,-0.0
+366.5678,Metal fragments,0.32,-37.91,-0.37
+366.59,Necron ranks collapse,2.14,-22,-0.11
+366.601,Wall reflection,0.97,-35.02,-0.5
+366.6091,Metal fragments,0.32,-41.0,-0.39
+366.6126,Metal fragments,0.32,-38.91,0.52
+366.6316,Metal fragments,0.32,-39.2,0.25
+366.6814,Metal fragments,0.32,-38.14,0.25
+366.684,Wall reflection,0.97,-39.02,0.5
+366.8371,Metal fragments,0.32,-39.54,-0.0
+366.9923,Metal fragments,0.32,-36.97,-0.18
+367.0734,Metal fragments,0.32,-32.91,0.0
+367.0749,Metal fragments,0.32,-33.86,0.2
+367.0815,Metal fragments,0.32,-33.03,0.13
+367.1073,Metal fragments,0.32,-35.05,0.24
+367.1155,Metal fragments,0.32,-34.14,-0.45
+367.1168,Metal fragments,0.32,-37.66,-0.51
+367.1814,Metal fragments,0.32,-37.23,-0.07
+367.1887,Metal fragments,0.32,-33.46,0.39
+367.211,Metal fragments,0.32,-32.86,-0.17
+367.2115,Metal fragments,0.32,-34.77,0.53
+367.2184,Metal fragments,0.32,-34.33,-0.45
+367.2235,Metal fragments,0.32,-36.04,0.05
+367.2621,Metal fragments,0.32,-32.34,-0.6
+367.283,Metal fragments,0.32,-32.26,-0.13
+367.2963,Metal fragments,0.32,-32.93,0.35
+367.3299,Metal fragments,0.32,-32.17,0.43
+367.357,Metal fragments,0.32,-37.39,-0.55
+392.39,gauss,0.81,-22.3,0.22
+392.56,Contact,0.81,-24.3,-0.16
+392.947,gauss,0.81,-22.07,0.31
+393.117,Contact,0.81,-24.07,-0.16
+393.504,gauss,0.81,-21.84,0.22
+393.674,Contact,0.81,-23.84,-0.16
+394.061,gauss,0.81,-22.3,0.31
+394.231,Contact,0.81,-24.3,-0.16
+394.618,gauss,0.81,-22.07,0.22
+394.788,Contact,0.81,-24.07,-0.16
+395.04,Guard down,1.1189,-24.5,-0.28
+396.31,splash,0.81,-25.2,0.22
+396.47,Contact,0.81,-27.2,-0.16
+396.64,splash,0.81,-25.2,0.31
+396.8,Contact,0.81,-27.2,-0.16
+400.01,crawler,0.81,-22.3,0.22
+400.22,Contact,0.81,-24.3,-0.16
+400.5,crawler,0.81,-22.07,0.31
+400.522,Swing,0.235,-27.4,0.28
+400.71,Contact,0.81,-24.07,-0.16
+400.73,hammer,0.97,-20.4,-0.28
+400.7645,Metal fragments,0.32,-39.19,-0.72
+400.7646,Metal fragments,0.32,-39.21,0.2
+400.777,Wall reflection,0.97,-30.4,0.42
+400.8196,Metal fragments,0.32,-35.49,0.35
+400.851,Wall reflection,0.97,-34.4,-0.42
+400.8541,Metal fragments,0.32,-36.75,0.38
+400.934,Wall reflection,0.97,-38.4,0.42
+401.0723,Metal fragments,0.32,-35.11,0.35
+401.0874,Metal fragments,0.32,-37.56,-0.19
+401.1186,Metal fragments,0.32,-39.66,0.38
+422.662,Swing,0.235,-28.18,-0.04
+422.87,slice,0.97,-21.18,0.04
+422.8923,Metal fragments,0.32,-36.19,0.34
+422.917,Wall reflection,0.97,-31.18,0.5
+422.9317,Metal fragments,0.32,-36.98,0.06
+422.9907,Metal fragments,0.32,-38.04,-0.21
+422.991,Wall reflection,0.97,-35.18,-0.5
+423.074,Wall reflection,0.97,-39.18,0.5
+423.1942,Metal fragments,0.32,-40.41,-0.39
+423.2143,Metal fragments,0.32,-37.79,0.61
+423.2512,Metal fragments,0.32,-39.31,-0.57
+423.2688,Metal fragments,0.32,-38.36,-0.28
+423.362,Swing,0.235,-28.57,-0.04
+423.57,slice,0.97,-21.57,0.04
+423.6002,Metal fragments,0.32,-35.7,0.22
+423.617,Wall reflection,0.97,-31.57,0.5
+423.691,Wall reflection,0.97,-35.57,-0.5
+423.7239,Metal fragments,0.32,-40.66,-0.16
+423.73,Szeras vocal collapse,1.0909,-20.7,0.04
+423.7563,Metal fragments,0.32,-36.96,0.05
+423.774,Wall reflection,0.97,-39.57,0.5
+423.776,Metal fragments,0.32,-34.04,0.24
+423.777,Wall reflection,1.0909,-30,0.5
+423.81,Power discharge,1.6,-23.6,-0.23
+423.8101,Metal fragments,0.32,-37.51,-0.48
+423.8118,Metal fragments,0.32,-37.33,-0.44
+423.8455,Metal fragments,0.32,-39.43,-0.08
+423.851,Wall reflection,1.0909,-34,-0.5
+423.8706,Metal fragments,0.32,-37.32,0.03
+423.879,Metal fragments,0.32,-38.49,0.22
+423.9022,Metal fragments,0.32,-36.57,0.38
+423.9097,Metal fragments,0.32,-37.58,0.64
+423.934,Wall reflection,1.0909,-38,0.5
+423.9685,Metal fragments,0.32,-36.31,0.41
+423.9718,Metal fragments,0.32,-33.76,0.59
+423.98,Metal fragments,0.32,-37.29,0.14
+424.067,Metal fragments,0.32,-35.56,-0.42
+424.0716,Metal fragments,0.32,-38.91,-0.18
+424.0852,Metal fragments,0.32,-33.57,0.53
+424.0899,Metal fragments,0.32,-36.07,0.45
+467.5,Centre Ground,0.89,-35.0,0
+467.6,Centre Ground,0.89,-34.7,0

@@ -1,4 +1,4 @@
-# Production lessons from Cuts 12–23
+# Production lessons from Cuts 12–25
 
 Use these decisions for future games. The times, armies, score and audio readings are specific to this example. Match the user's runtime and preserve previous versions.
 
@@ -16,7 +16,15 @@ Use these decisions for future games. The times, armies, score and audio reading
 - Preserve the original editor export. Verify its source revision, stable cue IDs and original text. Reconcile earlier drafts with later explicit corrections in a separate record. An old open tab may have missed an approved change. Respect any deliberate new wording or undo. Ask before changing a manual line when the intended wording is ambiguous.
 - Keep one resolved timeline for both local reads, the caption file, the on-screen text and the player. Fit around live dialogue and rolls. Listen to neighbouring lines together, especially sentences split over two cues. Check the radio pulses, music level during speech and the final fade after retiming. Keep film positions separate from the offsets inside reusable recordings.
 - A correction can affect several graphics. In Cut 23, “almost full strength” changed the map banner, side panel, tactical pause and review description. Inspect the rendered frames as well as the text data. Check the protected wording against all outputs.
-- Recompute the offline plan from the film's final wording before estimating new narration. Cut 23 replaced the opening and one mission line, leaving only N003 reusable from the four-line audition. Use `python cut23/script23.py --plan` for this example. Keep credits paused until authorised. Test a fresh checkout with the 720p copy, including seeking, switching voices and exporting notes without a local master.
+- Recompute the offline plan from the film's final wording before estimating new narration. Cut 23 replaced the opening and one mission line, leaving only N003 reusable from the four-line audition. For the latest edit, `python cut25/narration.py --json` checks the player, captions, audition, manual edits and cached takes. The Cut 24 changes affect N041 and N141. The Cut 25 sound repair keeps their timing. Keep credits paused until authorised. Test a fresh checkout with the 720p copy, including seeking, switching voices and exporting notes without a local master.
+
+## Match sound to visible action
+
+- A review timestamp often marks the pause after a problem. Start the check a few seconds earlier. Map the spoken call, movement and impact to the final film clock. Keep intervals for table speech and unit radio intact. Check the second target and the return from a cutaway before moving on.
+- Put new attacks on a common timeline for animation and audio, as in `cut24/sync24.py`. Give melee a wind-up, a contact at the visible blow and a short decay. Separate a ranged weapon’s muzzle flash, travel time, impact and any casualty burst. Give different weapons distinct attacks and leave room for narration.
+- Check reused effects too. Trace calls that actually render, since models can disappear before the last scheduled attack. In `cut25/frames25.py` the Immortals fire four tracers and then three at another squad. Six inherited sounds bunched together and missed the second volley. Compare the effect log to the first visible frame of each launch and contact. Visible tracers can summarise many more dice.
+- For a sound-only correction, isolate the affected stem, preserve overlapping sounds, join in quiet handles and copy the existing video stream. Compare uncompressed audio outside the repair before lossy encoding. Check picture hashes, final peaks, subtitle times and a short in-context clip. Test the 720p player from a checkout without a master as well as the extracted ZIP.
+- Track wound totals from the last confirmed count through damage, saves and the finishing hit. Separate board-centre requirements from nearby objective circles. Mark inferred movement, retain unit identity and centre digits by their visible bounds. Prefer a steady painted-model close-up to shaky handheld footage at the sign-off.
 
 ## Cut 21 review
 

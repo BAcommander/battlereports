@@ -1,6 +1,6 @@
 # Preparing the next BA Commander report
 
-For the current production, start with the [Cut 23 film review](../cut23/review/Review.html) and [resolved recording plan](../cut23/README.md#next-recording-pass). See [Cuts 18–20](../skills/ba-battle-report/references/finishing.md#show-the-finish-on-the-board) for endgame scoring, audio overlap and chapter checks. See the [Cut 15–17 lessons](../skills/ba-battle-report/references/finishing.md#edit-a-decision-around-the-players) for using real table exchanges, tactical pauses, strength graphics and a post-game discussion. This guide covers decisions worth carrying into a different game.
+For the current production, start with the [Cut 25 film review](../cut25/review/Review.html) and [Sawyer recording plan](../cut25/README.md#sawyer-recording-plan). See [Cuts 18–20](../skills/ba-battle-report/references/finishing.md#show-the-finish-on-the-board) for endgame scoring, audio overlap and chapter checks. See the [Cut 15–17 lessons](../skills/ba-battle-report/references/finishing.md#edit-a-decision-around-the-players) for using real table exchanges, tactical pauses, strength graphics and a post-game discussion. This guide covers decisions worth carrying into a different game.
 
 John ruled out Dawn of War recordings for licensing reasons. Use the soundtrack as a listening reference only. For Blood Angels vs Necrons, [The Sixth Point](../cut22/README.md) is the original score in Cut 22. Keep the earlier homemade cues and stock substitutes out of the replacement mix.
 
@@ -8,7 +8,7 @@ John ruled out Dawn of War recordings for licensing reasons. Use the soundtrack 
 
 John chose Sawyer in Grimdark mode. Give him a full, editable transcript with scene times, existing radio and table dialogue, preserved manual wording and a place for delivery notes. Keep an offline draft available while he reviews. Wait for his approval before submitting any new paid narration. The [Cut 22 workflow](../cut22/narration/README.md) keeps each narrator line individually replaceable and groups up to four per scene batch. Never send player dialogue or notes for synthesis.
 
-After the script pass, give John the complete film with local narration and the intended original music. Reconcile saved edits with later confirmations by cue ID. If a line runs long, adjust the surrounding timing while holding live audio in place. Check that the new words agree with the animated graphics, subtitles, review jumps and notes. The [Cut 23 lessons](../skills/ba-battle-report/references/finishing.md#review-the-complete-local-cut) cover this pass.
+After the script pass, give John the complete film with local narration and the intended original music. Reconcile saved edits with later confirmations by cue ID. If a line runs long, adjust the surrounding timing while holding live audio in place. Check that the new words agree with the animated graphics, subtitles, review jumps and notes. Run `python cut25/narration.py` for the Blood Angels vs Necrons handoff. The [Cut 23 lessons](../skills/ba-battle-report/references/finishing.md#review-the-complete-local-cut) cover this pass.
 
 ## Capture the game
 
@@ -26,7 +26,7 @@ Hold the clearest real frame for the count, keep the table microphones, then bri
 
 Draw movement from the history of each visible model. Break trails at teleports or changes of identity. Anchor wrecks to the last sighting, place smoke below live models and keep labels, captions and scores steady. Use faction colours to clarify a fight for an objective, leaving uncertain control in brass. Confirm scoring from the players and scorecard.
 
-For a major reserve arrival, plan the music dip, ground effect, push towards the landing point, portrait hit and return to the map together. Keep the voice reply clear of the narrator. Time short effects against the final audio clock, especially when the reconstruction slows for a dice insert. Review the transitions on both voice tracks.
+For a major reserve arrival, plan the music dip, ground effect, push towards the landing point, portrait hit and return to the map together. Keep the voice reply clear of the narrator. Time short effects against the final audio clock, especially when the reconstruction slows for a dice insert. Review the transitions on both voice tracks. Check inherited attacks for missing or doubled sounds. Follow [the Cut 24–25 combat checks](../skills/ba-battle-report/references/finishing.md#match-sound-to-visible-action) to compare visible launches and contacts against the mix.
 
 ## Build the map
 

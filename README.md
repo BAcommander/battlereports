@@ -4,7 +4,13 @@
 
 Paste a YouTube battle report link into Codex in this checkout. The [BA Commander skill](skills/ba-battle-report/SKILL.md) uses a new folder per video, checks the footage against the lists and scorecard, and guides the edit through to an offline review package. For an explicit invocation, use `$ba-battle-report` followed by the URL.
 
-The [production workflow](skills/ba-battle-report/references/production.md) covers the renderer and evidence checks. The [data guide](skills/ba-battle-report/references/data.md) describes the reusable player. The intake helper needs yt-dlp for YouTube and FFmpeg for stills. Editing and rendering still require a Codex session. Follow the [Cut 23 production lessons](skills/ba-battle-report/references/finishing.md) for animation, scoring and final media checks. Run `python tools/test_battle_review.py` with Node and FFmpeg available to check scoring order, timed source links, portable packaging and media validation offline.
+The [production workflow](skills/ba-battle-report/references/production.md) covers the renderer and evidence checks. The [data guide](skills/ba-battle-report/references/data.md) describes the reusable player. The intake helper needs yt-dlp for YouTube and FFmpeg for stills. Editing and rendering still require a Codex session. Follow the [Cut 25 production lessons](skills/ba-battle-report/references/finishing.md) for animation, scoring and final media checks. Run `python tools/test_battle_review.py` with Node and FFmpeg available to check scoring order, timed source links, portable packaging and media validation offline.
+
+## Blood Angels vs Necrons · Cut 25
+
+[Review Cut 25](cut25/review/Review.html) · [Full 720p film](cut25/review/Review-720p.mp4) · [12-second shooting check](cut25/review/Highlights.mp4) · [Current script](cut24/PLAN.md) · [Sawyer plan and checks](cut25/README.md)
+
+[Cut 24](cut24/README.md) revises combat audio, Overwatch, the Nekrosor wound tracker, Centre Ground, the final score and the closing shot. [Cut 25](cut25/README.md) synchronises both Immortal volleys in The last hold. The 9:59 film keeps the local narration, live table audio, unit radio and original score. Open the player from a local checkout for voice switching, source jumps and notes. The 1080p masters and rebuildable review ZIPs stay local.
 
 ## Blood Angels vs Necrons · Cut 23
 

@@ -1,0 +1,15 @@
+Cut 23 • Grimdark · local • John • 24 fps
+
+02:21:16  First blood  [source 00:59:00]  [Grimdark · local]  — no explosion sound for the dread dying...
+02:28:08  Heroic Intervention  [source 01:02:20]  [Grimdark · local]  — the sfx for the chaplain hitting sounds a big crap, should be more smashy
+02:38:00  Two fronts  [source 01:14:40]  [Grimdark · local]  — rework this so "John starts Turn 2 by calling Assault Doctrine"
+03:37:12  The last few  [source 01:44:10]  [Grimdark · local]  — hit sfx seems poor again?
+05:26:15  Caught in the open  [source 02:24:59]  [Grimdark · local]  — the animation of overwatch seems a bit out of time now with the changed voice over. (i think SFX are wrong timed too)
+05:36:08  A fresh target  [source 02:26:38]  [Grimdark · local]  — sfx seems missing here when the thunderstrike shoots, would be cool to have that health bar with wounds appear like it did before on the nightbringer for the nekronsaur
+06:08:13  One wound  [source 02:38:00]  [Grimdark · local]  — sfx is bad for the hits here agian
+06:35:04  Exposed  [source 02:48:45]  [Grimdark · local]  — sfx are out of sync with animation again i think
+07:07:19  Behind the lines  [source 03:07:40]  [Grimdark · local]  — a scream / necro death sfx when sxertha dies?
+07:52:15  Six behind  [source 03:29:20]  [Grimdark · local]  — for Center ground 1 model needs to be pushed all the way into the center of the battlefield, NOT the objective you highlighted.
+08:32:13  Final score  [source 03:33:20]  [Grimdark · local]  — the numbers put in the circle objective boxes need centred in the circles they look ganky.
+09:53:01  From the table  [source 00:06:25]  [Grimdark · local]  — Where would you have deployed the Nightbringer?
+09:57:20  From the table  [source 00:06:25]  [Grimdark · local]  — the dodgey / shakey hand footage at the end, can we show something better? i don't like it.
