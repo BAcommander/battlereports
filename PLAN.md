@@ -1,5 +1,11 @@
 # Battle report handoff
 
+## Current handoff · Cut 26 with new VOX
+
+Start with the [22 saved calls](cut26/vox/saved/README.md), [listening reel](cut26/vox/saved/All-22.mp3) and [production notes](cut26/vox/audition/README.md). Six Combat selections plus R020 “No Mercy!” have explicit keeps. The other 15 calls have no separate verdict. Keep R014 human under the metal and R015 with the Chaplain. Sawyer and The Sixth Point stay in place.
+
+Before publication, work through the [rights checklist](cut26/vox/RIGHTS.md). The next master needs the saved VOX on a separate channel, verified pictures and a check of the matching captions. The full 720p VOX listening copy is local. The tracked Cut 26 film is the original reference. Earlier handoffs below describe previous cuts.
+
 ## Cut 23 · Full review before paid narration
 
 [Review the film](cut23/review/Review.html) · [Timed script](cut23/PLAN.md) · [Protected wording](cut23/protected-lines.json) · [Rebuild and checks](cut23/README.md)

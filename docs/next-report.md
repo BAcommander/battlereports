@@ -1,5 +1,7 @@
 # Preparing the next BA Commander report
 
+For unit radio, follow the [Combat VOX process](../cut26/vox/audition/README.md) and [saved example](../cut26/vox/saved/README.md). Write original lines for the action. Direct a shout with a specific threat, breath and stressed word. Keep the Necron lead expressive and add metal to the reflections. Match each sound in its mixed scene, then remeasure the encoded result. Keep dry selections, finished stems, decisions and captions together. The [rights checklist](../cut26/vox/RIGHTS.md) separates reference media from reusable production assets.
+
 For the current production, start with the [Cut 26 film review](../cut26/review/Full.html), [final script](../cut26/FULL.md) and [recording workflow](../skills/ba-battle-report/references/sawyer.md). See [Cuts 18–20](../skills/ba-battle-report/references/finishing.md#show-the-finish-on-the-board) for endgame scoring, audio overlap and chapter checks. See the [Cut 15–17 lessons](../skills/ba-battle-report/references/finishing.md#edit-a-decision-around-the-players) for using real table exchanges, tactical pauses, strength graphics and a post-game discussion. This guide covers decisions worth carrying into a different game.
 
 John ruled out Dawn of War recordings for licensing reasons. Use the soundtrack as a listening reference only. For Blood Angels vs Necrons, [The Sixth Point](../cut22/README.md) is the original score in Cut 22. Keep the earlier homemade cues and stock substitutes out of the replacement mix.

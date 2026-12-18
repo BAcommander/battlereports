@@ -4,6 +4,8 @@ The two complete local players in this checkout are [Cut 26 with Sawyer](../cut2
 
 ## Future cuts
 
+The [Cut 26 VOX snapshot](../cut26/vox/saved/README.md) keeps the selected locally generated voices, their stereo stems and one listening reel by exact filename. These are reusable production sources. Keep rejected takes, model weights, comparison players with embedded recordings, and the audition movie out of Git. The earlier films still include reference radio.
+
 Keep the script, exact timing, source evidence, approved corrections, art, credits, build and verification tools, editorial notes and lessons. Make intermediate movies, alternate reads and comparisons locally. Keep private inputs, paid dry takes, response data, large masters and generated ZIPs outside Git. An older player may still work on a production machine that has the render in place.
 
 For a finished film selected for Git, allow only its exact review filenames in its cut folder. Check the staged file list, run `python tools/check_media_policy.py`, and review every staged media file before committing. Test the selected player and portable package from a clean checkout. Ignore rules do not suppress changes to tracked files. See the [BA skill's handoff procedure](../skills/ba-battle-report/references/production.md#keep-intermediate-renders-local).

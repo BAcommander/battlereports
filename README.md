@@ -8,6 +8,10 @@ The [production workflow](skills/ba-battle-report/references/production.md) cove
 
 ## Blood Angels vs Necrons · Cut 26
 
+**[Listen to the new VOX](cut26/vox/saved/All-22.mp3)** · [22 timed WAVs and dry takes](cut26/vox/saved/README.md) · [Photo and audio rights checks](cut26/vox/RIGHTS.md)
+
+Use the saved Combat voices for the next mix, including the Chaplain at 04:54 and “No Mercy!” at 06:53. The film and script editor below are the original comparison versions. They still contain game recordings.
+
 **[Edit the VOX script](cut26/vox/Review.html)** · [Spreadsheet](cut26/vox/VOX-phrases.csv) · [Continue on another computer](cut26/vox/README.md)
 
 Open `cut26/vox/Review.html` locally after pulling. Select **Audition** for the six test lines or **All calls** for all 22. **Save review** exports your wording and notes for import on another computer.

@@ -1,0 +1,64 @@
+{
+  "format": "ba-c26-auditions-combat-2",
+  "calls": [
+    {
+      "id": "R006",
+      "unit": "Dreadnought",
+      "filmTime": "01:41.651",
+      "words": "Multiple enemies!",
+      "voice": "Qwen3 VoiceDesign / R006 take 1",
+      "verdict": "keep",
+      "notes": ""
+    },
+    {
+      "id": "R007",
+      "unit": "Terminator",
+      "filmTime": "01:59.958",
+      "words": "We are death, come among you.",
+      "voice": "Qwen3 VoiceDesign / R007 take 0",
+      "verdict": "keep",
+      "notes": ""
+    },
+    {
+      "id": "R012",
+      "unit": "Sanguinary Guard",
+      "filmTime": "02:46.910",
+      "words": "On wings of fire!",
+      "voice": "Qwen3 VoiceDesign / R012 take 2",
+      "verdict": "keep",
+      "notes": ""
+    },
+    {
+      "id": "R014",
+      "unit": "Immortal",
+      "filmTime": "04:26.703",
+      "words": "They shall be dust.",
+      "voice": "Qwen3 VoiceDesign / R014 take 4",
+      "verdict": "keep",
+      "notes": "need some more metalic tones but go with combat"
+    },
+    {
+      "id": "R015",
+      "unit": "Chaplain",
+      "filmTime": "04:54.721",
+      "words": "The abomination shall be brought low!",
+      "voice": "Qwen3 VoiceDesign / R015 take 1",
+      "verdict": "keep",
+      "notes": ""
+    },
+    {
+      "id": "R021",
+      "unit": "Outrider",
+      "filmTime": "08:10.826",
+      "words": "Objective locked.",
+      "voice": "Qwen3 VoiceDesign / R021 take 4",
+      "verdict": "keep",
+      "notes": ""
+    }
+  ],
+  "verdictKey": {
+    "keep": "Combat",
+    "first": "Take 1",
+    "retake": "Retake"
+  }
+}

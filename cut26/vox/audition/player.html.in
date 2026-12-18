@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>VOX auditions · Cut 26 · BA Commander</title>
+<style>
+:root{--bg:#0c0e10;--ink:#f7efdd;--dim:#afb1af;--faint:#898983;--panel:#15181b;--gold:#e5bd78;--line:#383a3b;--mint:#80d0ae;--red:#f09277;--serif:Constantia,Georgia,serif;--mono:Consolas,monospace;--hot:157,46,29;font:15px/1.45 "Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--bg)}
+*{box-sizing:border-box}body,h1,h2,p{margin:0}body{min-height:100vh;background:radial-gradient(ellipse at 75% 15%,#291b1544,transparent 60%),linear-gradient(145deg,#141619,#090b0d 70%)}
+button,textarea,input{color:inherit;font:inherit}button{background:#1c1f22;cursor:pointer;padding:9px 15px;border-radius:5px;border:1px solid #404142;font-size:14px;font-weight:600;display:inline-flex;align-items:center;justify-content:center;gap:8px;line-height:1.35;white-space:nowrap}
+button:hover{background:#292c2e;border-color:#8f7c5e}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:3px}button svg{width:17px;height:17px;flex:none}
+header{border-bottom:1px solid #393227;background:#101113ed}
+.wrap{max-width:1210px;margin:auto;padding:0 29px}
+.row,.split{display:flex;align-items:center;gap:12px}.split{justify-content:space-between}header .wrap{min-height:69px}
+.brand,.over,small,.micro,.time{font:600 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:1.65px;color:var(--gold)}
+.brand{font:700 15px var(--serif);letter-spacing:2.6px;white-space:nowrap}.brand svg{width:44px;height:38px}
+.micro{font-size:11px;letter-spacing:1.3px;color:var(--dim)}.mark{display:block;width:1px;height:22px;background:var(--line);margin:0 8px}
+.gold{background:var(--gold);color:#211a10;border-color:#eac890}.gold:hover{background:#f8d696;color:#211a10}
+.clear{background:transparent;border-color:transparent;color:var(--dim)}
+.head{padding:30px 0 23px;align-items:end}.head .row{gap:17px}.head .over{letter-spacing:2.3px}
+h1{font:normal 44px/1.1 var(--serif);margin-top:7px;letter-spacing:-1px}
+.grid{display:grid;grid-template-columns:29% 1fr;gap:22px;align-items:start}
+nav,.card{background:var(--panel);border:1px solid var(--line);border-radius:9px;overflow:hidden;box-shadow:0 14px 45px #0003}
+nav .split{padding:16px 18px 14px}.meter{height:2px;background:#363736}.meter div{height:100%;background:var(--gold);transition:width .2s}
+#list button{width:100%;display:grid;grid-template-columns:48px 1fr 18px;text-align:left;padding:17px 17px;gap:14px;border:0;border-top:1px solid #303234;border-radius:0;background:transparent;min-height:86px;white-space:normal}
+#list button:hover{background:#222629}#list button[aria-current=true]{box-shadow:inset 3px 0 0 var(--gold);background:linear-gradient(90deg,#49352291,#231f1a)}
+#list strong{display:block;font-size:16px;line-height:1.2;font-weight:600}#list small{display:block;margin-top:7px;font-size:12px;font-weight:400;letter-spacing:.5px;color:var(--dim)}
+#list button[aria-current=true] strong{color:#f8d79b}
+.portrait{position:relative;isolation:isolate;border-radius:100%;overflow:hidden;display:block;width:100%;aspect-ratio:1;background:radial-gradient(ellipse at bottom,rgba(var(--hot),.65),#101010 83%);box-shadow:0 0 0 1px #80705a}
+.portrait img{position:absolute;width:auto;max-width:none;top:50%;left:50%}.portrait:after{position:absolute;inset:0;content:'';border-radius:50%;box-shadow:inset 0 -10px 14px #0805056b,inset 0 0 0 1px #f2bd6940}
+.state{width:12px;height:12px;border:1px solid #626566;border-radius:50%;justify-self:center}.state.yes,.state.no{border:0;width:18px;height:18px;display:grid;place-content:center;font-size:14px;font-weight:700}.yes{color:var(--mint);background:#1b3c32}.no{color:var(--red);background:#52251c}
+.hero{position:relative;display:grid;grid-template-columns:1fr 215px;align-items:center;isolation:isolate;min-height:223px;padding:24px 28px 24px 30px;background:radial-gradient(ellipse at 90% 44%,rgba(var(--hot),.65),transparent 62%),linear-gradient(120deg,#201e1b,#111214 70%);border-bottom:1px solid #665032;overflow:hidden}
+.hero:before{position:absolute;content:'';inset:0;background:repeating-linear-gradient(115deg,transparent,transparent 10px,#fff 11px,transparent 12px);mask-image:linear-gradient(to left,#000,transparent);opacity:.04;z-index:-1}
+.hero .over{display:flex;align-items:center;gap:11px;letter-spacing:1.35px}.diamond{width:5px;height:5px;display:inline-block;transform:rotate(45deg);background:currentColor}
+h2{font:normal clamp(31px,3.55vw,48px)/1.1 var(--serif);margin:14px 0 11px;letter-spacing:-1.1px}
+blockquote{margin:0 0 20px;font:italic 23px/1.22 var(--serif);color:#f7dca9}
+#treatment{letter-spacing:1.2px;color:#d1c7b8}
+.halo{position:relative;width:171px;margin:auto}
+.halo:before,.halo:after{position:absolute;content:'';border-radius:50%;pointer-events:none}
+.halo:before{inset:-16px;background:repeating-conic-gradient(#edcb8c88 0 1deg,transparent 1deg 5deg);mask-image:radial-gradient(closest-side,transparent 92%,black 92.5%);border:1px solid #c79f6673}
+.halo:after{inset:-8px;border:1px solid #d7b16c7d;box-shadow:0 0 0 41px #08080812,0 0 0 42px #f4d19528,0 0 0 76px #08080820,0 0 0 77px #f4d19522,0 0 0 107px #08080812,0 0 0 108px #f4d19517}
+.halo .portrait{box-shadow:0 0 24px #0009,0 0 0 1px #f9cb7f}
+.deck{padding:19px 25px 16px}.modes{border:1px solid var(--line);border-radius:6px;background:#0f1113;padding:3px;display:flex}
+.modes button{border:1px solid transparent;color:var(--dim);background:none;border-radius:4px;padding:7px 15px}.modes button:hover{color:var(--ink)}
+.modes button[aria-pressed=true],#all[aria-pressed=true],#loop[aria-pressed=true]{color:var(--gold);background:#362c20;border-color:#795f38}
+.toggle{display:flex;align-items:center;gap:9px;cursor:pointer;font-size:14px;font-weight:500}.toggle input{appearance:none;background:#34383c;width:34px;height:19px;margin:0;cursor:pointer;border-radius:20px;position:relative}.toggle input:checked{background:var(--gold)}.toggle input:after{content:'';position:absolute;top:3px;left:3px;width:13px;height:13px;border-radius:100%;background:#e4e4e2;transition:transform .14s}.toggle input:checked:after{background:#26221c;transform:translateX(15px)}
+.track{gap:17px;margin:19px 0 11px}.big{width:55px;height:55px;padding:0;border-radius:50%;flex:none}.big svg{width:25px;height:25px}
+.seek{position:relative;flex:1;height:73px}.seek canvas,.seek input{width:100%;height:100%;position:absolute;inset:0;margin:0}
+.seek input{opacity:0;cursor:pointer}.seek:focus-within:has(:focus-visible){outline:1px solid var(--gold)}.time{font-size:13px;letter-spacing:0;font-weight:400;color:var(--ink);display:flex;flex-direction:column;line-height:1.65}
+#duration{color:var(--dim);border-top:1px solid #404041}.icon{width:37px;height:37px;padding:0}
+p{color:var(--dim);font-size:14px}#detail{min-height:40px}
+.review{border-top:1px solid var(--line);padding:16px 25px 18px;background:#191c1f}.review .row{gap:7px}.review button{padding:7px 15px}
+#keep[aria-pressed=true],#first[aria-pressed=true]{background:#193c31;color:var(--mint);border-color:#457963}
+#retake[aria-pressed=true]{background:#4a241a;color:#f5977a;border-color:#904d38}
+textarea{display:block;margin-top:13px;width:100%;padding:10px 13px;resize:vertical;background:#0f1214;border:1px solid #393c3f;border-radius:5px;min-height:64px;font-size:14px}
+textarea::placeholder{color:#919597}.foot{padding:18px 1px 28px}.foot p{font-size:13px}.foot .row{gap:6px}kbd{font:12px var(--mono);padding:2px 6px;border:1px solid #414244;border-radius:4px;margin-left:7px;color:#c4c2bc}
+#status{color:#b8b9b5}#status.problem{color:#f99979}
+@media(max-width:980px){
+ .wrap{padding:0 18px}.grid{grid-template-columns:255px 1fr;gap:12px}.head{padding:24px 0 18px}.hero{padding:19px;grid-template-columns:1fr 150px;min-height:210px}.halo{width:124px}
+ .modes button{padding:7px 10px}.deck,.review{padding:15px}.track{gap:10px}#list button{gap:10px;padding:15px 11px;grid-template-columns:42px 1fr 16px}#list strong{font-size:15px}blockquote{font-size:20px}.mark,header .micro,.foot .row{display:none}
+}
+@media(max-width:795px){
+ .grid{grid-template-columns:1fr}.head h1{font-size:34px}.head .over{font-size:11px;letter-spacing:1px}
+ #list{display:grid;grid-template-columns:repeat(3,1fr)}#list button{min-height:59px;padding:10px;grid-template-columns:32px 1fr 10px;gap:9px}
+ #list strong{font-size:13px}#list small{display:none}.state{width:8px;height:8px}.state.yes,.state.no{width:13px;height:13px;font-size:11px}
+ nav .split{padding:9px 13px}.head .row{gap:6px}.hero{grid-template-columns:1fr 150px;min-height:186px}.foot{padding-top:10px}
+}
+@media(max-width:555px){
+ .wrap{padding:0 11px}.brand{font-size:11px;letter-spacing:1.5px;gap:7px}.brand svg{width:28px;height:28px}
+ header .wrap{min-height:55px}header button,.head button{font-size:12px;padding:8px;gap:5px}header .row{gap:5px}
+ #list{grid-template-columns:1fr 1fr}#list button{min-height:47px;padding:7px 9px;grid-template-columns:29px 1fr 10px;gap:7px}
+ .head{padding:16px 2px 13px}.head h1{font-size:29px}.head .over{letter-spacing:.6px;font-size:10px}
+ #list strong{font-size:12px}.hero{grid-template-columns:1fr 93px;min-height:160px;padding:15px}
+ .halo{width:76px}.halo:before{inset:-10px}.halo:after{inset:-5px}.hero .over{font-size:10px;gap:7px}
+ h2{font-size:clamp(22px,6vw,30px);letter-spacing:-.6px;margin:9px 0}blockquote{font-size:18px;margin-bottom:10px}#treatment{font-size:10px;letter-spacing:.3px}
+ .deck,.review{padding:13px}.big{width:45px;height:45px}.big svg{width:22px;height:22px}.seek{height:59px}.track{margin:13px 0 8px}.modes button{font-size:12px;padding:7px}.toggle{font-size:12px;gap:5px}.time{font-size:11px}.icon{width:31px;height:31px}.micro{font-size:10px}
+ .deck .split{gap:6px;flex-wrap:wrap}#detail{font-size:13px;min-height:0}.review button{padding:6px 10px;font-size:13px}.review .split{gap:5px;flex-wrap:wrap}textarea{margin-top:11px}.foot p{font-size:12px}
+}
+.halo:after{box-shadow:none}
+.halo:before{inset:-112px;background:radial-gradient(circle closest-side,transparent 0 62%,#efc57735 62.2%,transparent 62.8% 77%,#efc57726 77.2%,transparent 77.8% 95%,#efc57717 95.2%,transparent 95.8%);border:none;mask-image:none;z-index:-1}
+.halo:after{inset:-15px;background:repeating-conic-gradient(#edcb8c88 0 1deg,transparent 1deg 5deg);mask-image:radial-gradient(closest-side,transparent 92%,black 92.5%)}
+@media(min-width:796px){nav{align-self:stretch;display:flex;flex-direction:column}#list{display:grid;flex:1;grid-template-rows:repeat(6,1fr)}#list button{height:100%}}
+@media(max-width:555px){.halo:after{inset:-8px}.halo:before{inset:-62px}}
+@media(max-width:369px){header button svg{display:none}.brand{font-size:10px;letter-spacing:.8px}header .wrap{gap:4px}.hero{grid-template-columns:minmax(0,1fr) 83px}.modes button{padding:6px 4px}}
+.combat .deck>.split,.combat .review>.split{flex-wrap:wrap;gap:10px}
+.combat .review button{padding-inline:11px}
+@media(max-width:555px){
+ .combat .modes{flex:1}.combat .modes button{flex:1;padding:7px 5px}
+ .combat .review>.split>.row{width:100%}.combat .review button{flex:1;padding:7px 4px}
+ .combat .review button svg{display:none}.combat h1{font-size:25px}
+ .combat .head .over{letter-spacing:.2px}
+}
+@media(max-width:389px){.combat .modes{flex-basis:100%}.combat .review button{font-size:12px}}
+.full #list{display:block;overflow-y:auto;max-height:548px;scrollbar-color:#796343 #1c2021}
+.full #list button{height:auto;min-height:68px;padding:11px 13px;gap:11px;grid-template-columns:40px 1fr 18px}
+.full #list small{text-transform:none;letter-spacing:.15px;line-height:1.3;margin-top:4px}
+.full #list strong{font-size:15px}
+.full #list .micro{letter-spacing:.1px;font-weight:400;color:#d4b77e;margin-left:6px}
+.full .head .row{gap:9px}
+.full #fresh[aria-pressed=true]{color:var(--gold);border-color:#795f38;background:#362c20}
+.full .review .over{letter-spacing:.8px}
+@media(max-width:795px){
+ .full #list{max-height:146px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .full #list button{min-height:60px;grid-template-columns:29px 1fr 12px;padding:9px;gap:8px}
+ .full #list strong{font-size:13px}.full #list small{display:block;font-size:11px}
+}
+@media(max-width:555px){
+ .full .head{display:block}.full .head h1{font-size:27px}.full .head .row{margin-top:12px}
+ .full .head button{flex:1}.full #list{max-height:116px;grid-template-columns:1fr}
+ .full #list button{min-height:56px;padding:7px 12px}
+ .full .review .over{font-size:10px}.full .review button{font-size:12px;padding:7px}
+}
+</style></head><body>
+<header><div class="wrap split">
+<div class="row"><div class="brand row"><svg viewBox="0 0 54 42" fill="currentColor" aria-hidden="true"><path d="M24 10 1 3l5 8 16 5zm-3 9L6 14l5 7 9 3zm-1 8-8-3 6 7 4 1zM30 10l23-7-5 8-16 5zm3 9 15-5-5 7-9 3zm1 8 8-3-6 7-4 1z"/><path d="m27 2 5 27-5 10-5-10z" fill="#d24a35" stroke="#f2bf74"/></svg>BA COMMANDER</div><span class="mark"></span><span class="micro">CUT 26 &nbsp; / &nbsp; AUDIO REVIEW</span></div>
+<div class="row"><button id="load" class="clear">Import</button><input type="file" id="file" accept=".json,application/json" hidden><button id="save">Save review</button></div>
+</div></header>
+<main class="wrap">
+<div class="split head"><div><div class="over">Blood Angels vs Necrons</div><h1>VOX auditions</h1></div><div class="row"><button class="gold" id="all">Play all six</button></div></div>
+<div class="grid">
+<nav aria-label="Audition list"><div class="split"><span class="over">Unit calls</span><span class="micro" id="count"></span></div><div class="meter"><div id="bar"></div></div><div id="list"></div></nav>
+<section class="card">
+<div class="hero">
+<div><div class="over"><span id="cue"></span><i class="diamond"></i><span id="stamp"></span></div><h2 id="unit"></h2><blockquote id="words"></blockquote><div class="micro" id="treatment"></div></div>
+<div class="halo" id="display"></div>
+</div>
+<div class="deck">
+<div class="split"><div class="modes" role="group" aria-label="Version"><button data-mode="grim">Grimdark</button><button data-mode="dry">Dry voice</button><button data-mode="ref">Cut 26</button></div>
+<label class="toggle"><input id="ctx" type="checkbox" role="switch">In scene</label></div>
+<div class="row track"><button class="gold big" id="play" aria-label="Play"></button><div class="seek"><canvas aria-hidden="true"></canvas><input type="range" id="seek" min="0" max="10000" value="0" aria-label="Playhead"></div>
+<div class="time"><span id="elapsed">0.00</span><span id="duration"></span></div><button class="icon" id="loop" title="Repeat call" aria-label="Repeat call" aria-pressed="false"></button></div>
+<p id="detail"></p></div>
+<div class="review">
+<div class="split"><div class="over">Your verdict</div><div class="row"><button id="keep" aria-pressed="false">Keep</button><button id="retake" aria-pressed="false">Retake</button></div></div>
+<textarea id="notes" rows="2" placeholder="Notes on delivery, clarity or effects…" aria-label="Delivery notes"></textarea>
+</div></section></div>
+<div class="foot split"><p role="status" id="status">Notes save in this browser. Use Save review to take them with you.</p><p class="row"><kbd>Space</kbd> Play <kbd>←</kbd><kbd>→</kbd> Unit <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> Version</p></div>
+<audio id="player" preload="auto"></audio></main>
+<script>
+const calls=/*AUDITIONS*/
+const $=id=>document.getElementById(id), audio=$('player'), canvas=document.querySelector('canvas'), ctx=canvas.getContext('2d')
+const paths={
+ play:'<path d="M6 3L21 12 6 21Z" stroke="none" fill="currentColor"/>',
+ pause:'<path d="M5 4h5v16H5zM14 4h5v16h-5z" stroke="none" fill="currentColor"/>',
+ repeat:'<path d="M20 10V8a3 3 0 0 0-3-3H4m4-4L4 5l4 4M4 14v2a3 3 0 0 0 3 3h13m-4 4 4-4-4-4"/>',
+ save:'<path d="M4 15v5h16v-5M12 3v12m-5-5 5 5 5-5"/>',load:'<path d="M4 15v5h16v-5M12 15V3M7 8l5-5 5 5"/>',
+ yes:'<path d="m4 12 5 5L20 6"/>',no:'<path d="M3 5v6h6M4 11a8.1 8.1 0 1 1 1 6"/>',
+ all:'<path d="M3 5h16M3 11h10M3 17h7M16 13l6 4-6 4z"/>', stop:'<rect x="5" y="5" height="14" width="14" fill="currentColor"/>'}
+function icon(key){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">'+paths[key]+'</svg>'}
+for(const [id,key] of Object.entries({loop:'repeat',keep:'yes',retake:'no',save:'save',load:'load'}))$(id).insertAdjacentHTML('afterbegin',icon(key))
+const combat=!!calls[0].combat
+const full=calls.length===22
+const storeKey=full?'ba-c26-vox-22-v1':combat?'ba-c26-auditions-combat-2':'ba-c26-auditions-local-1'
+const exportName=full?'BA-Cut26-VOX-All-22.json':combat?'BA-Cut26-VOX-Combat.json':'BA-Cut26-VOX-Auditions.json'
+const options=combat?['keep','first','retake']:['keep','retake']
+if(full){
+ document.body.classList.add('full')
+ document.title='All 22 VOX calls · Cut 26 · BA Commander'
+ document.querySelector('h1').textContent='Battlefield VOX'
+ document.querySelector('[data-mode="grim"]').textContent='Matched'
+ document.querySelector('[data-mode="dry"]').remove()
+ document.querySelector('.foot kbd:last-of-type').remove()
+ $('all').insertAdjacentHTML('beforebegin','<button id="fresh">Play new 16</button>')
+ $('status').textContent='Six Combat picks carried over. Save review exports all 22 decisions.'
+}
+if(combat){
+ document.body.classList.add('combat')
+ document.title='Combat VOX · Cut 26 · BA Commander'
+ document.querySelector('h1').textContent='Combat VOX'
+ document.querySelector('.modes').insertAdjacentHTML('afterbegin','<button data-mode="combat">Combat</button>')
+ document.querySelector('[data-mode="grim"]').textContent='Take 1'
+ document.querySelector('[data-mode="dry"]').textContent='Dry'
+ document.querySelector('.foot kbd:last-of-type').insertAdjacentHTML('afterend','<kbd>4</kbd>')
+ document.querySelector('.review .over').textContent='Your pick'
+ $('keep').innerHTML=icon('yes')+'Combat'
+ $('keep').insertAdjacentHTML('afterend','<button id="first" aria-pressed="false">Take 1</button>')
+}
+const modes=[...document.querySelectorAll('[data-mode]')]
+let i=0, mode=modes[0].dataset.mode, queue=false, repeat=false, pending, generation=0, raf
+const nextIndex=()=>calls.findIndex((r,j)=>j>i&&(queue!=='fresh'||!r.prior))
+const state=()=>calls[i], version=()=>state()[mode][+$('ctx').checked]
+const mark=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+(t%60).toFixed(3).padStart(6,'0')
+const portrait=r=>'<span class="portrait" style="--hot:'+(r.name==='Immortal'?'23,119,87':'157,46,29')+'"><img alt="" src="'+r.photo+'" style="height:'+r.size+'%;transform:translate(-'+r.x+'%,-'+r.y+'%)"></span>'
+const set=(id,v)=>$(id).setAttribute('aria-pressed',String(v))
+const notify=(text,bad=false)=>{$('status').textContent=text;$('status').classList.toggle('problem',bad)}
+let reviews=calls.map(r=>({id:r.id,unit:r.name,filmTime:mark(r.start),words:r.line,voice:r.actor||r.voice,verdict:r.decision||r.prior||'',notes:r.note||''}))
+function unpack(str){
+ const data=JSON.parse(str)
+ if(data.format!==storeKey||data.calls.length!==calls.length)throw Error()
+ return reviews.map((r,n)=>{
+  const a=data.calls[n]
+  if(a.id!==r.id||typeof a.notes!=='string'||!['',...options].includes(a.verdict))throw Error()
+  if(full&&r.id==='R020'&&a.words===calls[n].original&&a.words!==r.words){
+   return {...r,verdict:calls[n].decision,notes:a.notes}
+  }
+  if(a.words!==r.words)throw Error()
+  return {...r,verdict:a.verdict,notes:a.notes}
+ })
+}
+const fileData=()=>JSON.stringify({format:storeKey,calls:reviews,
+ verdictKey:combat?{keep:'Combat',first:'Take 1',retake:'Retake'}:undefined},null,2)
+try{const saved=localStorage.getItem(storeKey);if(saved){reviews=unpack(saved);notify('Restored review from this browser.')}}catch{notify('Use Save review to keep your notes outside this browser.')}
+function save(){
+ try{localStorage.setItem(storeKey,fileData());notify('Saved in this browser. Use Save review to export a copy.')}
+ catch{notify('Local storage unavailable. Use Save review to export your notes.',true)}
+}
+function verdicts(){
+ let done=0
+ reviews.forEach((r,j)=>{
+  const el=$('unit'+j),badge=el.querySelector('.state')
+  el.setAttribute('aria-current',String(i===j))
+  badge.className='state'+(r.verdict==='retake'?' no':r.verdict?' yes':'')
+  badge.textContent=r.verdict==='keep'?'✓':r.verdict==='first'?'1':r.verdict?'↺':''
+  badge.setAttribute('aria-label',r.verdict?$(r.verdict).textContent:'Unreviewed')
+  if(r.verdict)done++
+ })
+ $('bar').style.width=(100*done/reviews.length)+'%'
+ $('count').textContent=done+' / '+reviews.length+' reviewed'
+ for(const id of options)set(id,reviews[i].verdict===id)
+}
+function paint(){
+ const r=state(),record=version(),t=Math.min(record.seconds,audio.currentTime||0)
+ const sl=t/record.seconds,w=canvas.clientWidth,h=canvas.clientHeight,d=window.devicePixelRatio||1
+ if(!w||!h)return
+ if(canvas.width!==Math.round(w*d)||canvas.height!==Math.round(h*d)){canvas.width=Math.round(w*d);canvas.height=Math.round(h*d)}
+ ctx.setTransform(d,0,0,d,0,0);ctx.clearRect(0,0,w,h)
+ const start=$('ctx').checked?r.at:.12,stop=start+r.stop-r.start
+ if($('ctx').checked){
+  const x=start*w/record.seconds,span=(stop-start)*w/record.seconds
+  ctx.fillStyle='#d5a85b16';ctx.fillRect(x,0,span,h);ctx.fillStyle='#c09f6888';ctx.fillRect(x,0,1,h);ctx.fillRect(x+span,0,1,h)
+ }
+ const count=Math.max(14,Math.floor(w/4)),step=w/count
+ for(let k=0;k<count;k++){
+  const at=k/count
+  const part=record.wave.slice(Math.floor(at*256),Math.ceil((k+1)/count*256))
+  const size=2+(h-7)*Math.max(...part)/100
+  const highlight=!$('ctx').checked||at*record.seconds>=start&&at*record.seconds<=stop
+  ctx.fillStyle=at<sl?'#f7cb80':highlight?'#c8a86f':'#626971'
+  ctx.fillRect(k*step,(h-size)/2,Math.max(1,step-1.15),size)
+ }
+ ctx.fillStyle='#ffedce';ctx.fillRect(sl*(w-2),0,2,h)
+ $('seek').value=sl*10000;$('elapsed').textContent=t.toFixed(2)
+ $('seek').setAttribute('aria-valuetext',t.toFixed(2)+' seconds')
+}
+function animation(){cancelAnimationFrame(raf);paint();if(!audio.paused)raf=requestAnimationFrame(animation)}
+function playing(){
+ const active=!audio.paused
+ $('play').innerHTML=icon(active?'pause':'play')
+ $('play').setAttribute('aria-label',active?'Pause':'Play')
+ const all=queue&&queue!=='fresh'
+ $('all').innerHTML=icon(all?'stop':'all')+(all?'Stop all':full?'Play all 22':'Play all six')
+ if(full){
+  $('fresh').innerHTML=icon(queue==='fresh'?'stop':'all')+(queue==='fresh'?'Stop new':'Play new 16')
+  set('fresh',queue==='fresh')
+ }
+ set('loop',repeat);set('all',!!all);animation()
+}
+function present(){
+ const r=state()
+ $('unit').textContent=r.name
+ $('cue').textContent=r.id
+ $('stamp').textContent=mark(r.start)
+ $('words').textContent='“'+(mode==='ref'&&r.original?r.original:r.line)+'”'
+ $('treatment').textContent=mode==='ref'?('CUT 26  /  '+r.old):r.voice+'  /  '+(mode==='dry'?'Local voice':r.preset)
+ $('display').innerHTML=portrait(r)
+ document.documentElement.style.setProperty('--hot',r.name==='Immortal'?'19,109,80':'157,46,29')
+ $('detail').textContent=mode==='ref'?('Current film mix. '+r.old+' · '+r.source+'.'):mode==='dry'?('Kokoro '+r.voice+' with timing and loudness matched. No VOX effects.'):r.about
+ if(combat&&mode==='combat'){
+  $('treatment').textContent='Combat  /  '+r.direction
+  $('detail').textContent=r.delivery
+ }
+ if(combat&&mode==='dry'){
+  $('treatment').textContent='Combat  /  Dry voice'
+  $('detail').textContent='The new performance with timing and loudness matched, before helmet and room effects.'
+ }
+ if(full){
+  const [old,level,delta]=r.levels
+  $('treatment').textContent=mode==='ref'?'Cut 26  /  '+r.source:(r.prior?'Kept from Combat':r.decision?'Selected take':'New performance')+'  /  '+r.id
+  $('detail').textContent='Film loudness over this call · Matched '+level.toFixed(2)+' LUFS · Cut 26 '+old.toFixed(2)+' LUFS · Difference '+Math.abs(delta).toFixed(2)+' LU.'
+  if(r.name==='Immortal'&&mode!=='ref')$('detail').textContent+=' Added steel reflections.'
+  const el=$('unit'+i),list=$('list')
+  const box=el.getBoundingClientRect(),bounds=list.getBoundingClientRect()
+  if(box.top<bounds.top||box.bottom>bounds.bottom)list.scrollTop+=box.top-bounds.top-15
+ }
+ if(r.id==='R015'&&mode!=='ref')$('detail').textContent+=' Chaplain takes the Terminator’s line.'
+ if($('ctx').checked)$('detail').textContent+=full?' Gold marks the call.':mode==='ref'?' Gold marks the radio call.':' Gold marks the new call over the rebuilt score.'
+ $('duration').textContent=version().seconds.toFixed(2)
+ $('notes').value=reviews[i].notes
+ modes.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)))
+ verdicts()
+}
+async function play(){
+ const request=generation
+ try{await audio.play()}catch(error){
+  if(generation!==request||error.name==='AbortError')return
+  queue=false;playing();notify('Playback unavailable. Open this HTML file in Chrome or Edge.',true)
+ }
+}
+function choose(index,auto=true){
+ generation++;clearTimeout(pending);audio.pause();i=(index+calls.length)%calls.length
+ audio.src=version().src;audio.load();present();playing();if(auto)play()
+}
+function toggle(){
+ clearTimeout(pending)
+ if(!audio.paused){queue=false;audio.pause();playing()}
+ else{if(audio.ended||audio.currentTime>=version().seconds-.01)audio.currentTime=0;play()}
+}
+calls.forEach((r,j)=>{
+ const btn=document.createElement('button');btn.id='unit'+j
+ btn.innerHTML=portrait(r)+'<span><strong>'+r.name+'</strong><small>'+r.id+' &nbsp;·&nbsp; '+(r.stop-r.start).toFixed(2)+'s</small></span><span class="state"></span>'
+ if(full){
+  btn.querySelector('strong').insertAdjacentHTML('beforeend','<span class="micro">'+mark(r.start).slice(0,5)+'</span>')
+  btn.querySelector('small').textContent=r.line
+ }
+ btn.onclick=()=>{queue=false;choose(j)}
+ $('list').append(btn)
+})
+modes.forEach(b=>b.onclick=()=>{mode=b.dataset.mode;queue=false;choose(i)})
+$('ctx').onchange=()=>{queue=false;choose(i)}
+$('play').onclick=toggle
+function sequence(kind){
+ if(queue===kind){clearTimeout(pending);queue=false;audio.pause();playing();return}
+ queue=kind;repeat=false;choose(kind==='fresh'?calls.findIndex(r=>!r.prior):0)
+}
+$('all').onclick=()=>sequence('all')
+if(full)$('fresh').onclick=()=>sequence('fresh')
+$('loop').onclick=()=>{repeat=!repeat;queue=false;clearTimeout(pending);playing()}
+audio.onloadedmetadata=paint
+audio.onplay=audio.onpause=playing
+audio.onended=()=>{
+ if(repeat||queue&&nextIndex()>=0)pending=setTimeout(()=>choose(repeat?i:nextIndex()),360)
+ else queue=false
+ playing()
+}
+$('seek').oninput=e=>{clearTimeout(pending);audio.currentTime=version().seconds*Number(e.target.value)/10000;paint()}
+new ResizeObserver(paint).observe(canvas)
+for(const id of options)$(id).onclick=()=>{
+ const r=reviews[i];r.verdict=r.verdict===id?'':id;verdicts();save()
+}
+$('notes').oninput=e=>{reviews[i].notes=e.target.value;save()}
+$('save').onclick=()=>{
+ const a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob([fileData()],{type:'application/json'}))
+ a.download=exportName;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+ notify('Exported '+calls.length+' audition reviews. Import the JSON on your other PC.')
+}
+$('load').onclick=()=>$('file').click()
+$('file').onchange=async e=>{
+ const file=e.target.files[0];if(!file)return
+ try{
+  const fresh=unpack(await file.text())
+  if(reviews.some(r=>r.notes||r.verdict)&&!confirm('Replace the audition notes on this device with the imported review?'))return
+  reviews=fresh;present();save();notify('Imported '+calls.length+' audition reviews.')
+ }catch{notify('Choose a '+exportName+' file exported from this player.',true)}
+ finally{e.target.value=''}
+}
+document.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.metaKey||e.altKey||e.target.matches('textarea,input,select'))return
+ if(e.code==='Space'){e.preventDefault();toggle()}
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();queue=false;choose(i+(e.key==='ArrowRight'?1:-1))}
+ if(/^[1-4]$/.test(e.key))modes[Number(e.key)-1]?.click()
+ if(e.key==='Escape'){clearTimeout(pending);queue=repeat=false;audio.pause();playing()}
+})
+choose(0,false)
+</script></body></html>

@@ -1,5 +1,13 @@
 # Blood Angels vs Necrons VOX review
 
+## Current performances
+
+[Listen to the reel](saved/All-22.mp3) · [Use the saved takes and timed WAVs](saved/README.md) · [Read the decisions and rebuild the player](audition/README.md) · [Check release rights](RIGHTS.md)
+
+Use the saved pack for the new mix. R015 is the Chaplain and R020 is “No Mercy!”. The script editor below retains the original performances, early proposals and reference wording for comparison.
+
+## Original script review
+
 Open [Review.html](Review.html) from the checkout in a browser. The only playback dependency is the tracked [Cut 26 mix](../review/Sawyer-Full.mp3). No server, API key or installation is needed to review the script.
 
 1. Click a timecode to hear the current recording. Toggle **Context** to include the surrounding action.

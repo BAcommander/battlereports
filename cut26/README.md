@@ -1,5 +1,9 @@
 # Cut 26 · Sawyer · Grimdark · 09:59
 
+**Latest audio** · [Listen to all 22 new calls](vox/saved/All-22.mp3) · [Use the exact WAVs](vox/saved/README.md) · [Release checks](vox/RIGHTS.md)
+
+The links below describe the original mix with 19 legacy game recordings. The separate VOX listening copy replaces all 22 calls and updates the Chaplain and “No Mercy!” captions. See the [rebuild notes](vox/audition/README.md).
+
 [Full review](review/Full.html) · [720p film](review/Sawyer-Full-720p.mp4) · [Captions](review/Sawyer-Full.srt) · [Timed script](FULL.md) · [Credits](review/Full-Credits.txt)
 
 **From 05:57** jumps to the first of the 60 new takes. **Teleport** and **Grievous Blow** play the two revised sequences with their lead-ins. **Script** lists all 193 cues. Pause to add a note with the timecode, source and line ID. Notes for this cut are separate from the earlier previews. The player uses the local 1080p master when available and falls back to 720p. For an offline review on another computer, extract Sawyer-Full-Review.zip and open Review.html.
