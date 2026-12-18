@@ -1,0 +1,23 @@
+﻿Cue,Start mm:ss.sss,End mm:ss.sss,Unit,Caption,Source,Source clip or local file,Recommendation
+R001,00:30.524,00:32.934,OUTRIDER,The Angels of Death ride to war!,Dawn of War IV library (project records),spm_outrider_notify_spawn_2,Replace or obtain written clearance
+R002,00:43.830,00:45.650,IMMORTAL,Your Immortals awake.,Dawn of War IV library (project records),nec_immortal_notify_spawn_2,Replace or obtain written clearance
+R003,01:01.623,01:02.686,IMMORTAL,We march.,Dawn of War IV library (project records),nec_immortal_action_move_ic_3,Replace or obtain written clearance
+R004,01:11.053,01:12.108,OUTRIDER,Full speed!,Dawn of War IV library (project records),spm_outrider_action_move_ic_4,Replace or obtain written clearance
+R005,01:17.541,01:19.972,DREADNOUGHT,Hear the voice of angels!,Dawn of War IV library (project records),spm_dreadnoughtrdm_action_attack_ranged_1,Replace or obtain written clearance
+R006,01:41.651,01:43.216,DREADNOUGHT,Multiple enemies!,Dawn of War IV library (project records),spm_dreadnoughtrdm_notify_spotted_enemies_3,Replace or obtain written clearance
+R007,01:59.958,02:01.998,TERMINATOR,"We are death, come among you.",Dawn of War IV library (project records),spm_terminator_notify_spawn_1,Replace or obtain written clearance
+R008,02:16.352,02:17.769,DREADNOUGHT,Under melee assault!,Dawn of War IV library (project records),spm_dreadnoughtrdm_notify_attacked_melee_1,Replace or obtain written clearance
+R009,02:22.811,02:24.827,CHAPLAIN,"Emperor, guide my blows!",Dawn of War IV library (project records),spm_chaplainuniq_action_attack_melee_3,Replace or obtain written clearance
+R010,02:32.370,02:33.702,CHAPLAIN,None shall stand!,Kokoro,cut08/voice/wrath.wav,Locally generated
+R011,02:37.233,02:39.252,OUTRIDER,Scythe down the undying!,Dawn of War IV library (project records),spm_outrider_action_attack_nec_infantry_2,Replace or obtain written clearance
+R012,02:46.910,02:48.531,SANGUINARY GUARD,On wings of fire!,Kokoro,cut08/voice/gold.wav,Locally generated
+R013,03:06.272,03:07.275,TERMINATOR,Charge!,Dawn of War IV library (project records),spm_terminator_action_attack_melee_3,Replace or obtain written clearance
+R014,04:26.703,04:28.228,IMMORTAL,They shall be dust.,Dawn of War IV library (project records),nec_immortal_action_attack_ranged_4,Replace or obtain written clearance
+R015,04:54.721,04:57.004,TERMINATOR,The abomination shall be brought low!,Dawn of War IV library (project records),spm_terminator_action_attack_voiddragon_2,Replace or obtain written clearance
+R016,05:26.969,05:28.745,IMMORTAL,Their armour means nothing.,Dawn of War IV library (project records),nec_immortal_action_attack_spm_hvyinfantry_2,Replace or obtain written clearance
+R017,05:37.616,05:39.032,OUTRIDER,Death to the xenos!,Dawn of War IV library (project records),spm_outrider_action_attack_nec_infantry_1,Replace or obtain written clearance
+R018,06:01.244,06:02.364,CHAPLAIN,Slay them!,Dawn of War IV library (project records),spm_chaplainuniq_action_attack_melee_2,Replace or obtain written clearance
+R019,06:31.347,06:32.220,IMMORTAL,We fire.,Dawn of War IV library (project records),nec_immortal_action_attack_ranged_1,Replace or obtain written clearance
+R020,06:53.810,06:54.538,TERMINATOR,Forward!,Dawn of War IV library (project records),spm_terminator_action_move_ic_2,Replace or obtain written clearance
+R021,08:10.826,08:12.107,OUTRIDER,Objective locked.,Dawn of War IV library (project records),spm_outrider_action_capture_generic_1,Replace or obtain written clearance
+R022,08:41.303,08:43.026,BLOOD ANGELS,Victory! For the Blood!,Kokoro,cut06/victory.wav,Locally generated

@@ -8,6 +8,10 @@ The [production workflow](skills/ba-battle-report/references/production.md) cove
 
 ## Blood Angels vs Necrons · Cut 26
 
+**[Edit the VOX script](cut26/vox/Review.html)** · [Spreadsheet](cut26/vox/VOX-phrases.csv) · [Continue on another computer](cut26/vox/README.md)
+
+Open `cut26/vox/Review.html` locally after pulling. Select **Audition** for the six test lines or **All calls** for all 22. **Save review** exports your wording and notes for import on another computer.
+
 [Full 720p film](cut26/review/Sawyer-Full-720p.mp4) · [Open the review locally](cut26/review/Full.html) · [Rapid Ingress](cut26/review/Teleport-Full.mp4) · [A Grievous Blow](cut26/review/Grievous-Blow.mp4) · [Timed script](cut26/FULL.md) · [Checks and rebuild](cut26/README.md)
 
 The **9:59 Sawyer · Grimdark** film combines the original score, live table exchanges and unit radio. Open `cut26/review/Full.html` in the checkout to compare narrators, jump to a specific line or save feedback. The 1080p masters, private recordings and generated ZIPs stay local. The [Sawyer workflow](skills/ba-battle-report/references/sawyer.md) covers recording in batches, reusing approved lines and checking the mix.

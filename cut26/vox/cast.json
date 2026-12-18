@@ -1,0 +1,74 @@
+[
+  {
+    "id": "R006",
+    "unit": "Dreadnought",
+    "voice": "Wyatt",
+    "voice_id": "FrS6cKLB1wg4WYgPa9GW",
+    "local": "am_onyx",
+    "tag": "[grave] ",
+    "a": "I know that scythe.",
+    "b": "Contact in our rear!",
+    "scene": "The Nightbringer appears in the gap behind the Angels.",
+    "direction": "Ancient, hushed. The sarcophagus resonates under his voice."
+  },
+  {
+    "id": "R007",
+    "unit": "Terminator",
+    "voice": "Darian",
+    "voice_id": "gOupLcAkjEnguROwi4oS",
+    "local": "am_fenrir",
+    "tag": "[stern] ",
+    "a": "Five hammers. One god.",
+    "b": "All five through. Shields up!",
+    "scene": "All five arrive by teleport before the Nightbringer fires.",
+    "direction": "A clipped count through a heavy helmet. A beat before the challenge."
+  },
+  {
+    "id": "R012",
+    "unit": "Sanguinary Guard",
+    "voice": "Eldrin",
+    "voice_id": "6WwXjDDEMyNmFG95zycZ",
+    "local": "bm_george",
+    "tag": "[commanding] ",
+    "a": "Wings back. Dive!",
+    "b": "Over the ruins!",
+    "scene": "The Guard fly eighteen inches towards the Necron home objective.",
+    "direction": "A precise order, with a glint of harmonised upper voices."
+  },
+  {
+    "id": "R014",
+    "unit": "Immortal",
+    "voice": "Finley",
+    "voice_id": "fnYMz3F5gMEDGMWcH1ex",
+    "local": "bm_daniel",
+    "tag": "[coldly] ",
+    "a": "Silence the priest.",
+    "b": "Target the rider.",
+    "scene": "The Immortals turn their guns on the mounted Chaplain and his squad.",
+    "direction": "Cold and measured. A second metallic pitch tracks the main voice."
+  },
+  {
+    "id": "R015",
+    "unit": "Chaplain",
+    "voice": "Callum",
+    "voice_id": "fs2OqxduwXgp9foh2xjK",
+    "local": "bm_lewis",
+    "tag": "[shouts] ",
+    "a": "Even Death shall kneel!",
+    "b": "Break the shard!",
+    "scene": "The Chaplain answers the Dreadnought before striking the weakened shard.",
+    "direction": "A battle sermon. Let the last word ring out."
+  },
+  {
+    "id": "R021",
+    "unit": "Outrider",
+    "voice": "Kaelen",
+    "voice_id": "10NkTYmU7tSz3Kkl3Lex",
+    "local": "am_eric",
+    "tag": "[urgent] ",
+    "a": "Beacon's lit, brothers!",
+    "b": "South beacon live!",
+    "scene": "The second bike squad carries the Beacon after the first squad falls.",
+    "direction": "Breathless and triumphant over an open helmet channel."
+  }
+]
