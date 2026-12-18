@@ -13,6 +13,7 @@ PROFILE = dict(voice_id='8dEUmyPMdDdK91vboYih', model_id='eleven_v4',
 FORMAT = 'BA-Cut22-narration-1'
 OPENING_HASH = 'ce88d12673c7ac2259c6efee48a965b864b9d80e456af9b522c12cab6930a98f'
 SPLITS = [0, 2.50, 5.12, 7.42, 11.20]
+DRAFT = {'N001': 'Even the sons of Sanguinius…', 'N002': 'must one day face Death.'}
 
 
 def digest(data):
@@ -49,12 +50,12 @@ def script():
                          original=text, protected=text in protected))
     if counts != Counter(Narration=144, Radio=22, Table=27) or protected - {r['original'] for r in rows}:
         raise ValueError('Cut 22 dialogue changed. Reconcile the source and protected wording first.')
-    return dict(format=FORMAT, revision=key(rows), rows=rows)
+    return dict(format=FORMAT, revision=key(rows), draft=DRAFT.copy(), rows=rows)
 
 
 def load_edits(source, document):
     if document is None:
-        return {}
+        return source['draft'].copy()
     if any(document.get(k) != source[k] for k in ('format', 'revision')):
         raise ValueError('Export is from a different script revision.')
     saved = document['rows']
@@ -68,6 +69,11 @@ def load_edits(source, document):
         if row['kind'] != 'Narration' and text != row['original']:
             raise ValueError('Live or radio audio cannot become a narration request.')
         edits[row['id']] = text
+    # An export from a tab opened before the choice may still have the old intro.
+    # Preserve explicit changes and intentional undo in the current editor.
+    if 'draft' not in document and all(edits[r['id']] == r['original']
+                                       for r in source['rows'] if r['id'] in source['draft']):
+        edits.update(source['draft'])
     return edits
 
 

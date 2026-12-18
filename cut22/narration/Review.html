@@ -55,6 +55,10 @@ html{scroll-padding-top:134px}.meta{gap:6px}.meta button{font-size:13px;padding:
 <script type="application/json" id="source">{
  "format": "BA-Cut22-narration-1",
  "revision": "7eaa4fb58c7491f90f72b610c2da7b0b1a6b61ff7010f5d7aafb2c9644fe6da1",
+ "draft": {
+  "N001": "Even the sons of Sanguinius…",
+  "N002": "must one day face Death."
+ },
  "rows": [
   {
    "id": "N001",
@@ -2192,7 +2196,8 @@ const film=$('#film')
 film.onerror=()=>$('#caption').textContent='The local Cut 22 video is unavailable. You can still review and save all the text.'
 film.ontimeupdate=()=>{if(until!==null&&film.currentTime>=until){film.pause();until=null}}
 film.onseeked=()=>{if(until!==null&&film.currentTime>until+.5)until=null}
-const current=r=>state.edits[r.id]??r.original
+const preferred=r=>source.draft[r.id]??r.original
+const current=r=>state.edits[r.id]??preferred(r)
 const changed=r=>current(r)!==r.original||!!state.notes[r.id]
 const say=(node,t)=>node.textContent=t
 function el(tag,parent,label,cls=''){
@@ -2236,7 +2241,7 @@ function filter(){
 }
 function choose(m){mode=m;$$('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(m===b.dataset.mode)));filter()}
 function edit(r,value){
- if(value===r.original)delete state.edits[r.id];else state.edits[r.id]=value
+ if(value===preferred(r))delete state.edits[r.id];else state.edits[r.id]=value
  mark(r.scene,false);refresh(r);save()
 }
 const first=el('option',$('#jump'),'Select a scene…');first.value=''
@@ -2278,7 +2283,7 @@ $$('[data-mode]').forEach(b=>b.onclick=()=>{choose(b.dataset.mode);if(innerWidth
 $('#download').onclick=()=>{
  const blank=source.rows.find(r=>!current(r).trim())
  if(blank){$('#search').value='';choose('all');cards.get(blank.id).edit.focus();return message('Keep the wording in '+blank.id+' and use a note to request removal.')}
- const documentData={format:source.format,revision:source.revision,reviewed:state.done,rows:source.rows.map(r=>({...r,text:current(r),note:state.notes[r.id]||''}))}
+ const documentData={format:source.format,revision:source.revision,draft:source.draft,reviewed:state.done,rows:source.rows.map(r=>({...r,text:current(r),note:state.notes[r.id]||''}))}
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(documentData,null,2)],{type:'application/json'}))
  a.download='BA-Cut22-Script-Review.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
  message('Review exported. Send the JSON to Codex when you are ready. No speech was generated.')

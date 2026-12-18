@@ -30,6 +30,17 @@ class TestReview(unittest.TestCase):
         self.assertTrue(all(1 <= len(b['takes']) <= 4 for b in self.initial['batches']))
         self.assertTrue(all(c['id'].startswith('N') for b in self.initial['batches'] for c in b['takes']))
 
+    def test_selected_intro(self):
+        planned = plan.plan(self.src, cache=self.cache)
+        self.assertEqual(planned['changed'], ['N001', 'N002'])
+        self.assertEqual([r['id'] for r in planned['reused']], ['N003', 'N004'])
+        self.assertEqual((planned['requests'], planned['characters']), (142, 6184))
+        older = copy.deepcopy(self.doc)
+        del older['draft']
+        self.assertEqual(plan.load_edits(self.src, older)['N001'], plan.DRAFT['N001'])
+        older['rows'][0]['text'] = 'My own wording.'
+        self.assertEqual(plan.load_edits(self.src, older)['N001'], 'My own wording.')
+
     def test_changed_line_only(self):
         for b in self.initial['batches']:
             for r in b['takes']:

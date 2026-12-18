@@ -4,7 +4,13 @@
 
 Paste a YouTube battle report link into Codex in this checkout. The [BA Commander skill](skills/ba-battle-report/SKILL.md) uses a new folder per video, checks the footage against the lists and scorecard, and guides the edit through to an offline review package. For an explicit invocation, use `$ba-battle-report` followed by the URL.
 
-The [production workflow](skills/ba-battle-report/references/production.md) covers the renderer and evidence checks. The [data guide](skills/ba-battle-report/references/data.md) describes the reusable player. The intake helper needs yt-dlp for YouTube and FFmpeg for stills. Editing and rendering still require a Codex session. Follow the [Cut 22 production lessons](skills/ba-battle-report/references/finishing.md) for animation, scoring and final media checks. Run `python tools/test_battle_review.py` with Node and FFmpeg available to check scoring order, timed source links, portable packaging and media validation offline.
+The [production workflow](skills/ba-battle-report/references/production.md) covers the renderer and evidence checks. The [data guide](skills/ba-battle-report/references/data.md) describes the reusable player. The intake helper needs yt-dlp for YouTube and FFmpeg for stills. Editing and rendering still require a Codex session. Follow the [Cut 23 production lessons](skills/ba-battle-report/references/finishing.md) for animation, scoring and final media checks. Run `python tools/test_battle_review.py` with Node and FFmpeg available to check scoring order, timed source links, portable packaging and media validation offline.
+
+## Blood Angels vs Necrons · Cut 23
+
+[Open the review player locally](cut23/review/Review.html) · [Full 720p film](cut23/review/Review-720p.mp4) · [60-second highlights](cut23/review/Highlights.mp4) · [Timed script](cut23/PLAN.md) · [Checks and rebuild](cut23/README.md)
+
+Cut 23 runs 9:59. It puts John's 60 narration changes into the full film, including the new opening and corrected Destroyers charge. Both narrators are local previews. The music is the original score, The Sixth Point. Download or clone the repo to use the player with chapter jumps, audio switching and timestamped notes.
 
 ## Blood Angels vs Necrons · Cut 22 and script review
 

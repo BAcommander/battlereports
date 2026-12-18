@@ -1,12 +1,14 @@
 # Preparing the next BA Commander report
 
-For the current production, start with the [Cut 22 script review](../cut22/narration/Review.html) and [recording plan](../cut22/narration/README.md). See [Cuts 18–20](../skills/ba-battle-report/references/finishing.md#show-the-finish-on-the-board) for endgame scoring, audio overlap and chapter checks. See the [Cut 15–17 lessons](../skills/ba-battle-report/references/finishing.md#edit-a-decision-around-the-players) for using real table exchanges, tactical pauses, strength graphics and a post-game discussion. This guide covers decisions worth carrying into a different game.
+For the current production, start with the [Cut 23 film review](../cut23/review/Review.html) and [resolved recording plan](../cut23/README.md#next-recording-pass). See [Cuts 18–20](../skills/ba-battle-report/references/finishing.md#show-the-finish-on-the-board) for endgame scoring, audio overlap and chapter checks. See the [Cut 15–17 lessons](../skills/ba-battle-report/references/finishing.md#edit-a-decision-around-the-players) for using real table exchanges, tactical pauses, strength graphics and a post-game discussion. This guide covers decisions worth carrying into a different game.
 
 John ruled out Dawn of War recordings for licensing reasons. Use the soundtrack as a listening reference only. For Blood Angels vs Necrons, [The Sixth Point](../cut22/README.md) is the original score in Cut 22. Keep the earlier homemade cues and stock substitutes out of the replacement mix.
 
 ## Review words before paid narration
 
 John chose Sawyer in Grimdark mode. Give him a full, editable transcript with scene times, existing radio and table dialogue, preserved manual wording and a place for delivery notes. Keep an offline draft available while he reviews. Wait for his approval before submitting any new paid narration. The [Cut 22 workflow](../cut22/narration/README.md) keeps each narrator line individually replaceable and groups up to four per scene batch. Never send player dialogue or notes for synthesis.
+
+After the script pass, give John the complete film with local narration and the intended original music. Reconcile saved edits with later confirmations by cue ID. If a line runs long, adjust the surrounding timing while holding live audio in place. Check that the new words agree with the animated graphics, subtitles, review jumps and notes. The [Cut 23 lessons](../skills/ba-battle-report/references/finishing.md#review-the-complete-local-cut) cover this pass.
 
 ## Capture the game
 

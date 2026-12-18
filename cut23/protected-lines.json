@@ -1,0 +1,414 @@
+{
+  "N001": {
+    "text": "Even the sons of Sanguinius…",
+    "source": "John review"
+  },
+  "N002": {
+    "text": "must one day face Death.",
+    "source": "John review"
+  },
+  "N004": {
+    "text": "Five rounds. Purge the Foe versus Take and Hold.",
+    "source": "John review"
+  },
+  "N005": {
+    "text": "Necrons score by holding objectives.",
+    "source": "John review"
+  },
+  "N006": {
+    "text": "The Angels need unit kills in their turn.",
+    "source": "John review"
+  },
+  "N007": {
+    "text": "Five Chaplains lead the Blood Angels units into battle.",
+    "source": "John review"
+  },
+  "N008": {
+    "text": "Six Sanguinary Guard take to the skies.",
+    "source": "Cut 22"
+  },
+  "N009": {
+    "text": "Two Outrider squads led by mounted Chaplains.",
+    "source": "John review"
+  },
+  "R001": {
+    "text": "[OUTRIDER]  The Angels of Death ride to war!",
+    "source": "Cut 22"
+  },
+  "N010": {
+    "text": "Andrew builds his Necrons around thirty Immortals.",
+    "source": "John review"
+  },
+  "N011": {
+    "text": "Leave one Immortal standing, and the Reanimator can revive the unit.",
+    "source": "Cut 22"
+  },
+  "N012": {
+    "text": "The Nightbringer waits in reserve.",
+    "source": "Cut 22"
+  },
+  "R002": {
+    "text": "[IMMORTAL]  Your Immortals awake.",
+    "source": "Cut 22"
+  },
+  "N015": {
+    "text": "The Invader ATV guards the Blood Angels’ home objective, tucked behind the wall.",
+    "source": "Cut 22"
+  },
+  "N016": {
+    "text": "Andrew goes first.",
+    "source": "John review"
+  },
+  "R003": {
+    "text": "[IMMORTAL]  We march.",
+    "source": "Cut 22"
+  },
+  "N017": {
+    "text": "The Immortals spread out. Taking two ruins.",
+    "source": "John review"
+  },
+  "N018": {
+    "text": "Three points for a central objective before either side draws blood.",
+    "source": "John review"
+  },
+  "R004": {
+    "text": "[OUTRIDER]  Full speed!",
+    "source": "Cut 22"
+  },
+  "N020": {
+    "text": "The Ballistus Dreadnought advanced cautiously.",
+    "source": "John review"
+  },
+  "R005": {
+    "text": "[DREADNOUGHT]  Hear the voice of angels!",
+    "source": "Cut 22"
+  },
+  "N021": {
+    "text": "The Angels have not screened out the full deployment zone!",
+    "source": "John review"
+  },
+  "N022": {
+    "text": "The Invader ATV chooses to hide behind the wall.",
+    "source": "John review"
+  },
+  "N023": {
+    "text": "Thus leaving the far corner wide open.",
+    "source": "John review"
+  },
+  "N024": {
+    "text": "Turn 2: Holding 2 objectives give Andrew 10 points for Take and Hold.",
+    "source": "John review"
+  },
+  "R006": {
+    "text": "[DREADNOUGHT]  Multiple enemies!",
+    "source": "Cut 22"
+  },
+  "N028": {
+    "text": "Three Ophydian Destroyers follow, burrowing up through the ground.",
+    "source": "John review"
+  },
+  "N029": {
+    "text": "The ATV is their charge target, eight point one inches away.",
+    "source": "Cut 22"
+  },
+  "N030": {
+    "text": "John answers with Rapid Ingress.",
+    "source": "John review"
+  },
+  "N031": {
+    "text": "Five Assault Terminators with Thunder Hammers, led by a Chaplain.",
+    "source": "John review"
+  },
+  "R007": {
+    "text": "[TERMINATOR]  We are death, come among you.",
+    "source": "Cut 22"
+  },
+  "N032": {
+    "text": "Twelve point one inches from the Nightbringer.",
+    "source": "Cut 22"
+  },
+  "N033": {
+    "text": "Just beyond maximum charge range.",
+    "source": "Cut 22"
+  },
+  "N036": {
+    "text": "The Dreadnought stands no chance against his Scythe.",
+    "source": "John review"
+  },
+  "R008": {
+    "text": "[DREADNOUGHT]  Under melee assault!",
+    "source": "Cut 22"
+  },
+  "N037": {
+    "text": "The Destroyers also make their nine-inch charge, dealing four wounds to the ATV!",
+    "source": "John review"
+  },
+  "R009": {
+    "text": "[CHAPLAIN]  Emperor, guide my blows!",
+    "source": "Cut 22"
+  },
+  "N038": {
+    "text": "Blood Angels spend one command point for Heroic Intervention.",
+    "source": "John review"
+  },
+  "N039": {
+    "text": "The Bike Chaplain kills all three destroyers on the counter-attack.",
+    "source": "John review"
+  },
+  "R010": {
+    "text": "[CHAPLAIN]  None shall stand!",
+    "source": "Cut 22"
+  },
+  "N040": {
+    "text": "A solid turn two puts Andrew on thirty-four points.",
+    "source": "Cut 22"
+  },
+  "R011": {
+    "text": "[OUTRIDER]  Scythe down the undying!",
+    "source": "Cut 22"
+  },
+  "N041": {
+    "text": "John’s second turn is a go turn. Assault Doctrine!",
+    "source": "Cut 22"
+  },
+  "N042": {
+    "text": "The Sanguinary Guard race eighteen inches towards Andrew’s home.",
+    "source": "Cut 22"
+  },
+  "R012": {
+    "text": "[SANGUINARY GUARD]  On wings of fire!",
+    "source": "Cut 22"
+  },
+  "N043": {
+    "text": "John spends a command point for Sustained Hits on the Thunderstrike.",
+    "source": "John review"
+  },
+  "N044": {
+    "text": "The Thunderstrike strips seven wounds from the Nightbringer. Nine left.",
+    "source": "John review"
+  },
+  "N045": {
+    "text": "The Inceptors Overcharged plasma takes only one more.",
+    "source": "John review"
+  },
+  "N046": {
+    "text": "Vanguard Veterans charge alongside the remaining Terminators and their Chaplain.",
+    "source": "Cut 22"
+  },
+  "R013": {
+    "text": "[TERMINATOR]  Charge!",
+    "source": "Cut 22"
+  },
+  "N048": {
+    "text": "Again, only One wound gets through.",
+    "source": "John review"
+  },
+  "N049": {
+    "text": "The Chaplain swings next,",
+    "source": "John review"
+  },
+  "N050": {
+    "text": "but the Nightbringer survives on three wounds.",
+    "source": "John review"
+  },
+  "N051": {
+    "text": "Two command points, Counter Offensive into the Vanguard Veterans.",
+    "source": "John review"
+  },
+  "N053": {
+    "text": "Only two get to fight. Again taking only 1 wound.",
+    "source": "John review"
+  },
+  "N062": {
+    "text": "The centre Immortal unit is back to almost full strength.",
+    "source": "John review"
+  },
+  "N063": {
+    "text": "John's Outriders are now horribly exposed in the center, and ",
+    "source": "John review"
+  },
+  "N064": {
+    "text": "face the whole firing line.",
+    "source": "John review"
+  },
+  "N065": {
+    "text": "The Royal Warden lets the Immortals fall back and shoot.",
+    "source": "John review"
+  },
+  "R014": {
+    "text": "[IMMORTAL]  They shall be dust.",
+    "source": "Cut 22"
+  },
+  "N066": {
+    "text": "The Outriders and their Chaplain fall. Five for Assassination.",
+    "source": "John review"
+  },
+  "N068": {
+    "text": "The Sanguinary Guard attempt to leap back into the Fray!",
+    "source": "John review"
+  },
+  "N069": {
+    "text": "Thirsty for blood, the Guard surge forward.",
+    "source": "Cut 22"
+  },
+  "N070": {
+    "text": "The favourite Sons of the Emperor, they cut down all Necrons on this objective. ",
+    "source": "John review"
+  },
+  "R015": {
+    "text": "[TERMINATOR]  The abomination shall be brought low!",
+    "source": "Cut 22"
+  },
+  "N075": {
+    "text": "Blood Angels make two kills during the Necrons turn. No Purge points.",
+    "source": "John review"
+  },
+  "N076": {
+    "text": "John’s still well behind as he starts his third turn.",
+    "source": "John review"
+  },
+  "N077": {
+    "text": "The Vanguard Veterans & Sanguinary guard converge to engage the Immortals in the centre.",
+    "source": "John review"
+  },
+  "R016": {
+    "text": "[IMMORTAL]  Their armour means nothing.",
+    "source": "Cut 22"
+  },
+  "N078": {
+    "text": "Overwatch! Twenty shots but only four hits.",
+    "source": "John review"
+  },
+  "N079": {
+    "text": "One Vanguard Veteran falls.",
+    "source": "Cut 22"
+  },
+  "R017": {
+    "text": "[OUTRIDER]  Death to the xenos!",
+    "source": "Cut 22"
+  },
+  "N082": {
+    "text": "Five for Assassination. Five more for Plunder from the Inceptors.",
+    "source": "John review"
+  },
+  "N085": {
+    "text": "Sanguinary Guard and Vanguard Veterans charge the Immortals.",
+    "source": "John review"
+  },
+  "R018": {
+    "text": "[CHAPLAIN]  Slay them!",
+    "source": "Cut 22"
+  },
+  "N086": {
+    "text": "Andrew pays a CP for a four-plus invulnerable save on the Immortal pack.",
+    "source": "John review"
+  },
+  "N087": {
+    "text": "Thirteen dead Necrons.",
+    "source": "Cut 22"
+  },
+  "N088": {
+    "text": "Just the Plasmancer survives, on one wound.",
+    "source": "Cut 22"
+  },
+  "N089": {
+    "text": "Twenty-nine points. John surges into a two point lead!",
+    "source": "John review"
+  },
+  "N091": {
+    "text": "The ATV fires Overwatch.",
+    "source": "Cut 22"
+  },
+  "N092": {
+    "text": "The multi-melta needs sixes. No hits.",
+    "source": "John review"
+  },
+  "N093": {
+    "text": "Now Andrew moves the third Immortal unit into firing range.",
+    "source": "John review"
+  },
+  "R019": {
+    "text": "[IMMORTAL]  We fire.",
+    "source": "Cut 22"
+  },
+  "N095": {
+    "text": "Fifteen damage. Eleven damage kills the Sanguinary Guard. Four wounds splash onto the Captain.",
+    "source": "John review"
+  },
+  "N097": {
+    "text": "The Tomb Crawlers shoot and the Captain dies, the squad is wiped out.",
+    "source": "John review"
+  },
+  "N100": {
+    "text": "Forward Position adds five. He's back to thirteen ahead.",
+    "source": "John review"
+  },
+  "R020": {
+    "text": "[TERMINATOR]  Forward!",
+    "source": "Cut 22"
+  },
+  "N102": {
+    "text": "John’s second pack of Outriders races down this flank.",
+    "source": "John review"
+  },
+  "N103": {
+    "text": "The Vanguard Veterans charge again. Szeras falls.",
+    "source": "John review"
+  },
+  "N106": {
+    "text": "Scoring 3 for Behind Enemy Lines.",
+    "source": "John review"
+  },
+  "N107": {
+    "text": "Adding points from Johns kills and the objectives he holds.",
+    "source": "John review"
+  },
+  "N109": {
+    "text": "Blood Angels are back to eight points ahead.",
+    "source": "John review"
+  },
+  "N110": {
+    "text": "Andrew's fifth turn. A command point buys a redraw on a secondary mission.",
+    "source": "John review"
+  },
+  "N121": {
+    "text": "The Outriders become the Beacon, and head south.",
+    "source": "John review"
+  },
+  "R021": {
+    "text": "[OUTRIDER]  Objective locked.",
+    "source": "Cut 22"
+  },
+  "N127": {
+    "text": "John holds the left flank, the central ruins…",
+    "source": "Cut 22"
+  },
+  "N128": {
+    "text": "and Andrew’s home objective.",
+    "source": "Cut 22"
+  },
+  "N129": {
+    "text": "That caps his primary, even if the last Destroyer survives.",
+    "source": "Cut 22"
+  },
+  "R022": {
+    "text": "[BLOOD ANGELS]  Victory! For the Blood!",
+    "source": "Cut 22"
+  },
+  "N132": {
+    "text": "Tucking the ATV so deep into cover left a gap in John’s deployment zone.",
+    "source": "Cut 22"
+  },
+  "N134": {
+    "text": "Screening that corner could have made for a very different game.",
+    "source": "John review"
+  },
+  "N135": {
+    "text": "Move the ATV a little further out.",
+    "source": "Cut 22"
+  },
+  "N137": {
+    "text": "The first Outrider squad died in the centre.",
+    "source": "John review"
+  }
+}

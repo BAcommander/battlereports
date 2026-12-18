@@ -1,6 +1,17 @@
 # Battle report handoff
 
-**Next step — [John's script review](cut22/narration/Review.html).** John chose Sawyer with the local Grimdark treatment for the next narration pass. Only the 13-second opening has been recorded with Sawyer. Wait for John to review the complete text and authorise generation. Follow the [take plan](cut22/narration/README.md) to reuse unchanged speech and keep radio and table audio separate.
+## Cut 23 · Full review before paid narration
+
+[Review the film](cut23/review/Review.html) · [Timed script](cut23/PLAN.md) · [Protected wording](cut23/protected-lines.json) · [Rebuild and checks](cut23/README.md)
+
+John completed his script pass. Cut 23 uses local voices and the original score. Preserve his new opening across N001 and N002. Pause after “Sanguinius” and let “Death” land with the Nightbringer reveal.
+
+> Even the sons of Sanguinius…<br>
+> must one day face Death.
+
+Wait for John's feedback on the film and explicit approval before spending credits. Start with the [resolved Cut 23 timeline](cut23/timeline.json). Keep the approved N037 charge correction and the updated Immortals status. Use the [offline Cut 23 plan](cut23/README.md#next-recording-pass) for Sawyer in Grimdark mode. Only N003 matches the existing audition. John rewrote N004 to name the missions. Preserve the original table and radio recordings.
+
+## Cut 22 archive
 
 [Cut 22 player](cut22/review/Review.html) · [Timed script](cut22/PLAN.md) · [Music and checks](cut22/README.md) · [Protected wording](cut22/protected-lines.json)
 

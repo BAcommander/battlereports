@@ -4,6 +4,10 @@
 
 [Review and edit all dialogue](Review.html) · [Read the original timed script](../PLAN.md) · [Existing film](../review/Review.html)
 
+## Current film
+
+John's completed review is in [Cut 23](../../cut23/README.md). Use its [resolved plan](../../cut23/README.md#next-recording-pass) for future recordings. Only N003 still matches the Sawyer audition. The editor and draft counts below describe Cut 22.
+
 ## Review
 
 Open the editor locally. Click a timestamp to hear the corresponding passage from Cut 22. Edit the narrator wording directly. Use **Note** for pronunciation, delivery, omissions or anything about an existing radio or table clip. **Preserved** identifies earlier manual wording and VOX requests. Leave these intact unless John changes them. **Recorded** marks each reusable part of the chosen opening.
@@ -36,7 +40,7 @@ node cut22/narration/check.cjs
 
 The browser check needs Playwright and Chrome. The opening rebuild needs the local Cut 22 stems, project Python and FFmpeg. The planner checks the saved MP3 hash. When the file is missing it reserves the four existing regions for restoration. Restore the source from the audition archive or the local `work/voice-test/opening/Sawyer.mp3` before mixing.
 
-The starting plan reuses N001–N004 from the same recording at 0, 2.50, 5.12, 7.42 and 11.20 seconds. It leaves 140 lines and 6,132 characters across 51 scene batches. Each batch contains at most four separate takes. A cue can contain two short sentences that belong together. If John changes one, re-record just that cue.
+John chose “Even the sons of Sanguinius… must one day face Death.” for N001–N002. Keep the two halves connected with a pause after “Sanguinius”. The existing recording still contains the previous opening. In the pre-review draft N003 and N004 matched the take between 5.12, 7.42 and 11.20 seconds. That draft left 142 lines and 6,184 characters across 52 scene batches. Each batch contains at most four separate takes. A cue can contain two short sentences that belong together. If John changes one, re-record just that cue.
 
 ## Rebuild the audition locally
 
@@ -57,4 +61,4 @@ The three Python scripts write to `work/sawyer/audition/`. The browser test chec
 2. Work through one short scene at a time. Listen to the first batch in context, including names and acronyms. Short lines can sound detached. Check the connection between N127 and N128 particularly carefully. If a longer continuous performance is needed, agree the affected cues first and retain the old takes.
 3. Use the ElevenLabs [speech endpoint with timing](https://elevenlabs.io/docs/api-reference/text-to-speech/convert-with-timestamps) with the known ID. Send only the intended spoken text and synthesis settings. Record usage and alignment privately. After verifying the audio, call `plan.save_take(text, audio_bytes)` for each independent response. It stores the dry MP3 and a checksum under ignored `work/sawyer/takes/`. Stop on ambiguous responses and check history before retries. Never overwrite a good take.
 4. Replan after a change. Exact text and speech settings select the cached recording. Editing notes, cue positions, music, level or the local Grimdark treatment does not invalidate it. The plan has no network code. Keep local audio between runs and back it up privately.
-5. Mix the revised narration against the separate Cut 22 stems. Leave the radio, dice calls and live exchanges intact. Recheck every cue boundary, subtitle, timing change and final fade. Render to a new cut.
+5. Mix the revised narration against the latest cut's separate stems and revised timings. Leave the radio, dice calls and live exchanges intact. Recheck every cue boundary, subtitle, timing change and final fade. Render to a new cut.

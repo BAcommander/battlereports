@@ -1,4 +1,4 @@
-# Production lessons from Cuts 12–22
+# Production lessons from Cuts 12–23
 
 Use these decisions for future games. The times, armies, score and audio readings are specific to this example. Match the user's runtime and preserve previous versions.
 
@@ -10,6 +10,13 @@ Use these decisions for future games. The times, armies, score and audio reading
 - Identify takes by exact speech input, voice, model, language, format and any synthesis settings. Keep dry audio, alignment, actual billed usage when reported and a checksum. Reuse unchanged takes when timing or music moves. After a timeout check existing history before retrying. Keep keys and local caches outside version control.
 - Match loudness across candidates with the same picture, score and effects. Compare voice alone and in the mix. Preserve final consonants, music hits and space for authentic dice calls. The Cut 22 opening has four reusable regions in one 13-second audition.
 - Keep source, album, film music bed and final mix separate. For Cut 22 the second arrangement of The Sixth Point was adapted to the 9:59 picture. Existing unit calls were isolated and checked to minimise old background music. Check the final mix for bleed and review permissions before public release.
+
+## Review the complete local cut
+
+- Preserve the original editor export. Verify its source revision, stable cue IDs and original text. Reconcile earlier drafts with later explicit corrections in a separate record. An old open tab may have missed an approved change. Respect any deliberate new wording or undo. Ask before changing a manual line when the intended wording is ambiguous.
+- Keep one resolved timeline for both local reads, the caption file, the on-screen text and the player. Fit around live dialogue and rolls. Listen to neighbouring lines together, especially sentences split over two cues. Check the radio pulses, music level during speech and the final fade after retiming. Keep film positions separate from the offsets inside reusable recordings.
+- A correction can affect several graphics. In Cut 23, “almost full strength” changed the map banner, side panel, tactical pause and review description. Inspect the rendered frames as well as the text data. Check the protected wording against all outputs.
+- Recompute the offline plan from the film's final wording before estimating new narration. Cut 23 replaced the opening and one mission line, leaving only N003 reusable from the four-line audition. Use `python cut23/script23.py --plan` for this example. Keep credits paused until authorised. Test a fresh checkout with the 720p copy, including seeking, switching voices and exporting notes without a local master.
 
 ## Cut 21 review
 
