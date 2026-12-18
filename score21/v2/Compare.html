@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Sixth Point / BA Commander</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#e9e6df;background:radial-gradient(ellipse at 15% 0,#241e1c,transparent 50%),#0b1012;font:15px/1.45 'Segoe UI',sans-serif}main{width:min(1310px,96%);margin:2.7vh auto}
+header,.row,nav,.controls,.meta{display:flex;align-items:center;gap:13px}header,.meta{justify-content:space-between}header{padding-bottom:19px;border-bottom:1px solid #514739;margin-bottom:18px}h1{margin:5px 0 0;font:clamp(28px,3vw,48px) Georgia,serif;text-transform:uppercase;letter-spacing:.035em;line-height:1.1}
+.eyebrow,h2,.tag{font:600 12px/1.5 'Segoe UI',sans-serif;letter-spacing:.19em;color:#d6ae76;text-transform:uppercase}h2{margin:0 0 9px}
+button,textarea,a{font:inherit}button,a{cursor:pointer;border:1px solid #514c44;background:#191d1d;color:#e9e6df;padding:10px 17px;text-decoration:none;border-radius:3px}button:hover,a:hover{background:#34322d;border-color:#c49c67}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #64c7b7}
+nav{gap:3px}nav button{height:47px}button[aria-pressed=true],#play{background:#dcbb87;color:#141414;border-color:#e1c496;font-weight:650}
+section{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:20px}video{width:100%;display:block;aspect-ratio:16/9;background:black;cursor:pointer}
+#screen{position:relative;background:#000;border:1px solid #48443b}#screen:fullscreen{display:grid;align-content:center}#screen:fullscreen video{max-height:100vh}
+aside{padding:14px;background:#121819;border:1px solid #393a34}#cues{display:grid;gap:0}#cues button{border:0;border-top:1px solid #262e2f;width:100%;text-align:left;padding:9px 7px;background:none;display:flex;align-items:center;gap:13px;font-size:14px}
+#cues button:hover{background:#23302f}#cues button.active{background:#213430;color:#8adecb;box-shadow:inset 2px 0 #71c9b7}
+time{font:13px Consolas,monospace;color:#acb5b4;letter-spacing:.03em}#cues time{font-size:12px;color:#baab92}#cues .active time{color:#81d1bf}
+.meta{margin:15px 0 4px}#heading{font:23px Georgia,serif}small,footer,#msg{color:#acb5b4;font-size:13px}.controls{margin:12px 0;gap:10px}.controls button{padding:9px 14px}.controls #play{min-width:83px}.spacer{flex:1}#vol{width:90px}
+input{accent-color:#d8ae78;cursor:pointer}#scrub{width:100%;display:block;margin:0;height:28px}footer{border-top:1px solid #393a34;padding:12px 0}
+textarea{display:block;background:#0a1011;border:1px solid #45504e;color:#f4f1ee;width:100%;height:72px;resize:vertical;min-height:48px;padding:10px;margin:9px 0}
+#add,#save{font-size:13px;padding:6px 11px}.tag{letter-spacing:.09em;color:#9fd0c2}.row{justify-content:space-between;gap:6px}#msg{margin:8px 0 0}
+@media(min-width:1000px){video{max-height:61vh}}
+@media(max-width:990px){section{grid-template-columns:100%}header{align-items:start;flex-wrap:wrap;gap:14px}#cues{grid-template-columns:1fr 1fr}#vol{width:13vw}.controls{flex-wrap:wrap}#cues button{padding:10px}nav button{font-size:14px;padding:6px 11px}}
+@media(max-width:560px){#cues{grid-template-columns:1fr}#heading{font-size:18px}#sound{display:none}#vol{display:none}.controls button{padding:7px 9px}.tag{font-size:10px}#msg{font-size:12px}.controls{gap:6px}}
+</style></head>
+<body><main>
+<header><div><div class="eyebrow">BA Commander &nbsp; / &nbsp; Score review &nbsp; 02</div><h1>The Sixth Point</h1></div>
+<nav aria-label="Switch at current time"><button data-id="0">A · First mix</button><button data-id="1">B · New score</button><button data-id="2">B + dialogue</button></nav></header>
+<section><div>
+<div id="screen"><video id="picture" preload="auto" playsinline src="listen/Cut21-Score-Audition.mp4"></video></div>
+<audio preload="auto" src="../listen/The-Sixth-Point.mp3"></audio><audio preload="auto" src="listen/The-Sixth-Point-II.mp3"></audio>
+<div class="meta"><span id="heading"></span><span class="tag" id="mode"></span></div>
+<input type="range" id="scrub" aria-label="Position" min="0" max="599" value="0" step=".01">
+<div class="controls"><button id="play">Play</button><button id="back" title="Back five seconds">−5 s</button><button id="next" title="Forward five seconds">+5 s</button><time id="stamp"></time><span class="spacer"></span><label id="sound" for="vol">Volume</label><input type="range" min="0" max="1" step=".01" id="vol" value=".88" aria-label="Volume"><button id="large">Full screen</button></div>
+<footer>
+A and B play music alone. B + dialogue adds the narrator, table mics and dice. The unit radio captions remain in the picture with the game voices and effects muted.
+<p>Use <b>A</b>, <b>B</b> or <b>D</b> to switch at the same moment. <b>Space</b> plays or pauses. The player follows the 9:59 film clock. The standalone score has one extra second of decay.</p>
+</footer>
+</div>
+<aside><h2>Jump to a cue</h2><div id="cues"></div>
+<div class="row" style="margin-top:17px"><button id="add">Pause &amp; mark</button><button id="save">Save notes</button></div>
+<textarea id="notes" placeholder="Your listening notes" aria-label="Review notes"></textarea>
+<div id="msg" role="status">Save a text copy before closing.</div>
+</aside></section></main>
+<script>
+const $=s=>document.querySelector(s), v=$('#picture'), tracks=[...document.querySelectorAll('audio'),v], tabs=[...document.querySelectorAll('nav button')]
+const list=[[0,'Breach & title'],[20,'Wings of fire'],[33,'The machine wakes'],[71,'Outriders'],[93,'The Nightbringer'],[155.5,'Assault Doctrine'],[247.25,'Reanimation'],[276.42,'An eight'],[302.58,'The shard falls'],[375,'The second attack'],[418,'The comeback'],[505,'Three objectives'],[515.9,'Six points'],[544,'At the table'],[568,'The second pack']]
+const fmt=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(Math.floor(s%60)).padStart(2,'0')
+let id=2,playing=false,pos=0,last=-1,attempt=0
+const buttons=list.map(([t,name])=>{let btn=document.createElement('button');btn.innerHTML='<time>'+fmt(t)+'</time>'+name;btn.onclick=()=>{seek(t);if(!playing)start()};$('#cues').append(btn);return btn})
+function volume(){tracks.forEach((x,i)=>{x.muted=i!==id;x.volume=Number($('#vol').value)*(i===0?.95:1)})}
+function syncUI(){
+ $('#play').textContent=playing?'Pause':'Play'
+ tabs.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===id)))
+ $('#mode').textContent=['A · First mix','B · New score','B + Dialogue'][id]
+ $('#stamp').textContent=fmt(pos)+' / 09:59'
+ $('#scrub').value=pos
+ let h=list.findLastIndex(([t])=>t<=pos+.012)
+ if(last!==h){last=h;$('#heading').textContent=list[h][1];buttons.forEach((b,i)=>b.classList.toggle('active',i===h))}
+}
+function seek(t){pos=Math.min(599,Math.max(0,t));v.currentTime=pos;if(id!==2)tracks[id].currentTime=pos;syncUI()}
+function pause(){playing=false;attempt++;tracks.forEach(x=>x.pause());syncUI()}
+function start(){
+ if(pos>=598.98)seek(0)
+ const a=++attempt;playing=true;volume();syncUI()
+ Promise.all([v.play(),...(id===2?[]:[tracks[id].play()])]).catch(err=>{if(attempt===a){pause();$('#msg').textContent='Playback failed. Check the local media files. '+err.message}})
+}
+function select(i){
+ if(i===id)return
+ let go=playing;pos=v.currentTime;attempt++
+ if(id!==2)tracks[id].pause()
+ id=i;volume()
+ if(i!==2)tracks[i].currentTime=pos
+ syncUI();if(go)start()
+}
+function tick(){
+ if(playing){
+  pos=v.currentTime
+  if(id!==2&&!v.seeking&&!tracks[id].seeking&&Math.abs(tracks[id].currentTime-pos)>.12)tracks[id].currentTime=pos
+  if(v.ended||pos>=598.997)pause()
+  syncUI()
+ }
+ requestAnimationFrame(tick)
+}
+function toggle(){playing?pause():start()}
+tabs.forEach((t,i)=>t.onclick=()=>select(i))
+v.onended=()=>{pos=599;pause()}
+$('#play').onclick=v.onclick=toggle;$('#vol').oninput=volume;$('#scrub').oninput=e=>seek(Number(e.target.value))
+$('#back').onclick=()=>seek(pos-5);$('#next').onclick=()=>seek(pos+5)
+$('#large').onclick=()=>$('#screen').requestFullscreen()
+$('#add').onclick=()=>{
+ pause();const f=Math.floor(pos*24)/24
+ $('#notes').value+=($('#notes').value?'\n':'')+fmt(f)+':'+String(Math.round(f*24)%24).padStart(2,'0')+'  '+$('#heading').textContent+'  ['+$('#mode').textContent+']  — '
+ $('#notes').focus();$('#notes').scrollTop=$('#notes').scrollHeight
+}
+$('#save').onclick=()=>{
+ const text=$('#notes').value;if(!text.trim()){ $('#msg').textContent='Use Pause & mark to start a note.';return }
+ let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));a.download='BA-Commander-score-notes.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)
+}
+document.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.metaKey||e.altKey||e.target.matches('textarea,input'))return
+ const k=e.key.toLowerCase()
+ if('abd'.split('').includes(k))select('abd'.indexOf(k))
+ if(e.code==='Space'){e.preventDefault();toggle()}
+ if(k==='arrowleft'||k==='arrowright'){e.preventDefault();seek(pos+(k==='arrowleft'?-5:5))}
+})
+volume();syncUI();tick()
+</script></body></html>

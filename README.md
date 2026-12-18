@@ -4,13 +4,19 @@
 
 Paste a YouTube battle report link into Codex in this checkout. The [BA Commander skill](skills/ba-battle-report/SKILL.md) uses a new folder per video, checks the footage against the lists and scorecard, and guides the edit through to an offline review package. For an explicit invocation, use `$ba-battle-report` followed by the URL.
 
-The [production workflow](skills/ba-battle-report/references/production.md) covers the renderer and evidence checks. The [data guide](skills/ba-battle-report/references/data.md) describes the reusable player. The intake helper needs yt-dlp for YouTube and FFmpeg for stills. Editing and rendering still require a Codex session. Follow the [Cut 21 production lessons](skills/ba-battle-report/references/finishing.md) for animation, scoring and final media checks. Run `python tools/test_battle_review.py` with Node and FFmpeg available to check scoring order, timed source links, portable packaging and media validation offline.
+The [production workflow](skills/ba-battle-report/references/production.md) covers the renderer and evidence checks. The [data guide](skills/ba-battle-report/references/data.md) describes the reusable player. The intake helper needs yt-dlp for YouTube and FFmpeg for stills. Editing and rendering still require a Codex session. Follow the [Cut 22 production lessons](skills/ba-battle-report/references/finishing.md) for animation, scoring and final media checks. Run `python tools/test_battle_review.py` with Node and FFmpeg available to check scoring order, timed source links, portable packaging and media validation offline.
+
+## Blood Angels vs Necrons · Cut 22 and script review
+
+[Review the narration](cut22/narration/Review.html) · [Sawyer workflow](cut22/narration/README.md) · [Watch Cut 22](cut22/review/Review.html) · [Score and production notes](cut22/README.md)
+
+Cut 22 keeps the 9:59 picture and adds the original score, The Sixth Point. John chose Sawyer in Grimdark mode for the next pass. The script editor plays existing Cut 22 audio. Only the opening Sawyer audition has been generated. Review all the wording before requesting further speech.
 
 ## Blood Angels vs Necrons · review cut 21
 
 [Open Cut 21](cut21/review/Review.html) · [Watch at 720p](cut21/review/Review-720p.mp4) · [Compare Cuts 20 and 21](cut21/review/Highlights.mp4) · [Review notes and checks](cut21/README.md)
 
-The 9:59 edit adds two unit profiles, deployment zones, verified shooting damage and a corrected final objective count. The [Dawn of War music revision](cut21/DOW-MUSIC-PLAN.md) is planned. The archived player still has the orchestral mix.
+The 9:59 edit adds two unit profiles, deployment zones, verified shooting damage and a corrected final objective count. The [Dawn of War music proposal](cut21/DOW-MUSIC-PLAN.md) was superseded by the original score. The archived player still has the orchestral mix.
 
 ## Blood Angels vs Necrons · review cut 20
 

@@ -1,0 +1,14 @@
+{
+  "profile": {
+    "voice_id": "8dEUmyPMdDdK91vboYih",
+    "model_id": "eleven_v4",
+    "language_code": "en",
+    "output_format": "mp3_44100_192"
+  },
+  "lines": [
+    "One gap in the Blood Angels’ defences.",
+    "A god of death slips through.",
+    "Blood Angels versus Necrons.",
+    "Five rounds. Two very different ways to win."
+  ]
+}

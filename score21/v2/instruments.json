@@ -1,0 +1,255 @@
+{
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "notes": {
+    "harp_G1": [
+      "Strings/Harp/KSHarp_G1_mp.wav",
+      1189890,
+      "b7935d0f8828a40be189f960960d4cb8d3235328"
+    ],
+    "harp_B1": [
+      "Strings/Harp/KSHarp_B1_mf.wav",
+      2284022,
+      "bb26292fd8b4d4d7f95703c69667c8f2234eebc8"
+    ],
+    "harp_D2": [
+      "Strings/Harp/KSHarp_D2_mf.wav",
+      1741118,
+      "2a9d5a18ceb32459a29995a4e68e06c8f78dff5d"
+    ],
+    "harp_F2": [
+      "Strings/Harp/KSHarp_F2_mf.wav",
+      3086590,
+      "03c3ce65453dc79a0b36805126b57574ff7dc654"
+    ],
+    "harp_A2": [
+      "Strings/Harp/KSHarp_A2_mf.wav",
+      2007670,
+      "265383d75cb23b2882ca297e6c50908e3ec8247a"
+    ],
+    "harp_C3": [
+      "Strings/Harp/KSHarp_C3_mf.wav",
+      1586172,
+      "20e91e167e86132bb16601f682c90444779d8a23"
+    ],
+    "harp_E3": [
+      "Strings/Harp/KSHarp_E3_mf.wav",
+      2461138,
+      "5c6c7410ae0ff7800214931f9db9a7f52db5987e"
+    ],
+    "harp_G3": [
+      "Strings/Harp/KSHarp_G3_mf.wav",
+      1806874,
+      "a2f7fcc2bce81d039d9c0c529a94159f589f36e1"
+    ],
+    "harp_B3": [
+      "Strings/Harp/KSHarp_B3_mf.wav",
+      1981130,
+      "8d06cd55bc871d19f25a2bb1b56c7a567aabbc6b"
+    ],
+    "harp_D4": [
+      "Strings/Harp/KSHarp_D4_mf.wav",
+      1921690,
+      "342eec5072e2c0a7fb7cb03b6f5b46d84ed6ac69"
+    ],
+    "harp_F4": [
+      "Strings/Harp/KSHarp_F4_mf.wav",
+      1913498,
+      "a1966639b165b623ac533270d616814cbc5389ef"
+    ],
+    "harp_A4": [
+      "Strings/Harp/KSHarp_A4_mf.wav",
+      2143618,
+      "acbece38a84e886cb5516e0f29d6ff5d38900fe1"
+    ],
+    "harp_C5": [
+      "Strings/Harp/KSHarp_C5_mf.wav",
+      1237142,
+      "748b4b1366616972c2a22e81fc48a86178801c45"
+    ],
+    "solo_G3": [
+      "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G3_f.wav",
+      2936890,
+      "a09b038528097878ad6b12d30da4ac1a227d5a98"
+    ],
+    "solo_A3": [
+      "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A3_f.wav",
+      2864482,
+      "82964f15bb0ca3d34dbdfdd43ad0148f9d8767af"
+    ],
+    "solo_C4": [
+      "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C4_f.wav",
+      2334170,
+      "8a700075b7ae2f19c1c56108738324dfba6959e8"
+    ],
+    "solo_E4": [
+      "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E4_f.wav",
+      2416566,
+      "6b1bcdf57513dd089a2172adc0ddbac4a335b3a0"
+    ],
+    "solo_G4": [
+      "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G4_f.wav",
+      2366050,
+      "f9c1a5547a7e062eb34ee6bef09e559d3839f46e"
+    ],
+    "solo_A4": [
+      "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A4_f.wav",
+      2488526,
+      "3155c72c1f9ea1518ddb6c1a20eb5c0a094bd537"
+    ],
+    "solo_C5": [
+      "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C5_f.wav",
+      2497990,
+      "93e9a2cf8106acc5e49ba18dab112c947473917f"
+    ],
+    "solo_E5": [
+      "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E5_f.wav",
+      2365174,
+      "269658d510e82345227ac10d22f928cfae428c99"
+    ],
+    "mellow_G1": [
+      "Brass/F Horn/sus/MOHorn_sus_G1_v2_1.wav",
+      1300556,
+      "e09ff9550c6ed4b660baeaba5497040ca7add35e"
+    ],
+    "mellow_A#1": [
+      "Brass/F Horn/sus/MOHorn_sus_A#1_v2_1.wav",
+      2740036,
+      "62c15504278f9c2dfaa0006530d34a5a3d92ecb0"
+    ],
+    "mellow_D2": [
+      "Brass/F Horn/sus/MOHorn_sus_D2_v2_1.wav",
+      2583372,
+      "665f09cf0fe70efdcec1d93b064d5a5a32d6ebe0"
+    ],
+    "mellow_F2": [
+      "Brass/F Horn/sus/MOHorn_sus_F2_v2_1.wav",
+      2558276,
+      "37655b24ac23b96a47a6bb75c091bedef6913632"
+    ],
+    "mellow_A2": [
+      "Brass/F Horn/sus/MOHorn_sus_A2_v2_1.wav",
+      2542000,
+      "5ea35c7b0bf50d85195ba726380e611817f4ba9a"
+    ],
+    "mellow_C3": [
+      "Brass/F Horn/sus/MOHorn_sus_C3_v2_1.wav",
+      2240888,
+      "9f89dc248404a1a1e0240035ac5fa55c89e9c9cd"
+    ],
+    "blare_D#1": [
+      "Brass/F Horn/stac/MOHorn_stac_D#1_v2_rr2.wav",
+      262668,
+      "69d02d36f92ed2ffb2938561c1066f57041ee41f"
+    ],
+    "blare_A#1": [
+      "Brass/F Horn/stac/MOHorn_stac_A#1_v3_rr2.wav",
+      203944,
+      "a870bfb0261f586982d44676c47126bfb98b883d"
+    ],
+    "blare_D2": [
+      "Brass/F Horn/stac/MOHorn_stac_D2_v3_rr2.wav",
+      294828,
+      "c713805a6c02679c4f141de8971dfce8afa51d74"
+    ],
+    "blare_F2": [
+      "Brass/F Horn/stac/MOHorn_stac_F2_v3_rr2.wav",
+      220860,
+      "1fe4faa5848826fd908cadf9aad81bad090a5e18"
+    ],
+    "blare_A2": [
+      "Brass/F Horn/stac/MOHorn_stac_A2_v3_rr2.wav",
+      333348,
+      "8dc8428dc7a7e3da2ab0dfbd0579140275561504"
+    ],
+    "blare_C3": [
+      "Brass/F Horn/stac/MOHorn_stac_C3_v3_rr2.wav",
+      293568,
+      "f7c9a73161cf5096507c550f87f04afd491bee98"
+    ],
+    "vib_C3": [
+      "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_C3_v2_rr1.wav",
+      824692,
+      "316ddd83d62f71464691f55e695c9911baa74fde"
+    ],
+    "vib_G3": [
+      "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_G3_v2_rr1.wav",
+      854568,
+      "5fd67b87a2480ec65e1f5645147f47b516afee73"
+    ],
+    "vib_D4": [
+      "Brass/Trumpet/susvib/Sum_SHTrumpet_susvib_D4_v2_rr1.wav",
+      912916,
+      "471319f79fe64718967d3692c5b353b79aff2d81"
+    ],
+    "pizz_A2": [
+      "Strings/Violin Section/Pizz/VlnEns_Pizz_A2_v2_rr2.wav",
+      315758,
+      "537e430bb5d41680acb11848e489708bd6070b82"
+    ],
+    "pizz_D3": [
+      "Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v2_rr2.wav",
+      410238,
+      "d4af565c80bcc9b5946eef87efc94040c3e2922d"
+    ],
+    "pizz_A3": [
+      "Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v2_rr2.wav",
+      205482,
+      "9e489802b42cd46908eb4244fa8383c287a29bc0"
+    ],
+    "rattle": [
+      "Percussion/Ratchet1-Crank_v1_rr1_Sum.wav",
+      278780,
+      "7ff4faad0baea73e15d013edd8e05f3e18bd1150"
+    ],
+    "taiko": [
+      "Percussion/BDrumNewhit_v7_rr2_Sum.wav",
+      993988,
+      "b76f283f9fffd4ad4d32689424e8562292021791"
+    ],
+    "hit": [
+      "Percussion/Snare2-HitSN_v9_rr2_Sum.wav",
+      408902,
+      "f6564fe9bd3d498859c84e0395c3f0d97443a061"
+    ],
+    "splash": [
+      "Percussion/cymbal-crashshort_v1.wav",
+      335222,
+      "3ee85753be6fec03f97da3e67206ac502902f772"
+    ],
+    "hiss": [
+      "Percussion/Tamb1-Shake_v1_rr1_Sum.wav",
+      258948,
+      "81fe6eb985f6aa698843375933a326f6a8134876"
+    ],
+    "bow": [
+      "Percussion/susCymb1-bow-4.wav",
+      1372438,
+      "7b506ff5a718b05714d7d8a50c9964aa3363e3a6"
+    ],
+    "rimshot": [
+      "Percussion/LogDrumLo_MedM_v3_rr2_Sum.wav",
+      234580,
+      "b9d34cc3569e5eb798b7c3c2ccfcbf302374f47f"
+    ],
+    "tom": [
+      "Percussion/Timpani/Timpani1_Hit_v3_rr1_Sum.wav",
+      1602676,
+      "86d8e078c8820d49fd15124fe037cbd667ae8fa2"
+    ],
+    "temple": [
+      "Percussion/Timpani/Timpani3_Hit_v4_rr1_Sum.wav",
+      1813928,
+      "020341b6f206e571211e240e544f2bc314215553"
+    ],
+    "bellTree": [
+      "Percussion/BellTree_Stroke3_v1_Sum.wav",
+      1041236,
+      "f53deb613b09d777629df6738e0345c8783da573"
+    ],
+    "clash": [
+      "Percussion/temp/timpsnaretenor_fff.wav",
+      206408,
+      "a4cd82b604aa6e9479aa21fb732abd590792deaa"
+    ]
+  }
+}

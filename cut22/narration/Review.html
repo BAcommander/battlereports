@@ -1,0 +1,2293 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; media-src 'self' file:; img-src 'self' file:">
+<title>Script review · Blood Angels vs Necrons</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;scroll-padding-top:94px}body{margin:0;background:#0c1010;color:#f0edde;font:15px/1.45 "Segoe UI",sans-serif}
+h1,h2,p{margin:0}h1,h2{font:normal 26px/1.3 Georgia,serif}h2{font-size:24px}
+header{position:sticky;top:0;z-index:2;background:#111616f7;border-bottom:1px solid #393b35}
+header>div,main{width:min(96%,1420px);margin:auto;display:flex;gap:14px;align-items:center}
+header>div{padding:12px 0}header div div{margin-right:auto}small,.gold{color:#dbb981}
+small,.meta{font:13px/1.5 Consolas,monospace;letter-spacing:.055em}small{letter-spacing:.14em}
+button,input,select,textarea{font:inherit;color:inherit;background:#1b2222;border:1px solid #424846;border-radius:5px;padding:9px 12px}
+button,select{cursor:pointer}button:hover,button[aria-pressed=true]{background:#312a20;border-color:#c29f67;color:#f9dba9}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid #e7c88b;outline-offset:1px}
+button.primary{background:#dfbf85;color:#1e1a13;font-weight:650}button.primary:hover{background:#ffdf9e}
+main{align-items:start;gap:clamp(20px,3.2vw,52px);padding:24px 0 95px}
+aside{position:sticky;top:100px;width:36%;max-height:calc(100vh - 115px);overflow:auto}
+video{display:block;width:100%;aspect-ratio:16/9;border:1px solid #555144;background:#080909}
+aside p,aside label,#status{font-size:14px;color:#c1c7c3}aside p{margin:9px 0 17px}
+aside label{display:block;margin:13px 0 5px}
+select,input{width:100%;min-width:0}#status{margin-top:9px;color:#acc9be;min-height:1.4em}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}nav button{font-size:14px;padding:7px 12px}
+#stats{font-size:14px;color:#d8d0c1;margin:14px 0;border-block:1px solid #333a36;padding:12px 0}
+article{flex:1;min-width:0}section{margin:0 0 36px}section h2{display:flex;align-items:center;gap:14px;padding:0 0 13px}
+section h2 span{font:16px Consolas,monospace;color:#debd86}section h2 button{margin-left:auto;font:14px "Segoe UI",sans-serif;padding:5px 10px}
+.row{padding:13px 0 15px;border-top:1px solid #333b37}
+.meta{color:#aab6b1;display:flex;align-items:center;flex-wrap:wrap;gap:5px 13px;margin-bottom:8px}
+.meta strong{color:#ddd4c2}.meta button{padding:4px 9px;font:14px "Segoe UI",sans-serif;letter-spacing:normal}
+.meta .play{font:14px Consolas,monospace;color:#efcca0;background:#222521}
+.spacer{flex:1}.row textarea{width:100%;display:block;resize:vertical;line-height:1.48;padding:8px 12px;font-size:17px;overflow:auto;field-sizing:content;min-height:47px}
+.row .note{font-size:15px;margin-top:8px;background:#141a1a}
+.row p{font-size:15px;color:#bec8c2}.row .before{color:#d3ba91;font-size:14px;margin:6px 0}
+.cached, .checked{color:#93c9ae}.changed textarea:first-of-type{border-color:#ba945d}
+[hidden]{display:none!important}a{color:#e3c795}#empty{padding:22px 0;font-size:18px}#saved{font-size:13px;color:#b0bbb6}
+@media(max-width:840px){header>div{gap:7px;flex-wrap:wrap}header div div{width:100%}h1{font-size:21px}header small{font-size:11px}header button{font-size:14px;padding:7px 11px}
+main{display:block;width:93%;padding-top:12px}aside{position:static;max-height:none;width:100%;margin-bottom:20px}video{max-height:33vh}
+html{scroll-padding-top:134px}.meta{gap:6px}.meta button{font-size:13px;padding:5px 7px}section h2{font-size:20px;gap:9px}section h2 button{flex-shrink:0}
+.row textarea{font-size:16px}#saved{margin-left:auto}}
+</style></head><body>
+<header><div><div><small>BA COMMANDER &nbsp; / &nbsp; CUT 22</small><h1>Blood Angels vs Necrons</h1></div>
+<span id="saved"></span><button id="copy">Copy changes</button><button class="primary" id="download">Save review</button></div></header>
+<main><aside>
+<video id="film" preload="metadata" poster="../review/Poster.jpg" controls playsinline src="../review/Review-720p.mp4"></video>
+<p id="caption">Select a time to hear the existing Cut 22 line. The video keeps the original narrator while you edit.</p>
+<small>SAWYER &nbsp; / &nbsp; GRIMDARK</small>
+<p>Edit the narrator’s lines directly. Add notes for delivery or pronunciation. Radio and table audio stay separate. Gold labels mark wording carried forward from earlier feedback.</p>
+<label for="jump">Jump to scene</label><select id="jump"></select>
+<label for="search">Find a line or unit</label><input type="search" id="search" placeholder="Try Ballistus, ATV or N069">
+<nav aria-label="Show"><button data-mode="all" aria-pressed="true">All</button><button data-mode="voice">Narrator</button><button data-mode="changes">Changes</button><button data-mode="todo">Unreviewed</button></nav>
+<div id="stats"></div>
+<p>Use <b>Save review</b> to download your text and notes, then send the file back to Codex. For a few edits, use <b>Copy changes</b>. This page runs offline and cannot spend credits.</p>
+<div id="status" role="status"></div>
+</aside><article id="script"><p id="empty" hidden>No matching cues.</p></article></main>
+<script type="application/json" id="source">{
+ "format": "BA-Cut22-narration-1",
+ "revision": "7eaa4fb58c7491f90f72b610c2da7b0b1a6b61ff7010f5d7aafb2c9644fe6da1",
+ "rows": [
+  {
+   "id": "N001",
+   "kind": "Narration",
+   "scene": 1,
+   "title": "The opening",
+   "start": 0.32,
+   "end": 2.823,
+   "original": "One gap in the Blood Angels’ defences.",
+   "protected": true,
+   "cached": true
+  },
+  {
+   "id": "N002",
+   "kind": "Narration",
+   "scene": 1,
+   "title": "The opening",
+   "start": 3.03,
+   "end": 5.053,
+   "original": "A god of death slips through.",
+   "protected": true,
+   "cached": true
+  },
+  {
+   "id": "N003",
+   "kind": "Narration",
+   "scene": 2,
+   "title": "Blood Angels vs Necrons",
+   "start": 6.55,
+   "end": 9.011,
+   "original": "Blood Angels versus Necrons.",
+   "protected": false,
+   "cached": true
+  },
+  {
+   "id": "N004",
+   "kind": "Narration",
+   "scene": 2,
+   "title": "Blood Angels vs Necrons",
+   "start": 9.38,
+   "end": 12.308,
+   "original": "Five rounds. Two very different ways to win.",
+   "protected": false,
+   "cached": true
+  },
+  {
+   "id": "N005",
+   "kind": "Narration",
+   "scene": 3,
+   "title": "The mission",
+   "start": 13.14,
+   "end": 15.526,
+   "original": "Andrew scores by holding ground.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N006",
+   "kind": "Narration",
+   "scene": 3,
+   "title": "The mission",
+   "start": 15.92,
+   "end": 19.024,
+   "original": "John needs whole units dead on his own turn.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N007",
+   "kind": "Narration",
+   "scene": 4,
+   "title": "Blood Angels",
+   "start": 20.2,
+   "end": 23.722,
+   "original": "Five Chaplains lead the Blood Angels into battle.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N008",
+   "kind": "Narration",
+   "scene": 4,
+   "title": "Blood Angels",
+   "start": 24.0,
+   "end": 26.665,
+   "original": "Six Sanguinary Guard take to the skies.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N009",
+   "kind": "Narration",
+   "scene": 4,
+   "title": "Blood Angels",
+   "start": 27.08,
+   "end": 30.004,
+   "original": "Two Outrider squads. Two mounted Chaplains.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "R001",
+   "kind": "Radio",
+   "scene": 4,
+   "title": "Blood Angels",
+   "start": 30.32,
+   "end": 32.73,
+   "original": "[OUTRIDER]  The Angels of Death ride to war!",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N010",
+   "kind": "Narration",
+   "scene": 5,
+   "title": "Necrons",
+   "start": 33.25,
+   "end": 36.381,
+   "original": "Andrew builds his line around thirty Immortals.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N011",
+   "kind": "Narration",
+   "scene": 5,
+   "title": "Necrons",
+   "start": 36.76,
+   "end": 40.844,
+   "original": "Leave one Immortal standing, and the Reanimator can revive the unit.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N012",
+   "kind": "Narration",
+   "scene": 5,
+   "title": "Necrons",
+   "start": 41.06,
+   "end": 43.381,
+   "original": "The Nightbringer waits in reserve.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "R002",
+   "kind": "Radio",
+   "scene": 5,
+   "title": "Necrons",
+   "start": 43.83,
+   "end": 45.65,
+   "original": "[IMMORTAL]  Your Immortals awake.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N013",
+   "kind": "Narration",
+   "scene": 6,
+   "title": "Deployment",
+   "start": 46.35,
+   "end": 49.599,
+   "original": "Both players start with ten points for a painted army.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N014",
+   "kind": "Narration",
+   "scene": 6,
+   "title": "Deployment",
+   "start": 50.15,
+   "end": 53.369,
+   "original": "Blood Angels to the north. Necrons to the south.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N015",
+   "kind": "Narration",
+   "scene": 6,
+   "title": "Deployment",
+   "start": 53.87,
+   "end": 58.792,
+   "original": "The Invader ATV guards the Blood Angels’ home objective, tucked behind the wall.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N016",
+   "kind": "Narration",
+   "scene": 7,
+   "title": "First claim",
+   "start": 59.45,
+   "end": 61.121,
+   "original": "Andrew moves first.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "R003",
+   "kind": "Radio",
+   "scene": 7,
+   "title": "First claim",
+   "start": 61.623,
+   "end": 62.686,
+   "original": "[IMMORTAL]  We march.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N017",
+   "kind": "Narration",
+   "scene": 7,
+   "title": "First claim",
+   "start": 63.0,
+   "end": 66.292,
+   "original": "The Immortals spread out. Szeras takes the ruins.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N018",
+   "kind": "Narration",
+   "scene": 7,
+   "title": "First claim",
+   "start": 66.8,
+   "end": 70.381,
+   "original": "Three points before either side draws blood in turn one.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "R004",
+   "kind": "Radio",
+   "scene": 8,
+   "title": "The opening",
+   "start": 71.36,
+   "end": 72.42,
+   "original": "[OUTRIDER]  Full speed!",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N019",
+   "kind": "Narration",
+   "scene": 8,
+   "title": "The opening",
+   "start": 72.83,
+   "end": 75.145,
+   "original": "John's bikes sweep down the right.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N020",
+   "kind": "Narration",
+   "scene": 8,
+   "title": "The opening",
+   "start": 75.45,
+   "end": 78.055,
+   "original": "The Ballistus Dreadnought guards the ruin.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "R005",
+   "kind": "Radio",
+   "scene": 8,
+   "title": "The opening",
+   "start": 79.257,
+   "end": 81.826,
+   "original": "[DREADNOUGHT]  Hear the voice of angels!",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N021",
+   "kind": "Narration",
+   "scene": 8,
+   "title": "The opening",
+   "start": 82.1,
+   "end": 83.772,
+   "original": "Look past that wall.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N022",
+   "kind": "Narration",
+   "scene": 9,
+   "title": "The landing lane",
+   "start": 84.12,
+   "end": 86.302,
+   "original": "The wall hides the ATV.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N023",
+   "kind": "Narration",
+   "scene": 9,
+   "title": "The landing lane",
+   "start": 86.58,
+   "end": 89.469,
+   "original": "It also leaves the far corner wide open.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N024",
+   "kind": "Narration",
+   "scene": 10,
+   "title": "The breach",
+   "start": 90.12,
+   "end": 92.984,
+   "original": "Two objectives give Andrew ten for Take and Hold.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N025",
+   "kind": "Narration",
+   "scene": 10,
+   "title": "The breach",
+   "start": 93.18,
+   "end": 96.005,
+   "original": "Behind the Angels’ lines, something ancient stirs.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N026",
+   "kind": "Narration",
+   "scene": 10,
+   "title": "The breach",
+   "start": 96.2,
+   "end": 98.302,
+   "original": "A fragment of a murdered god.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N027",
+   "kind": "Narration",
+   "scene": 10,
+   "title": "The breach",
+   "start": 98.98,
+   "end": 100.306,
+   "original": "The Nightbringer.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "R006",
+   "kind": "Radio",
+   "scene": 10,
+   "title": "The breach",
+   "start": 101.7,
+   "end": 103.266,
+   "original": "[DREADNOUGHT]  Multiple enemies!",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N028",
+   "kind": "Narration",
+   "scene": 10,
+   "title": "The breach",
+   "start": 103.79,
+   "end": 106.454,
+   "original": "Three Ophydian Destroyers follow.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N029",
+   "kind": "Narration",
+   "scene": 10,
+   "title": "The breach",
+   "start": 107.06,
+   "end": 111.556,
+   "original": "The ATV is their charge target, eight point one inches away.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N030",
+   "kind": "Narration",
+   "scene": 11,
+   "title": "The hammer squad",
+   "start": 112.12,
+   "end": 116.28,
+   "original": "Five Assault Terminators with thunder hammers, led by a Chaplain.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N031",
+   "kind": "Narration",
+   "scene": 12,
+   "title": "Rapid Ingress",
+   "start": 116.88,
+   "end": 119.337,
+   "original": "John answers with Rapid Ingress.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "R007",
+   "kind": "Radio",
+   "scene": 12,
+   "title": "Rapid Ingress",
+   "start": 119.958,
+   "end": 121.998,
+   "original": "[TERMINATOR]  We are death, come among you.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N032",
+   "kind": "Narration",
+   "scene": 12,
+   "title": "Rapid Ingress",
+   "start": 122.31,
+   "end": 125.228,
+   "original": "Twelve point one inches from the Nightbringer.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N033",
+   "kind": "Narration",
+   "scene": 12,
+   "title": "Rapid Ingress",
+   "start": 125.65,
+   "end": 128.312,
+   "original": "Just beyond maximum charge range.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N034",
+   "kind": "Narration",
+   "scene": 13,
+   "title": "First blood",
+   "start": 129.62,
+   "end": 132.227,
+   "original": "The Nightbringer shoots two Terminators dead.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N035",
+   "kind": "Narration",
+   "scene": 13,
+   "title": "First blood",
+   "start": 132.43,
+   "end": 134.379,
+   "original": "He charges the Ballistus.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N036",
+   "kind": "Narration",
+   "scene": 13,
+   "title": "First blood",
+   "start": 134.56,
+   "end": 136.827,
+   "original": "They need two nine-inch charges.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "R008",
+   "kind": "Radio",
+   "scene": 13,
+   "title": "First blood",
+   "start": 137.476,
+   "end": 139.036,
+   "original": "[DREADNOUGHT]  Under melee assault!",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N037",
+   "kind": "Narration",
+   "scene": 13,
+   "title": "First blood",
+   "start": 139.22,
+   "end": 142.46,
+   "original": "A gamble that pays off. Four wounds off the ATV!",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "R009",
+   "kind": "Radio",
+   "scene": 14,
+   "title": "Heroic Intervention",
+   "start": 142.86,
+   "end": 145.1,
+   "original": "[CHAPLAIN]  Emperor, guide my blows!",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N038",
+   "kind": "Narration",
+   "scene": 14,
+   "title": "Heroic Intervention",
+   "start": 145.26,
+   "end": 148.07,
+   "original": "Blood Angels spend one command point to intervene!",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N039",
+   "kind": "Narration",
+   "scene": 14,
+   "title": "Heroic Intervention",
+   "start": 148.35,
+   "end": 150.54,
+   "original": "Their Chaplain kills all three.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "R010",
+   "kind": "Radio",
+   "scene": 14,
+   "title": "Heroic Intervention",
+   "start": 150.74,
+   "end": 152.22,
+   "original": "[CHAPLAIN]  None shall stand!",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N040",
+   "kind": "Narration",
+   "scene": 14,
+   "title": "Heroic Intervention",
+   "start": 152.4,
+   "end": 155.974,
+   "original": "A solid turn two puts Andrew on thirty-four points.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "R011",
+   "kind": "Radio",
+   "scene": 15,
+   "title": "Two fronts",
+   "start": 156.319,
+   "end": 158.465,
+   "original": "[OUTRIDER]  Scythe down the undying!",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N041",
+   "kind": "Narration",
+   "scene": 15,
+   "title": "Two fronts",
+   "start": 158.69,
+   "end": 162.202,
+   "original": "John’s second turn is a go turn. Assault Doctrine!",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N042",
+   "kind": "Narration",
+   "scene": 15,
+   "title": "Two fronts",
+   "start": 162.47,
+   "end": 166.277,
+   "original": "The Sanguinary Guard race eighteen inches towards Andrew’s home.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "R012",
+   "kind": "Radio",
+   "scene": 15,
+   "title": "Two fronts",
+   "start": 166.58,
+   "end": 168.25,
+   "original": "[SANGUINARY GUARD]  On wings of fire!",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N043",
+   "kind": "Narration",
+   "scene": 16,
+   "title": "The target",
+   "start": 168.66,
+   "end": 173.785,
+   "original": "Sixteen wounds. John spends a command point for Sustained Hits on the Thunderstrike.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N044",
+   "kind": "Narration",
+   "scene": 17,
+   "title": "Fire in the ruins",
+   "start": 174.15,
+   "end": 177.392,
+   "original": "The Thunderstrike strips seven wounds. Nine left.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N045",
+   "kind": "Narration",
+   "scene": 17,
+   "title": "Fire in the ruins",
+   "start": 177.62,
+   "end": 180.095,
+   "original": "Overcharged plasma takes one more.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N046",
+   "kind": "Narration",
+   "scene": 17,
+   "title": "Fire in the ruins",
+   "start": 180.32,
+   "end": 185.276,
+   "original": "Vanguard Veterans charge alongside the remaining Terminators and their Chaplain.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "R013",
+   "kind": "Radio",
+   "scene": 17,
+   "title": "Fire in the ruins",
+   "start": 185.54,
+   "end": 186.57,
+   "original": "[TERMINATOR]  Charge!",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N047",
+   "kind": "Narration",
+   "scene": 18,
+   "title": "Nine hammers",
+   "start": 187.34,
+   "end": 189.305,
+   "original": "Nine thunder hammer attacks.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "T001",
+   "kind": "Table",
+   "scene": 18,
+   "title": "Nine hammers",
+   "start": 189.526,
+   "end": 192.916,
+   "original": "[JOHN] [Dice roll]",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "T002",
+   "kind": "Table",
+   "scene": 18,
+   "title": "Nine hammers",
+   "start": 192.916,
+   "end": 194.326,
+   "original": "[JOHN] Six hits.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N048",
+   "kind": "Narration",
+   "scene": 18,
+   "title": "Nine hammers",
+   "start": 194.53,
+   "end": 196.209,
+   "original": "One wound gets through.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N049",
+   "kind": "Narration",
+   "scene": 18,
+   "title": "Nine hammers",
+   "start": 196.41,
+   "end": 198.399,
+   "original": "The Chaplain swings next.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N050",
+   "kind": "Narration",
+   "scene": 19,
+   "title": "The interrupt",
+   "start": 199.23,
+   "end": 201.859,
+   "original": "The Nightbringer survives on three wounds.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "T003",
+   "kind": "Table",
+   "scene": 20,
+   "title": "Who strikes next?",
+   "start": 202.14,
+   "end": 203.76,
+   "original": "[TABLE] You want to interrupt?",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "T004",
+   "kind": "Table",
+   "scene": 20,
+   "title": "Who strikes next?",
+   "start": 203.88,
+   "end": 205.49,
+   "original": "[TABLE] You keeping the Nightbringer alive?",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "T005",
+   "kind": "Table",
+   "scene": 20,
+   "title": "Who strikes next?",
+   "start": 205.5,
+   "end": 207.54,
+   "original": "[TABLE] Yeah, I’m absolutely interrupting the Nightbringer.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N051",
+   "kind": "Narration",
+   "scene": 21,
+   "title": "The interrupt",
+   "start": 208.46,
+   "end": 211.426,
+   "original": "Two command points. The Veterans have to wait.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N052",
+   "kind": "Narration",
+   "scene": 21,
+   "title": "The interrupt",
+   "start": 211.64,
+   "end": 213.877,
+   "original": "The Nightbringer cuts down three.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N053",
+   "kind": "Narration",
+   "scene": 21,
+   "title": "The interrupt",
+   "start": 214.52,
+   "end": 216.365,
+   "original": "Only two get to fight.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N054",
+   "kind": "Narration",
+   "scene": 22,
+   "title": "The last few",
+   "start": 217.32,
+   "end": 219.99,
+   "original": "On the left, the Sanguinary Guard pile in.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N055",
+   "kind": "Narration",
+   "scene": 22,
+   "title": "The last few",
+   "start": 220.5,
+   "end": 223.524,
+   "original": "They cut through the Immortals. A handful survive.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N056",
+   "kind": "Narration",
+   "scene": 22,
+   "title": "The last few",
+   "start": 224.35,
+   "end": 228.441,
+   "original": "John hasn't wiped out a single unit. Nothing for Purge the Foe.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N057",
+   "kind": "Narration",
+   "scene": 23,
+   "title": "Insane Bravery",
+   "start": 229.32,
+   "end": 230.936,
+   "original": "Andrew's third turn.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N058",
+   "kind": "Narration",
+   "scene": 23,
+   "title": "Insane Bravery",
+   "start": 231.13,
+   "end": 235.616,
+   "original": "One command point for Insane Bravery. The Immortals pass Battle-shock.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N059",
+   "kind": "Narration",
+   "scene": 23,
+   "title": "Insane Bravery",
+   "start": 235.83,
+   "end": 240.426,
+   "original": "They can reanimate before scoring. The Reanimator adds a second die.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "T006",
+   "kind": "Table",
+   "scene": 24,
+   "title": "They rise again",
+   "start": 241.83,
+   "end": 244.97,
+   "original": "[ANDREW] So it's two D3 for the Immortals.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "T007",
+   "kind": "Table",
+   "scene": 24,
+   "title": "They rise again",
+   "start": 244.97,
+   "end": 245.86,
+   "original": "[ANDREW] Gives them three…",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "T008",
+   "kind": "Table",
+   "scene": 24,
+   "title": "They rise again",
+   "start": 245.86,
+   "end": 247.18,
+   "original": "[ANDREW] Five guys back.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N060",
+   "kind": "Narration",
+   "scene": 24,
+   "title": "They rise again",
+   "start": 247.48,
+   "end": 249.727,
+   "original": "That secures fifteen for Andrew.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N061",
+   "kind": "Narration",
+   "scene": 24,
+   "title": "They rise again",
+   "start": 249.94,
+   "end": 253.784,
+   "original": "The resurrection orb and Reanimator restore eight more wounds.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N062",
+   "kind": "Narration",
+   "scene": 25,
+   "title": "The trap closes",
+   "start": 254.06,
+   "end": 256.44,
+   "original": "The centre is back to full strength.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N063",
+   "kind": "Narration",
+   "scene": 26,
+   "title": "The cost of a survivor",
+   "start": 257.21,
+   "end": 259.618,
+   "original": "John left survivors in the centre.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N064",
+   "kind": "Narration",
+   "scene": 26,
+   "title": "The cost of a survivor",
+   "start": 259.85,
+   "end": 262.661,
+   "original": "Now his bikes face the whole firing line.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N065",
+   "kind": "Narration",
+   "scene": 27,
+   "title": "The trap closes",
+   "start": 263.04,
+   "end": 265.463,
+   "original": "The Royal Warden lets them fall back and shoot.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "R014",
+   "kind": "Radio",
+   "scene": 27,
+   "title": "The trap closes",
+   "start": 265.669,
+   "end": 267.229,
+   "original": "[IMMORTAL]  They shall be dust.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N066",
+   "kind": "Narration",
+   "scene": 27,
+   "title": "The trap closes",
+   "start": 267.5,
+   "end": 271.253,
+   "original": "The bikes and their Chaplain fall. Five for Assassination.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N067",
+   "kind": "Narration",
+   "scene": 28,
+   "title": "The intervention",
+   "start": 273.3,
+   "end": 276.324,
+   "original": "John spends two command points on Heroic Intervention.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N068",
+   "kind": "Narration",
+   "scene": 28,
+   "title": "The intervention",
+   "start": 276.48,
+   "end": 279.834,
+   "original": "The Sanguinary Guard need a charge. Six inches maximum.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "T009",
+   "kind": "Table",
+   "scene": 28,
+   "title": "The intervention",
+   "start": 280.092,
+   "end": 282.402,
+   "original": "[JOHN] And it is…",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "T010",
+   "kind": "Table",
+   "scene": 28,
+   "title": "The intervention",
+   "start": 282.402,
+   "end": 284.192,
+   "original": "[JOHN] An eight. They love it.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N069",
+   "kind": "Narration",
+   "scene": 28,
+   "title": "The intervention",
+   "start": 284.46,
+   "end": 287.285,
+   "original": "Thirsty for blood, the Guard surge forward.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N070",
+   "kind": "Narration",
+   "scene": 28,
+   "title": "The intervention",
+   "start": 287.5,
+   "end": 290.427,
+   "original": "They sweep Andrew’s home objective clean.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "R015",
+   "kind": "Radio",
+   "scene": 29,
+   "title": "The last chance",
+   "start": 291.564,
+   "end": 293.944,
+   "original": "[TERMINATOR]  The abomination shall be brought low!",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N071",
+   "kind": "Narration",
+   "scene": 29,
+   "title": "The last chance",
+   "start": 294.12,
+   "end": 296.241,
+   "original": "Five points for A Grievous Blow.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N072",
+   "kind": "Narration",
+   "scene": 29,
+   "title": "The last chance",
+   "start": 296.46,
+   "end": 298.671,
+   "original": "Three wounds left on the Nightbringer.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N073",
+   "kind": "Narration",
+   "scene": 29,
+   "title": "The last chance",
+   "start": 298.87,
+   "end": 301.885,
+   "original": "The Chaplain makes five attacks. All five hit.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N074",
+   "kind": "Narration",
+   "scene": 29,
+   "title": "The last chance",
+   "start": 302.58,
+   "end": 304.454,
+   "original": "Four saves for Andrew.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "T011",
+   "kind": "Table",
+   "scene": 30,
+   "title": "The shard falls",
+   "start": 305.83,
+   "end": 307.54,
+   "original": "[TABLE] [Dice roll]",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "T012",
+   "kind": "Table",
+   "scene": 30,
+   "title": "The shard falls",
+   "start": 307.54,
+   "end": 310.54,
+   "original": "[TABLE] Oh, four ones! There we go, come on!",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "T013",
+   "kind": "Table",
+   "scene": 30,
+   "title": "The shard falls",
+   "start": 310.54,
+   "end": 312.4,
+   "original": "[TABLE] Five ups.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "T014",
+   "kind": "Table",
+   "scene": 30,
+   "title": "The shard falls",
+   "start": 312.4,
+   "end": 313.48,
+   "original": "[TABLE] Dead.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N075",
+   "kind": "Narration",
+   "scene": 30,
+   "title": "The shard falls",
+   "start": 314.26,
+   "end": 317.146,
+   "original": "Two kills on Andrew’s turn. No Purge points.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N076",
+   "kind": "Narration",
+   "scene": 30,
+   "title": "The shard falls",
+   "start": 317.35,
+   "end": 320.722,
+   "original": "John’s still well behind. A lot to do this turn.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N077",
+   "kind": "Narration",
+   "scene": 31,
+   "title": "Caught in the open",
+   "start": 321.12,
+   "end": 325.484,
+   "original": "The Vanguard Veterans jump to engage the Immortals in the centre.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "R016",
+   "kind": "Radio",
+   "scene": 31,
+   "title": "Caught in the open",
+   "start": 325.78,
+   "end": 327.754,
+   "original": "[IMMORTAL]  Their armour means nothing.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N078",
+   "kind": "Narration",
+   "scene": 31,
+   "title": "Caught in the open",
+   "start": 327.86,
+   "end": 330.155,
+   "original": "Overwatch! Twenty shots. Four hits.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N079",
+   "kind": "Narration",
+   "scene": 31,
+   "title": "Caught in the open",
+   "start": 330.37,
+   "end": 332.585,
+   "original": "One Vanguard Veteran falls.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N080",
+   "kind": "Narration",
+   "scene": 32,
+   "title": "A fresh target",
+   "start": 333.26,
+   "end": 337.041,
+   "original": "Another command point for Sustained Hits on the Thunderstrike.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "R017",
+   "kind": "Radio",
+   "scene": 32,
+   "title": "A fresh target",
+   "start": 337.64,
+   "end": 339.112,
+   "original": "[OUTRIDER]  Death to the xenos!",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N081",
+   "kind": "Narration",
+   "scene": 32,
+   "title": "A fresh target",
+   "start": 339.23,
+   "end": 342.622,
+   "original": "The Outriders’ twin-linked bolters finish the Nekrosor.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "T015",
+   "kind": "Table",
+   "scene": 33,
+   "title": "First Purge",
+   "start": 342.92,
+   "end": 345.11,
+   "original": "[TABLE] Is that your first kill in your turn?",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "T016",
+   "kind": "Table",
+   "scene": 33,
+   "title": "First Purge",
+   "start": 345.11,
+   "end": 346.55,
+   "original": "[TABLE] Yeah. Yeah, it will be. Congrats.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "T017",
+   "kind": "Table",
+   "scene": 33,
+   "title": "First Purge",
+   "start": 346.55,
+   "end": 349.84,
+   "original": "[TABLE] Three points! Purge the Foe. We’re finally doing it!",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N082",
+   "kind": "Narration",
+   "scene": 33,
+   "title": "First Purge",
+   "start": 349.93,
+   "end": 353.21,
+   "original": "Five for Assassination. Five more for Plunder.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N083",
+   "kind": "Narration",
+   "scene": 33,
+   "title": "First Purge",
+   "start": 353.73,
+   "end": 355.503,
+   "original": "Just one point in it.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N084",
+   "kind": "Narration",
+   "scene": 34,
+   "title": "Into the centre",
+   "start": 356.07,
+   "end": 357.948,
+   "original": "The Land Speeder swings left.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N085",
+   "kind": "Narration",
+   "scene": 34,
+   "title": "Into the centre",
+   "start": 358.15,
+   "end": 360.842,
+   "original": "Andrew buys a four-plus invulnerable save.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "R018",
+   "kind": "Radio",
+   "scene": 34,
+   "title": "Into the centre",
+   "start": 361.041,
+   "end": 362.286,
+   "original": "[CHAPLAIN]  Slay them!",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N086",
+   "kind": "Narration",
+   "scene": 34,
+   "title": "Into the centre",
+   "start": 362.52,
+   "end": 366.346,
+   "original": "Sanguinary Guard and Vanguard Veterans charge the Immortals.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N087",
+   "kind": "Narration",
+   "scene": 35,
+   "title": "One wound",
+   "start": 367.1,
+   "end": 368.854,
+   "original": "Thirteen dead Necrons.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N088",
+   "kind": "Narration",
+   "scene": 35,
+   "title": "One wound",
+   "start": 369.08,
+   "end": 371.721,
+   "original": "Just the Plasmancer survives, on one wound.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N089",
+   "kind": "Narration",
+   "scene": 35,
+   "title": "One wound",
+   "start": 371.93,
+   "end": 374.767,
+   "original": "Twenty-nine points. John leads by two!",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N090",
+   "kind": "Narration",
+   "scene": 36,
+   "title": "Burrowing in",
+   "start": 375.15,
+   "end": 379.982,
+   "original": "Andrew's fourth turn. More Ophydian Destroyers burrow onto John's home objective.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N091",
+   "kind": "Narration",
+   "scene": 36,
+   "title": "Burrowing in",
+   "start": 380.16,
+   "end": 382.497,
+   "original": "The ATV fires Overwatch.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N092",
+   "kind": "Narration",
+   "scene": 36,
+   "title": "Burrowing in",
+   "start": 382.76,
+   "end": 385.362,
+   "original": "The multi-melta needs sixes. Nothing.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N093",
+   "kind": "Narration",
+   "scene": 36,
+   "title": "Burrowing in",
+   "start": 385.57,
+   "end": 387.692,
+   "original": "Now Andrew opens fire.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N094",
+   "kind": "Narration",
+   "scene": 37,
+   "title": "Exposed",
+   "start": 388.2,
+   "end": 390.89,
+   "original": "Five Sanguinary Guard stand exposed.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "R019",
+   "kind": "Radio",
+   "scene": 37,
+   "title": "Exposed",
+   "start": 391.113,
+   "end": 392.083,
+   "original": "[IMMORTAL]  We fire.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N095",
+   "kind": "Narration",
+   "scene": 37,
+   "title": "Exposed",
+   "start": 392.24,
+   "end": 396.6,
+   "original": "Fifteen damage. Eleven kill the Guard. Four splash onto the Captain.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N096",
+   "kind": "Narration",
+   "scene": 37,
+   "title": "Exposed",
+   "start": 396.99,
+   "end": 398.463,
+   "original": "Two wounds left.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N097",
+   "kind": "Narration",
+   "scene": 38,
+   "title": "The last two",
+   "start": 399.12,
+   "end": 402.351,
+   "original": "The Tomb Crawlers take both. The squad is wiped out.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N098",
+   "kind": "Narration",
+   "scene": 38,
+   "title": "The last two",
+   "start": 402.55,
+   "end": 405.687,
+   "original": "The Red Thirst grips the surviving Blood Angels.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N099",
+   "kind": "Narration",
+   "scene": 39,
+   "title": "Forward Position",
+   "start": 406.15,
+   "end": 409.301,
+   "original": "Engage and No Prisoners take Andrew to sixty-six.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N100",
+   "kind": "Narration",
+   "scene": 39,
+   "title": "Forward Position",
+   "start": 409.5,
+   "end": 412.573,
+   "original": "Forward Position adds five. He's thirteen ahead.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "R020",
+   "kind": "Radio",
+   "scene": 39,
+   "title": "Forward Position",
+   "start": 413.6,
+   "end": 414.356,
+   "original": "[TERMINATOR]  Forward!",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N101",
+   "kind": "Narration",
+   "scene": 39,
+   "title": "Forward Position",
+   "start": 414.55,
+   "end": 417.788,
+   "original": "On the left flank, the Blood Angels are unchallenged.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N102",
+   "kind": "Narration",
+   "scene": 40,
+   "title": "Behind the lines",
+   "start": 418.12,
+   "end": 421.573,
+   "original": "John’s second pack of Outriders races down the left.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N103",
+   "kind": "Narration",
+   "scene": 40,
+   "title": "Behind the lines",
+   "start": 421.9,
+   "end": 424.468,
+   "original": "The Veterans charge again. Szeras falls.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N104",
+   "kind": "Narration",
+   "scene": 40,
+   "title": "Behind the lines",
+   "start": 424.68,
+   "end": 427.764,
+   "original": "Inceptors drop onto Andrew's home objective.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N105",
+   "kind": "Narration",
+   "scene": 40,
+   "title": "Behind the lines",
+   "start": 427.97,
+   "end": 430.41,
+   "original": "They hold their fire and stay hidden.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N106",
+   "kind": "Narration",
+   "scene": 41,
+   "title": "The turnaround",
+   "start": 431.34,
+   "end": 433.584,
+   "original": "They score Behind Enemy Lines.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N107",
+   "kind": "Narration",
+   "scene": 41,
+   "title": "The turnaround",
+   "start": 434.28,
+   "end": 436.71,
+   "original": "Add the kills and the ground he holds.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N108",
+   "kind": "Narration",
+   "scene": 41,
+   "title": "The turnaround",
+   "start": 437.35,
+   "end": 439.796,
+   "original": "Twenty-one points in a single turn.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N109",
+   "kind": "Narration",
+   "scene": 41,
+   "title": "The turnaround",
+   "start": 440.02,
+   "end": 442.445,
+   "original": "From thirteen down to eight ahead.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N110",
+   "kind": "Narration",
+   "scene": 42,
+   "title": "The redraw",
+   "start": 443.17,
+   "end": 446.664,
+   "original": "Andrew's fifth turn. A command point buys a redraw.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N111",
+   "kind": "Narration",
+   "scene": 42,
+   "title": "The redraw",
+   "start": 447.0,
+   "end": 449.398,
+   "original": "The new card is Burden of Trust.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N112",
+   "kind": "Narration",
+   "scene": 42,
+   "title": "The redraw",
+   "start": 450.0,
+   "end": 454.448,
+   "original": "He assigns the Command Barge and Reanimator to guard objectives.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N113",
+   "kind": "Narration",
+   "scene": 43,
+   "title": "The last hold",
+   "start": 455.18,
+   "end": 460.653,
+   "original": "The Immortals move towards the centre. Their fire wipes out one Vanguard Veteran squad.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N114",
+   "kind": "Narration",
+   "scene": 43,
+   "title": "The last hold",
+   "start": 460.87,
+   "end": 466.783,
+   "original": "Only a Chaplain survives in the other. He's the charge target Andrew needs to reach the centre.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N115",
+   "kind": "Narration",
+   "scene": 44,
+   "title": "Six behind",
+   "start": 467.17,
+   "end": 470.075,
+   "original": "Centre Ground puts Andrew on eighty-five.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N116",
+   "kind": "Narration",
+   "scene": 44,
+   "title": "Six behind",
+   "start": 470.32,
+   "end": 473.553,
+   "original": "Four points from Burden of Trust hang in the balance.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N117",
+   "kind": "Narration",
+   "scene": 44,
+   "title": "Six behind",
+   "start": 474.04,
+   "end": 477.63,
+   "original": "John lifts the Inceptors and draws his last two cards.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N118",
+   "kind": "Narration",
+   "scene": 45,
+   "title": "Two ways in",
+   "start": 479.12,
+   "end": 481.264,
+   "original": "Two cards. Opposite edges.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N119",
+   "kind": "Narration",
+   "scene": 45,
+   "title": "Two ways in",
+   "start": 481.84,
+   "end": 484.649,
+   "original": "The left flank is wide open for the bikes.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N120",
+   "kind": "Narration",
+   "scene": 46,
+   "title": "Opposite edges",
+   "start": 485.11,
+   "end": 487.919,
+   "original": "John needs eleven points to guarantee victory.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N121",
+   "kind": "Narration",
+   "scene": 46,
+   "title": "Opposite edges",
+   "start": 488.12,
+   "end": 490.169,
+   "original": "The Outriders carry the Beacon south.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "R021",
+   "kind": "Radio",
+   "scene": 46,
+   "title": "Opposite edges",
+   "start": 490.369,
+   "end": 491.679,
+   "original": "[OUTRIDER]  Objective locked.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N122",
+   "kind": "Narration",
+   "scene": 46,
+   "title": "Opposite edges",
+   "start": 491.9,
+   "end": 494.266,
+   "original": "Inceptors drop opposite for Outflank.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N123",
+   "kind": "Narration",
+   "scene": 46,
+   "title": "Opposite edges",
+   "start": 494.46,
+   "end": 497.591,
+   "original": "Five each. Ten points take John to eighty-nine.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N124",
+   "kind": "Narration",
+   "scene": 47,
+   "title": "One point short",
+   "start": 498.22,
+   "end": 500.628,
+   "original": "Andrew still has four points pending.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N125",
+   "kind": "Narration",
+   "scene": 47,
+   "title": "One point short",
+   "start": 501.26,
+   "end": 502.881,
+   "original": "That would tie the game.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N126",
+   "kind": "Narration",
+   "scene": 47,
+   "title": "One point short",
+   "start": 503.11,
+   "end": 504.768,
+   "original": "John needs one more.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N127",
+   "kind": "Narration",
+   "scene": 48,
+   "title": "Three objectives",
+   "start": 505.1,
+   "end": 507.915,
+   "original": "John holds the left flank, the central ruins…",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N128",
+   "kind": "Narration",
+   "scene": 48,
+   "title": "Three objectives",
+   "start": 508.12,
+   "end": 510.409,
+   "original": "and Andrew’s home objective.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N129",
+   "kind": "Narration",
+   "scene": 49,
+   "title": "Final score",
+   "start": 511.04,
+   "end": 514.976,
+   "original": "That caps his primary, even if the last Destroyer survives.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N130",
+   "kind": "Narration",
+   "scene": 49,
+   "title": "Final score",
+   "start": 515.9,
+   "end": 517.936,
+   "original": "Four for Andrew's Burden of Trust.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N131",
+   "kind": "Narration",
+   "scene": 49,
+   "title": "Final score",
+   "start": 518.13,
+   "end": 520.794,
+   "original": "Blood Angels win, ninety-five to eighty-nine.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "R022",
+   "kind": "Radio",
+   "scene": 50,
+   "title": "The cost of the gap",
+   "start": 521.25,
+   "end": 522.99,
+   "original": "[BLOOD ANGELS]  Victory! For the Blood!",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N132",
+   "kind": "Narration",
+   "scene": 50,
+   "title": "The cost of the gap",
+   "start": 523.22,
+   "end": 527.926,
+   "original": "Tucking the ATV so deep into cover left a gap in John’s deployment zone.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N133",
+   "kind": "Narration",
+   "scene": 50,
+   "title": "The cost of the gap",
+   "start": 528.2,
+   "end": 531.54,
+   "original": "The Nightbringer took a Dreadnought and two Terminators.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N134",
+   "kind": "Narration",
+   "scene": 50,
+   "title": "The cost of the gap",
+   "start": 532.17,
+   "end": 535.182,
+   "original": "Screen that corner, and the whole attack changes.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N135",
+   "kind": "Narration",
+   "scene": 51,
+   "title": "What if?",
+   "start": 536.29,
+   "end": 538.999,
+   "original": "Move the ATV a little further out.",
+   "protected": true,
+   "cached": false
+  },
+  {
+   "id": "N136",
+   "kind": "Narration",
+   "scene": 51,
+   "title": "What if?",
+   "start": 539.64,
+   "end": 542.927,
+   "original": "It risks more fire, but it could deny that landing.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "T018",
+   "kind": "Table",
+   "scene": 52,
+   "title": "The alternative landing",
+   "start": 544.21,
+   "end": 547.36,
+   "original": "[TABLE] I think the Nightbringer was the wrong call in that corner.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "T019",
+   "kind": "Table",
+   "scene": 52,
+   "title": "The alternative landing",
+   "start": 547.37,
+   "end": 547.59,
+   "original": "[TABLE] Yeah.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "T020",
+   "kind": "Table",
+   "scene": 52,
+   "title": "The alternative landing",
+   "start": 548.48,
+   "end": 550.8,
+   "original": "[TABLE] Like, I think he should have dropped somewhere…",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "T021",
+   "kind": "Table",
+   "scene": 52,
+   "title": "The alternative landing",
+   "start": 550.81,
+   "end": 553.76,
+   "original": "[TABLE] like where you had a charge middle, but he was bait.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "T022",
+   "kind": "Table",
+   "scene": 52,
+   "title": "The alternative landing",
+   "start": 554.02,
+   "end": 557.03,
+   "original": "[TABLE] Because I had to bring my whole army to him.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "T023",
+   "kind": "Table",
+   "scene": 52,
+   "title": "The alternative landing",
+   "start": 557.49,
+   "end": 558.765,
+   "original": "[TABLE] If you have him here or something…",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "T024",
+   "kind": "Table",
+   "scene": 52,
+   "title": "The alternative landing",
+   "start": 558.765,
+   "end": 559.226,
+   "original": "[TABLE] Yeah.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "T025",
+   "kind": "Table",
+   "scene": 52,
+   "title": "The alternative landing",
+   "start": 559.226,
+   "end": 561.93,
+   "original": "[TABLE] And I have to bring the Sanguinary Guard over and the bikes over…",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "T026",
+   "kind": "Table",
+   "scene": 52,
+   "title": "The alternative landing",
+   "start": 561.93,
+   "end": 564.127,
+   "original": "[TABLE] And the Terminators… / Oh, then all the guys are killing you.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "T027",
+   "kind": "Table",
+   "scene": 52,
+   "title": "The alternative landing",
+   "start": 564.127,
+   "end": 566.468,
+   "original": "[TABLE] Then you’re obliterating me with the shooting.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N137",
+   "kind": "Narration",
+   "scene": 53,
+   "title": "The second pack",
+   "start": 568.4,
+   "end": 571.016,
+   "original": "The first bike squad died in the centre.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N138",
+   "kind": "Narration",
+   "scene": 53,
+   "title": "The second pack",
+   "start": 571.84,
+   "end": 574.46,
+   "original": "The second lived to carry the Beacon.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N139",
+   "kind": "Narration",
+   "scene": 53,
+   "title": "The second pack",
+   "start": 575.18,
+   "end": 578.698,
+   "original": "With the Inceptors scoring Outflank, that’s ten points.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N140",
+   "kind": "Narration",
+   "scene": 53,
+   "title": "The second pack",
+   "start": 579.48,
+   "end": 581.565,
+   "original": "The winning margin? Just six.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N141",
+   "kind": "Narration",
+   "scene": 54,
+   "title": "BA Commander",
+   "start": 583.4,
+   "end": 585.646,
+   "original": "Where would you have dropped the Nightbringer?",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N142",
+   "kind": "Narration",
+   "scene": 54,
+   "title": "BA Commander",
+   "start": 586.85,
+   "end": 588.731,
+   "original": "Let us know in the comments.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N143",
+   "kind": "Narration",
+   "scene": 54,
+   "title": "BA Commander",
+   "start": 589.2,
+   "end": 592.888,
+   "original": "For more battle reports, subscribe to BA Commander.",
+   "protected": false,
+   "cached": false
+  },
+  {
+   "id": "N144",
+   "kind": "Narration",
+   "scene": 54,
+   "title": "BA Commander",
+   "start": 593.6,
+   "end": 596.488,
+   "original": "Thanks for watching. See you on the battlefield.",
+   "protected": false,
+   "cached": false
+  }
+ ]
+}</script>
+<script>
+const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s))
+const source=JSON.parse($('#source').textContent), key='ba-script-review-'+source.revision
+let state={edits:{},notes:{},done:[]},mode='all',until=null
+const time=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(Math.floor(t%60)).padStart(2,'0')
+const message=t=>$('#status').textContent=t
+try{state=JSON.parse(localStorage.getItem(key))||state}catch{message('Browser storage unavailable. Download a copy before closing.')}
+const film=$('#film')
+film.onerror=()=>$('#caption').textContent='The local Cut 22 video is unavailable. You can still review and save all the text.'
+film.ontimeupdate=()=>{if(until!==null&&film.currentTime>=until){film.pause();until=null}}
+film.onseeked=()=>{if(until!==null&&film.currentTime>until+.5)until=null}
+const current=r=>state.edits[r.id]??r.original
+const changed=r=>current(r)!==r.original||!!state.notes[r.id]
+const say=(node,t)=>node.textContent=t
+function el(tag,parent,label,cls=''){
+ const item=document.createElement(tag);item.className=cls;if(label!==undefined)say(item,label);parent.append(item);return item
+}
+const sections=new Map(),cards=new Map()
+function save(){
+ try{localStorage.setItem(key,JSON.stringify(state));say($('#saved'),'Saved locally')}
+ catch{say($('#saved'),'Download to save')}
+ updateStats()
+}
+function updateStats(){
+ const lines=source.rows.filter(r=>r.kind==='Narration')
+ const pending=lines.filter(r=>!r.cached||current(r)!==r.original)
+ say($('#stats'),state.done.length+' / '+sections.size+' scenes reviewed   ·   '+source.rows.filter(changed).length+' cues with changes or notes\n'+
+  lines.length+' narrator lines   ·   '+(lines.length-pending.length)+' reusable   ·   '+pending.reduce((n,r)=>n+Array.from(current(r)).length,0).toLocaleString('en-GB')+' pending characters')
+ $('#stats').style.whiteSpace='pre-line'
+}
+function mark(scene,done){
+ state.done=state.done.filter(n=>n!==scene);if(done)state.done.push(scene)
+ const {button,option,title}=sections.get(scene)
+ button.setAttribute('aria-pressed',String(done));button.textContent=done?'✓ Reviewed':'Mark reviewed'
+ option.textContent=(done?'✓ ':'')+title
+}
+function refresh(r){
+ const c=cards.get(r.id), diff=current(r)!==r.original
+ c.wrap.classList.toggle('changed',diff);c.before.hidden=!diff;c.undo.hidden=!diff
+ c.flag.textContent=diff?'Edited':r.cached?'Recorded':''
+ if(c.edit&&!CSS.supports('field-sizing','content')&&!c.wrap.hidden){c.edit.style.height='auto';c.edit.style.height=c.edit.scrollHeight+4+'px'}
+}
+function filter(){
+ const query=$('#search').value.trim().toLowerCase()
+ for(const r of source.rows){
+  const pass=mode==='all'||mode==='voice'&&r.kind==='Narration'||mode==='changes'&&changed(r)||mode==='todo'&&!state.done.includes(r.scene)
+  cards.get(r.id).wrap.hidden=!pass||![r.id,r.title,r.original,current(r),state.notes[r.id]||''].join(' ').toLowerCase().includes(query)
+ }
+ let visible=false
+ for(const {section} of sections.values()){section.hidden=!section.querySelector('.row:not([hidden])');if(!section.hidden)visible=true}
+ $('#empty').hidden=visible===true
+ if(!CSS.supports('field-sizing','content'))source.rows.forEach(refresh)
+}
+function choose(m){mode=m;$$('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(m===b.dataset.mode)));filter()}
+function edit(r,value){
+ if(value===r.original)delete state.edits[r.id];else state.edits[r.id]=value
+ mark(r.scene,false);refresh(r);save()
+}
+const first=el('option',$('#jump'),'Select a scene…');first.value=''
+for(const r of source.rows){
+ if(!sections.has(r.scene)){
+  const section=el('section',$('#script')),h=el('h2',section),title=time(r.start)+'   '+r.title
+  el('span',h,String(r.scene).padStart(2,'0'));el('div',h,r.title)
+  const button=el('button',h,'Mark reviewed'),option=el('option',$('#jump'),title)
+  option.value=String(r.scene);section.id='scene-'+r.scene
+  sections.set(r.scene,{section,button,option,title})
+  button.onclick=()=>{mark(r.scene,!state.done.includes(r.scene));save();filter()}
+  mark(r.scene,state.done.includes(r.scene))
+ }
+ const wrap=el('div',sections.get(r.scene).section,undefined,'row');wrap.id=r.id
+ const meta=el('div',wrap,undefined,'meta'),play=el('button',meta,'▶ '+time(r.start),'play')
+ play.title='Hear this cue in Cut 22'
+ play.onclick=()=>{until=r.end+.23;film.currentTime=Math.max(0,r.start-.18);film.play().catch(()=>message('Open the video from a local copy of Cut 22.'))}
+ el('strong',meta,r.id);el('span',meta,r.kind)
+ if(r.protected)el('span',meta,'Preserved','gold')
+ const flag=el('span',meta,'','cached')
+ el('span',meta,'','spacer')
+ const undo=el('button',meta,'Undo edit'),add=el('button',meta,'Note')
+ const c={wrap,flag,undo};cards.set(r.id,c)
+ if(r.kind==='Narration'){
+  const box=el('textarea',wrap);c.edit=box;box.rows=1;box.value=current(r);box.setAttribute('aria-label',r.id+' narration')
+  box.oninput=()=>edit(r,box.value)
+  undo.onclick=()=>{box.value=r.original;edit(r,box.value);filter()}
+ }else el('p',wrap,r.original)
+ c.before=el('p',wrap,'Cut 22  ·  '+r.original,'before')
+ const note=el('textarea',wrap,undefined,'note')
+ note.rows=2;note.hidden=!state.notes[r.id];note.placeholder='Delivery, pronunciation or editorial note';note.value=state.notes[r.id]||'';note.setAttribute('aria-label',r.id+' note')
+ add.onclick=()=>{note.hidden=!note.hidden;if(!note.hidden)note.focus()}
+ note.oninput=()=>{state.notes[r.id]=note.value;mark(r.scene,false);save()}
+ refresh(r)
+}
+$('#jump').onchange=e=>{const target=sections.get(+e.target.value);if(!target)return;$('#search').value='';choose('all');target.section.scrollIntoView();e.target.value=''}
+$('#search').oninput=()=>{filter();if(innerWidth>840)scrollTo(0,0)}
+$$('[data-mode]').forEach(b=>b.onclick=()=>{choose(b.dataset.mode);if(innerWidth>840)scrollTo(0,0)})
+$('#download').onclick=()=>{
+ const blank=source.rows.find(r=>!current(r).trim())
+ if(blank){$('#search').value='';choose('all');cards.get(blank.id).edit.focus();return message('Keep the wording in '+blank.id+' and use a note to request removal.')}
+ const documentData={format:source.format,revision:source.revision,reviewed:state.done,rows:source.rows.map(r=>({...r,text:current(r),note:state.notes[r.id]||''}))}
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(documentData,null,2)],{type:'application/json'}))
+ a.download='BA-Cut22-Script-Review.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
+ message('Review exported. Send the JSON to Codex when you are ready. No speech was generated.')
+}
+$('#copy').onclick=async()=>{
+ const changes=source.rows.filter(changed).map(r=>[r.id+'  '+time(r.start)+'  '+r.title,current(r)!==r.original?'New wording — '+current(r):'',state.notes[r.id]?'Note — '+state.notes[r.id]:''].filter(Boolean).join('\n'))
+ if(!changes.length)return message('No changes to copy yet.')
+ try{await navigator.clipboard.writeText('Cut 22 script review\n\n'+changes.join('\n\n'));message('Changes copied. Paste them in the chat.')}
+ catch{message('Use Save review to download your changes.')}
+}
+updateStats();filter()
+</script></body></html>

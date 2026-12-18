@@ -40,7 +40,9 @@ Use the [story and staging guide](finishing.md) when planning the opening and fi
 
 For a pivotal roll, show the stakes, threshold, original tray and real microphone call, then display the confirmed count. Keep successive throws distinct. A dim or tiny insert may justify a separate tally and held frame. Never invent faces. Distinguish a cinematic death effect from actual explosion damage.
 
-Use only supplied Dawn of War music. Keep homemade music, generated cues and stock substitutes out of the entire mix. Verify the available tracks and document any gaps. Keep separate, sourced effects. Check individual unit calls for faction, speaker and context, and keep them clear of narration. Do not transfer an old unit call as real player dialogue. Keep separate stems for narration, music, effects, radio and table audio. Fade after the last word, leaving about two seconds for the tail. Use two narrator variants if available. Prefer one complete mix over a broken switch.
+Keep Dawn of War music out of the mix. Check the sources of instruments, tracks and effects and credit them appropriately. Audition the music alone and under the narrator. Check individual unit calls for faction, speaker and context, and keep them clear of narration. Do not transfer an old unit call as real player dialogue. Keep separate stems for narration, music, effects, radio and table audio. Fade after the last word, leaving about two seconds for the tail. Use two narrator variants if available. Prefer one complete mix over a broken switch.
+
+For paid narration, follow [review and reuse narration](finishing.md#review-and-reuse-narration). Preserve John's reviewed wording, audition tricky unit names in context and check the offline take plan before any authorised generation. Keep a working local narrator available while awaiting review.
 
 ### Three editorial checks
 

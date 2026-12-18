@@ -1,5 +1,7 @@
 # Revision 21 · Dawn of War music pass
 
+**Superseded.** John ruled out using the game soundtrack for licensing reasons. Use [the original score](../score21/README.md) for this project. The notes below document the earlier proposal.
+
 **Planned, paused at John's request.** [Cut 21](README.md) is the baseline. Its existing review still uses Kevin MacLeod's orchestral tracks. No replacement mix has been exported.
 
 John prefers Dawn of War music throughout. Do not add a homemade score, generated drones, musical stings, or stock orchestral substitutes, including under the introduction, tactical pauses, scoreboard and outro. Speech, table sound, VOX and synchronised sound effects are separate. Silence is useful before a reveal.

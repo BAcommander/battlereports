@@ -1,8 +1,14 @@
 # Battle report handoff
 
-**Next task, currently paused — [Revision 21 with Dawn of War music](cut21/DOW-MUSIC-PLAN.md).** Keep the 9:59 picture edit and protected dialogue. John wants Dawn of War music only. Start with the supplied library check in the plan.
+**Next step — [John's script review](cut22/narration/Review.html).** John chose Sawyer with the local Grimdark treatment for the next narration pass. Only the 13-second opening has been recorded with Sawyer. Wait for John to review the complete text and authorise generation. Follow the [take plan](cut22/narration/README.md) to reuse unchanged speech and keep radio and table audio separate.
 
-[Current Cut 21 player](cut21/review/Review.html) · [Timed script](cut21/PLAN.md) · [Feedback and checks](cut21/README.md) · [Protected wording](cut21/protected-lines.json)
+[Cut 22 player](cut22/review/Review.html) · [Timed script](cut22/PLAN.md) · [Music and checks](cut22/README.md) · [Protected wording](cut22/protected-lines.json)
+
+The 9:59 Cut 22 uses the film arrangement of The Sixth Point. Its [first score](score21/README.md) and [second arrangement](score21/v2/README.md) document the development. John ruled out using Dawn of War recordings for licensing reasons. The [earlier music plan](cut21/DOW-MUSIC-PLAN.md) is superseded.
+
+## Cut 21 archive
+
+[Cut 21 player](cut21/review/Review.html) · [Timed script](cut21/PLAN.md) · [Feedback and checks](cut21/README.md) · [Protected wording](cut21/protected-lines.json)
 
 Cut 21 corrects the older conditional objective below. John holds Andrew's home objective and reaches the primary cap even if the last Destroyer survives.
 

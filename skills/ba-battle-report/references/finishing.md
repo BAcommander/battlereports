@@ -1,13 +1,22 @@
-# Production lessons from Cuts 12–21
+# Production lessons from Cuts 12–22
 
 Use these decisions for future games. The times, armies, score and audio readings are specific to this example. Match the user's runtime and preserve previous versions.
+
+## Review and reuse narration
+
+- John selected Sawyer (voice ID `8dEUmyPMdDdK91vboYih`, `eleven_v4`, English) in the Grimdark mix. The darker sound is local processing after synthesis. Keep the clean takes. See `cut22/narration/grimdark.py` for the exact audition treatment and level matching.
+- Before paid generation, give John a complete editable script. Show existing player and unit calls in context. Keep these on their original tracks. Save edits, stable IDs, pronunciation notes and preserved wording. Wait for John's review and approval. A saved review alone never triggers a paid request.
+- Use a short timed line as the replacement unit. Work in scene batches of up to four individual takes. When a line is an incomplete thought, audition it alongside its neighbours before continuing. Verify cadence and terms such as ATV, Ballistus, C’tan and Sanguinary Guard in context. Keep spoken pronunciation overrides separate from display captions.
+- Identify takes by exact speech input, voice, model, language, format and any synthesis settings. Keep dry audio, alignment, actual billed usage when reported and a checksum. Reuse unchanged takes when timing or music moves. After a timeout check existing history before retrying. Keep keys and local caches outside version control.
+- Match loudness across candidates with the same picture, score and effects. Compare voice alone and in the mix. Preserve final consonants, music hits and space for authentic dice calls. The Cut 22 opening has four reusable regions in one 13-second audition.
+- Keep source, album, film music bed and final mix separate. For Cut 22 the second arrangement of The Sixth Point was adapted to the 9:59 picture. Existing unit calls were isolated and checked to minimise old background music. Check the final mix for bleed and review permissions before public release.
 
 ## Cut 21 review
 
 - Preserve approved dialogue and requested unit radio as part of the edit. Compare the rendered timeline to the protected wording before publishing a new draft. Learn from corrections without importing another game's events.
 - Use two or three short profile cards only when the stats clarify a choice. Check the actual army list and edition against 39k.pro. Include equipped wargear, record the source and show starting wounds separately from current wounds. For the shooting sequence, listen for the running total after saves, modifiers and ignored damage. Link each change to its roll.
 - Show the verified deployment shape beneath the models in overhead orientation. Label any inferred boundary. Check all held objectives before making a kill a condition for scoring. In this game the third held objective is the Necron home, so the Destroyer can survive.
-- John wants Dawn of War music throughout. The orchestral tracks in the Cut 21 archive are superseded as a production choice. Use supplied Dawn of War tracks, check the credits and duck under dialogue. Check the opening, score transitions and final tail for stray music from earlier mixes. Leave gaps unscored when the source is missing.
+- John chose an original score for this game. Use solemn brass and a wordless choir for the Angels and metallic pulses for Necrons. Leave space for live reactions. Check the opening, transitions and final tail for music from earlier mixes, including any game audio under inherited VOX.
 - Audition short acronyms in context in both voices. For these Kokoro blends, unpunctuated ATV worked. Check encoded peaks separately for the master, alternate, proxy and sample.
 
 ## Edit a decision around the players
