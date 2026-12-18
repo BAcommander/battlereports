@@ -1,6 +1,8 @@
 # Blood Angels vs Necrons · Cut 04
 
-[Open the local player](review/Review.html) · [Watch at 720p](review/Review-720p.mp4) · [Compare the two narrators](review/Narrator-Comparison.mp4)
+> Historical edit. Playback instructions require [archived local media](../docs/media-retention.md). The [full Cut 26 player](../cut26/review/Full.html) is included in the checkout.
+
+[Open the local player](review/Review.html) · Watch at 720p (local `review/Review-720p.mp4`) · Compare the two narrators (local `review/Narrator-Comparison.mp4`)
 
 ![Opening matchup](review/Poster.jpg)
 

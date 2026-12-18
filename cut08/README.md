@@ -1,6 +1,8 @@
 # Blood Angels vs Necrons · Cut 08
 
-[Review with notes](review/Review.html) · [One-minute highlights](review/Highlights.mp4) · [720p](review/Review-720p.mp4) · [Captions](review/Blood-Angels-vs-Necrons-Cut08.srt) · [Timed script](PLAN.md)
+> Historical edit. Playback instructions require [archived local media](../docs/media-retention.md). The [full Cut 26 player](../cut26/review/Full.html) is included in the checkout.
+
+[Review with notes](review/Review.html) · One-minute highlights (local `review/Highlights.mp4`) · 720p (local `review/Review-720p.mp4`) · [Captions](review/Blood-Angels-vs-Necrons-Cut08.srt) · [Timed script](PLAN.md)
 
 8:59 at 24 fps. **Review a moment** jumps to each of the 17 changes. The player keeps earlier cuts’ notes separate. The local 1080p master has both narrators and a third track with the table, radio, music and effects. The portable ZIP uses the 720p copy and an alternate narration track.
 

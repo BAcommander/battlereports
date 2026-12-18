@@ -1,6 +1,8 @@
 # Cut 22 · The Sixth Point
 
-[Review Cut 22](review/Review.html) · [1080p master](review/Blood-Angels-vs-Necrons-Cut22.mp4) · [60-second highlights](review/Highlights.mp4) · [Portable review](Blood-Angels-vs-Necrons-Cut22-Review.zip) · [Score](review/The-Sixth-Point.mp3) · [Timed script](PLAN.md) · [Evidence](../cut09/evidence.md)
+> Historical edit. Playback instructions require [archived local media](../docs/media-retention.md). The [full Cut 26 player](../cut26/review/Full.html) is included in the checkout.
+
+[Review Cut 22](review/Review.html) · [1080p master](review/Blood-Angels-vs-Necrons-Cut22.mp4) · 60-second highlights (local `review/Highlights.mp4`) · [Portable review](Blood-Angels-vs-Necrons-Cut22-Review.zip) · [Score](review/The-Sixth-Point.mp3) · [Timed script](PLAN.md) · [Evidence](../cut09/evidence.md)
 
 John asked for the second original score to go into the battle report with another push for scale and drama. The result keeps the 9:59 edit, both narrator performances, all 22 radio calls and ten live table excerpts. The previous 53 shots are unchanged. The 54th shot carries the new music credit. The [protected text](protected-lines.json), 193 caption lines, 23 chapters, 52 review jumps and original stream links carry forward from Cut 21.
 

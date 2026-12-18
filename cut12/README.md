@@ -1,5 +1,7 @@
 # Cut 12 · The story
 
+> Historical edit. Playback instructions require [archived local media](../docs/media-retention.md). The [full Cut 26 player](../cut26/review/Full.html) is included in the checkout.
+
 [Watch Cut 12](review/Review.html) · [Timed script](PLAN.md) · [Final review](../cut14/README.md)
 
 This is the story pass over [Cut 11](../cut11/README.md). The original five rounds stay in sequence after a six-second preview. Four additions bring the film to 9:32. All times below are on the new film clock.

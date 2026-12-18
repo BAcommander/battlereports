@@ -118,6 +118,8 @@ Prefixes are `spm` for Space Marines, `nec` for Necrons, `ork` for Orks, `adm` f
 
 ### Handing over the next cut
 
+Save the production files, approved text, edit history and lessons. Keep intermediate review films, samples, audio exports, duplicate masters and ZIPs local. Only opt selected finished reviews into Git. Run `python tools/check_media_policy.py` before a requested commit and follow the [media handoff rules](../skills/ba-battle-report/references/production.md#keep-intermediate-renders-local).
+
 Test the project from tracked files without the production cache. Check every portrait, both voices, timing of dice reveals, number of frames, soundtracks, final totals, source links and ZIP contents. Keep the plan with the commit that changes the timeline. Document any local-only inputs, their expected location and how to replace them. A mobile review copy can hide faults in the master. Compare the encoded tray pixels at their original scale and check at least one frame on either side of every key transition.
 
 ## Lessons from Cuts 06 and 07

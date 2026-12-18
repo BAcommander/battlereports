@@ -1,6 +1,8 @@
 # Cut 11 · Blood Angels vs Necrons
 
-[Review the film](review/Review.html) · [Compare Cut 08 with Cut 11](review/Highlights.mp4) · [Watch the 720p copy](review/Review-720p.mp4) · [Read the timed script](PLAN.md) · [Check the score and sources](../cut09/evidence.md)
+> Historical edit. Playback instructions require [archived local media](../docs/media-retention.md). The [full Cut 26 player](../cut26/review/Full.html) is included in the checkout.
+
+[Review the film](review/Review.html) · Compare Cut 08 with Cut 11 (local `review/Highlights.mp4`) · Watch the 720p copy (local `review/Review-720p.mp4`) · [Read the timed script](PLAN.md) · [Check the score and sources](../cut09/evidence.md)
 
 The combined review edit runs 8:59 at 24 fps. The player has 19 review jumps, two voice options and separate Cut 11 notes. The one-minute comparison pairs seven excerpts from the two versions with audio from Cut 11. The local master has both narrators and a third backing track that includes table audio and radio dialogue.
 

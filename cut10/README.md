@@ -1,6 +1,8 @@
 # Cut 10 · picture pass
 
-[Scene script](PLAN.md) · [Comparison with the earlier edit](../cut11/review/Highlights.mp4) · [Final player](../cut11/review/Review.html)
+> Historical edit. Playback instructions require [archived local media](../docs/media-retention.md). The [full Cut 26 player](../cut26/review/Full.html) is included in the checkout.
+
+[Scene script](PLAN.md) · Comparison with the earlier edit (local `../cut11/review/Highlights.mp4`) · [Final player](../cut11/review/Review.html)
 
 Cut 10 keeps Cut 09’s two mixes and captions. It introduces the new tray layout for all four rolls, keeps the hammer dice in position, highlights the six retained dice on the call and separates saves from damage prevention. The table's eight-inch charge roll and the six-inch movement cap have separate labels.
 

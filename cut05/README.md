@@ -1,8 +1,10 @@
 # Blood Angels vs Necrons · Cut 05
 
+> Historical edit. Playback instructions require [archived local media](../docs/media-retention.md). The [full Cut 26 player](../cut26/review/Full.html) is included in the checkout.
+
 [Other PC setup and project status](../PLAN.md) · [42-scene plan with dialogue and source times](PLAN.md) · [All 250 game audio cues](audio-cues.csv) · [Lessons to carry forward](../docs/next-report.md#lessons-from-cut-05)
 
-[Open the review player](review/Review.html) or [watch the 720p review copy](review/Review-720p.mp4). The local files `review/Blood-Angels-vs-Necrons-Cut05.mp4` and `review/Highlights.mp4` are the full 8:40 master and a one-minute detail check at 1920 × 1080 and 24 fps. The master has female and male narration mixes, a third music and effects track and timed English captions. The review player also supports both voices, frame stepping and timecoded notes. Extract the portable review ZIP before opening its HTML file.
+[Open the review player](review/Review.html) or watch the 720p review copy (local `review/Review-720p.mp4`). The local files `review/Blood-Angels-vs-Necrons-Cut05.mp4` and `review/Highlights.mp4` are the full 8:40 master and a one-minute detail check at 1920 × 1080 and 24 fps. The master has female and male narration mixes, a third music and effects track and timed English captions. The review player also supports both voices, frame stepping and timecoded notes. Extract the portable review ZIP before opening its HTML file.
 
 ## What to review
 

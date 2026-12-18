@@ -1,5 +1,7 @@
 # Cut 09 · scoring and narration
 
+> Historical edit. Playback instructions require [archived local media](../docs/media-retention.md). The [full Cut 26 player](../cut26/review/Full.html) is included in the checkout.
+
 [Scene script](PLAN.md) · [Scoring evidence](evidence.md) · [Shared production files](timeline.py) · [Final player](../cut11/review/Review.html)
 
 This is the first intermediate edit after Cut 08. Both voices have replacement takes in seven scenes. Changes include Andrew’s first two secondaries and central objective, the charge cap, the Land Speeder move, the order of scoring on the fourth turn, Andrew’s end-of-turn primary and the six-point cap. The final score stays 95–89.

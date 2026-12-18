@@ -17,9 +17,16 @@ assert all(q['launch'] < q['contact'] for q in f['shots'])
 assert [round(float(r['film_s'])*24) for r in rows if r['layer']=='Squad collapse']==f['burst']
 print('Seven launches and seven contacts on their animation frames')
 assert (out/'review-data.js').read_bytes()==(base/'review-data.js').read_bytes()
+# The 720p Cut 24 picture was copied without re-encoding. Check its original
+# video stream hash even in a checkout without the archived Cut 24 movie.
+archived_picture = 'SHA256=2a1b65e9508db99d583043b95a3679509cfe22bffded0a6e80a2d4451cda979e'
 for old,new in [('Review-720p.mp4','Review-720p.mp4'),(player.name+'.mp4',name+'.mp4')]:
     if '--review-only' in sys.argv and old!=new:continue
-    assert digest(base/old,'v:0')==digest(out/new,'v:0')
+    picture = digest(out/new,'v:0')
+    if old == 'Review-720p.mp4':
+        assert picture == archived_picture
+    if old != 'Review-720p.mp4' or (base/old).exists():
+        assert digest(base/old,'v:0') == picture
     print(new,'unchanged picture')
 if '--review-only' not in sys.argv:
     embedded=subprocess.check_output(['ffmpeg','-v','error','-i',str(out/(name+'.mp4')),

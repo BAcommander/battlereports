@@ -1,6 +1,8 @@
 # Cut 24 · Blood Angels vs Necrons
 
-[Review player](review/Review.html) · [Full 720p film](review/Review-720p.mp4) · [One-minute highlights](review/Highlights.mp4) · [Timed script](PLAN.md) · [Cut 25 and Sawyer handoff](../cut25/README.md)
+> Historical edit. Playback instructions require [archived local media](../docs/media-retention.md). The [full Cut 26 player](../cut26/review/Full.html) is included in the checkout.
+
+[Review player](review/Review.html) · Full 720p film (local `review/Review-720p.mp4`) · One-minute highlights (local `review/Highlights.mp4`) · [Timed script](PLAN.md) · [Cut 25 and Sawyer handoff](../cut25/README.md)
 
 All five rounds run 9:59. This pass uses the local Grimdark and female reads, the original score The Sixth Point, preserved unit radio and the players' recorded exchanges. No new ElevenLabs speech was ordered. Cut 23 and its notes are intact. [Original feedback](feedback.txt) · [Evidence from earlier cuts](../cut09/evidence.md) · [Credits](review/Credits.txt)
 

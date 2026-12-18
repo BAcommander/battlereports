@@ -1,4 +1,5 @@
+# Keep score test renders local.
 /listen/*.wav
 /listen/*.zip
 /listen/*.flac
-!/listen/Cut21-Score-Audition.mp4
+/listen/*.mp4

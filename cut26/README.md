@@ -12,7 +12,7 @@ The [last batch](remaining-lines.json) covered N085–N144, with 2,882 character
 
 - [Rapid Ingress](review/Teleport-Full.mp4) removes the three early armour impacts from the effects track only. The stereo rise, bass discharge and metallic echoes accompany the arrival at frame 2872. The effect measures 1.20 times the previous RMS level before mixing, about +1.58 dB. It recedes under the unit call.
 - [A Grievous Blow](review/Grievous-Blow.mp4) starts the award and N071 together at 04:51.956. John goes from 29 to 34. The banner clears before R015 at 04:54.721. The wound count and attacks follow. The original dice and table exchanges keep their timing.
-- Both versions run 14,376 frames at 24 fps with 33 chapters. The 1080p mix measures −14.6 LUFS integrated and −3.0 dBTP. The 720p mix measures −14.7 LUFS and −1.7 dBTP. The previous 05:58 player remains available for comparison.
+- Both versions run 14,376 frames at 24 fps with 33 chapters. The 1080p mix measures −14.6 LUFS integrated and −3.0 dBTP. The 720p mix measures −14.7 LUFS and −1.7 dBTP. The 05:58 player requires the archived preview media.
 
 ### Verify a fresh checkout
 
@@ -43,7 +43,9 @@ node cut26/browser26.cjs --full --portable
 
 ## Previous preview through the first Purge kill
 
-[Open the 05:58 review](review/SixMinutes.html) · [Rapid Ingress sample](review/Rapid-Ingress.mp4) · [720p film](review/Sawyer-Six-Minutes-720p.mp4) · [Mixed audio](review/Sawyer-Six-Minutes.mp3) · [Captions](review/Sawyer-Six-Minutes.srt)
+The earlier players, samples and audio comparisons below need their [archived local media](../docs/media-retention.md). The full film and its two samples are included in Git.
+
+[Open the 05:58 review](review/SixMinutes.html) · Rapid Ingress sample (local `review/Rapid-Ingress.mp4`) · 720p film (local `review/Sawyer-Six-Minutes-720p.mp4`) · Mixed audio (local `review/Sawyer-Six-Minutes.mp3`) · [Captions](review/Sawyer-Six-Minutes.srt)
 
 **From 03:07** starts the new section at the first hammer roll. **Teleport** plays the Terminators’ arrival in context. The previous player keeps its own browser notes. The local 1080p master and ZIP are generated separately. For the portable version, extract the ZIP and open Review.html.
 
@@ -57,7 +59,7 @@ The [timing edits](six-minute-edit.json) preserve the reviewed script and the ga
 
 ## Previous preview through the Terminators’ charge
 
-[Review the first 03:07](review/Review.html) · [Watch the MP4](review/Sawyer-Three-Minutes.mp4) · [Listen to the mix](review/Sawyer-Three-Minutes.mp3) · [Captions](review/Sawyer-Three-Minutes.srt)
+[Review the first 03:07](review/Review.html) · Watch the MP4 (local `review/Sawyer-Three-Minutes.mp4`) · Listen to the mix (local `review/Sawyer-Three-Minutes.mp3`) · [Captions](review/Sawyer-Three-Minutes.srt)
 
 Select **From 00:33** to start with the Necrons. Switch between **Sawyer · Grimdark** and **Cut 25 · local** at any point. Captions follow Sawyer, including the approved correction to Andrew’s score at 01:29. **Script** jumps to individual lines. **Pause & add note** records the time, source, voice and active line ID.
 
@@ -71,7 +73,7 @@ The [timing edits](three-minute-edit.json) shorten pauses locally, including the
 
 ## Batch 4 · Blood Angels
 
-[Watch the full 33-second preview](review/Sawyer-Blood-Angels.mp4) · [Listen to the mix](review/Sawyer-Blood-Angels.mp3) · [Compare the Blood Angels introduction](review/Blood-Angels-Comparison.mp3)
+Watch the full 33-second preview (local `review/Sawyer-Blood-Angels.mp4`) · Listen to the mix (local `review/Sawyer-Blood-Angels.mp3`) · Compare the Blood Angels introduction (local `review/Blood-Angels-Comparison.mp3`)
 
 The Blood Angels card starts at 00:20. The comparison plays the same 13 seconds with Cut 25 first, then Sawyer at 00:14. The original Outrider radio call closes both versions. The first 20 seconds of the new mix match the preceding preview up to its closing fade.
 
@@ -81,7 +83,7 @@ The video runs 792 frames at 24 fps and measures −14.8 LUFS integrated and −
 
 ## Batch 3 · The mission
 
-[Watch the 20-second opening](review/Sawyer-Mission.mp4) · [Listen to the mix](review/Sawyer-Mission.mp3) · [Compare just the briefing](review/Mission-Comparison.mp3)
+Watch the 20-second opening (local `review/Sawyer-Mission.mp4`) · Listen to the mix (local `review/Sawyer-Mission.mp3`) · Compare just the briefing (local `review/Mission-Comparison.mp3`)
 
 The mission card begins at 00:13. The comparison plays Cut 25 first, then Sawyer at 00:08. Both use the film arrangement of The Sixth Point and the Cut 25 effects. The uncompressed opening matches the approved matchup through the start of its preview fade. Only the 20-second preview fades at the end of the mission card.
 
@@ -89,7 +91,7 @@ John approved N005 and N006. ElevenLabs reported 16 and 18 credits respectively.
 
 ## Batch 2 · Five rounds
 
-[Watch the 13-second opening](review/Sawyer-Matchup.mp4) · [Listen to the mix](review/Sawyer-Matchup.mp3) · [Compare the matchup](review/Matchup-Comparison.mp3)
+Watch the 13-second opening (local `review/Sawyer-Matchup.mp4`) · Listen to the mix (local `review/Sawyer-Matchup.mp3`) · Compare the matchup (local `review/Matchup-Comparison.mp3`)
 
 John approved one further scene batch. N003 was already available, so N004 was the only new request. The service reported a character cost of 21 for 48 characters. The comparison plays Cut 25 first and Sawyer at 00:08. The two versions of the title sequence measured −14.6 and −14.5 LUFS respectively.
 
@@ -97,7 +99,7 @@ The new read needs more room than the original subtitle window. The mix removes 
 
 ## Batch 1 · Original pilot
 
-[Watch the nine-second pilot](review/Sawyer-Grimdark.mp4) · [Listen to the mix](review/Sawyer-Grimdark.mp3) · [Compare Cut 25 and Sawyer](review/Before-and-After.mp3) · [Revised script](PLAN.md)
+Watch the nine-second pilot (local `review/Sawyer-Grimdark.mp4`) · Listen to the mix (local `review/Sawyer-Grimdark.mp3`) · Compare Cut 25 and Sawyer (local `review/Before-and-After.mp3`) · [Revised script](PLAN.md)
 
 The comparison plays the local Cut 25 narrator first. Sawyer starts at 00:10. Both use the same picture timing, original score and effects. The short fade after the title is for the pilot.
 

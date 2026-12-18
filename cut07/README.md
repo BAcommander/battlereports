@@ -1,6 +1,8 @@
 # Blood Angels vs Necrons · Cut 07
 
-[Review player](review/Review.html) · [One-minute highlights](review/Highlights.mp4) · [Running order and narration](PLAN.md) · [Captions](review/Blood-Angels-vs-Necrons-Cut07.srt)
+> Historical edit. Playback instructions require [archived local media](../docs/media-retention.md). The [full Cut 26 player](../cut26/review/Full.html) is included in the checkout.
+
+[Review player](review/Review.html) · One-minute highlights (local `review/Highlights.mp4`) · [Running order and narration](PLAN.md) · [Captions](review/Blood-Angels-vs-Necrons-Cut07.srt)
 
 8:43 at 24 fps. Open the player from disk and use **Review a moment** to jump to any of 17 passages. The frame controls, voice selector and timestamped notes use a separate Cut 07 page. Extract the portable ZIP before opening the page on another PC.
 

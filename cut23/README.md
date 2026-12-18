@@ -1,6 +1,8 @@
 # Cut 23 · Blood Angels vs Necrons
 
-[Open the review player](review/Review.html) · [Full HD film](review/Blood-Angels-vs-Necrons-Cut23.mp4) · [720p film](review/Review-720p.mp4) · [One-minute preview](review/Highlights.mp4) · [Cue sheet](PLAN.md)
+> Historical edit. Playback instructions require [archived local media](../docs/media-retention.md). The [full Cut 26 player](../cut26/review/Full.html) is included in the checkout.
+
+[Open the review player](review/Review.html) · [Full HD film](review/Blood-Angels-vs-Necrons-Cut23.mp4) · 720p film (local `review/Review-720p.mp4`) · One-minute preview (local `review/Highlights.mp4`) · [Cue sheet](PLAN.md)
 
 This 9:59 cut checks John's revised script against the full battle. The player starts with the local male Grimdark mix. The second voice is a local female read. Both use Kokoro. The score button plays the standalone arrangement of The Sixth Point. The film uses its own dialogue mix of that original score. No Dawn of War music or ElevenLabs performance was included. The hero shots, two profile cards, deployment, live rolls, turn scores and projected finish follow Cut 22.
 

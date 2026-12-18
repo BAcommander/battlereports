@@ -1,8 +1,10 @@
 # The Empty Corner · Cut 02
 
+> Historical edit. Playback instructions require [archived local media](../docs/media-retention.md). The [full Cut 26 player](../cut26/review/Full.html) is included in the checkout.
+
 John’s Blood Angels face Andrew’s Necrons. The Nightbringer enters through an open corner, but the force sent to exploit it is a long way from support. The story follows the consequences on both flanks, ending with the second bike squad and the Inceptors scoring on opposite edges.
 
-[Open the review player](review/Review.html) · [720p MP4](review/Review-720p.mp4) · [English captions](review/The-Empty-Corner.srt) · [Narration and source times](script.tsv) · [Next game](../docs/next-report.md)
+[Open the review player](review/Review.html) · 720p MP4 (local `review/Review-720p.mp4`) · [English captions](review/The-Empty-Corner.srt) · [Narration and source times](script.tsv) · [Next game](../docs/next-report.md)
 
 ![Opening frame from the review cut](review/Poster.jpg)
 

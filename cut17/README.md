@@ -1,6 +1,8 @@
 # Cut 17 · Blood Angels vs Necrons
 
-[Review Cut 17](review/Review.html) · [One-minute comparison](review/Highlights.mp4) · [720p film](review/Review-720p.mp4) · [Timed script](PLAN.md) · [Scoring evidence](../cut09/evidence.md)
+> Historical edit. Playback instructions require [archived local media](../docs/media-retention.md). The [full Cut 26 player](../cut26/review/Full.html) is included in the checkout.
+
+[Review Cut 17](review/Review.html) · One-minute comparison (local `review/Highlights.mp4`) · 720p film (local `review/Review-720p.mp4`) · [Timed script](PLAN.md) · [Scoring evidence](../cut09/evidence.md)
 
 **9:49 at 24 fps** · 52 scenes · 23 chapters · 184 captions · 31 review jumps
 

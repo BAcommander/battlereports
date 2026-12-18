@@ -1,5 +1,7 @@
 # Cut 13 · Battlefield animation
 
+> Historical edit. Playback instructions require [archived local media](../docs/media-retention.md). The [full Cut 26 player](../cut26/review/Full.html) is included in the checkout.
+
 [Watch Cut 13](review/Review.html) · [Timed script](PLAN.md) · [Movement audit](geometry.csv) · [Final review](../cut14/README.md)
 
 This pass retains the Cut 12 audio and running time. It staggers individual models within moves, spreads crowded formations, adds heading marks and dust, and brings the camera closer for the advance, reanimation, volume of fire and final charge. Melee has short lunges and blade arcs. Shooting uses muzzle flashes and directional impact sparks. The ATV miss has no hit flash on a model. Fragments and embers remain after major losses.

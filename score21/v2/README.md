@@ -1,6 +1,6 @@
 # The Sixth Point II
 
-[Compare the scores against Cut 21](Compare.html) · [Watch the audition](listen/Cut21-Score-Audition.mp4) · [Hear 90 seconds](listen/Overture.mp3) · [Play all ten minutes](listen/The-Sixth-Point-II.mp3)
+[Compare the scores against Cut 21](Compare.html) · Watch the audition (local `listen/Cut21-Score-Audition.mp4`) · [Hear 90 seconds](listen/Overture.mp3) · [Play all ten minutes](listen/The-Sixth-Point-II.mp3)
 
 Open Compare.html locally in Chrome or Edge. **A** selects the first score, **B** the second, and **D** the new mix with the narrator and table audio. Switching keeps the picture clock. **Space** pauses. Select **Pause & mark** to write a timecoded note and **Save notes** before closing. The first score is trimmed by about 0.45 dB for comparison.
 

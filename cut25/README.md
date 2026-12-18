@@ -37,4 +37,4 @@ python cut25/release25.py
 python cut25/verify25.py
 ```
 
-With review files only, use `python cut25/verify25.py --review-only` to check the preview against Cut 24. Use `python cut25/release25.py --pack-only` to refresh the player and portable ZIP from existing review media. With Chrome and Playwright installed, `node cut25/browser25.cjs cut25/review 25` tests the player.
+With review files only, use `python cut25/verify25.py --review-only` to check the picture against the archived Cut 24 stream checksum. If the earlier film exists locally, the check also compares both streams. Use `python cut25/release25.py --pack-only` to refresh the player and portable ZIP from existing review media. With Chrome and Playwright installed, `node cut25/browser25.cjs cut25/review 25` tests the player.

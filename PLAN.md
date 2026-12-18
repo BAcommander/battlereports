@@ -25,13 +25,13 @@ Cut 21 corrects the older conditional objective below. John holds Andrew's home 
 
 ## Cut 20 archive
 
-**Cut 20 is ready for review.** [Player](cut20/review/Review.html) · [One-minute comparison](cut20/review/Highlights.mp4) · [Script](cut20/PLAN.md) · [Checks and rebuild](cut20/README.md)
+**Cut 20 is ready for review.** [Player](cut20/review/Review.html) · One-minute comparison (local `cut20/review/Highlights.mp4`) · [Script](cut20/PLAN.md) · [Checks and rebuild](cut20/README.md)
 
 The three passes below are complete. All preserve the 9:49 clock. The projected finish begins at 07:49. The screen and landing alternatives begin at 08:46. Use the review player's source links for the individual table excerpts.
 
 ## Cut 17 archive
 
-**Cut 17 is ready for review.** [Open the player](cut17/review/Review.html) · [Compare Cuts 14 and 17](cut17/review/Highlights.mp4) · [Read the 52-scene script](cut17/PLAN.md) · [Check scoring and decisions](cut09/evidence.md) · [Rebuild the review package](cut17/README.md#after-a-fresh-pull)
+**Cut 17 is ready for review.** [Open the player](cut17/review/Review.html) · Compare Cuts 14 and 17 (local `cut17/review/Highlights.mp4`) · [Read the 52-scene script](cut17/PLAN.md) · [Check scoring and decisions](cut09/evidence.md) · [Rebuild the review package](cut17/README.md#after-a-fresh-pull)
 
 The [Cut 17 guide](cut17/README.md) uses the 9:49 clock. The [story edit](cut15/README.md) and [tactical graphics](cut16/README.md) share that clock. For any notes on a previous film, use that version's player and script.
 
@@ -45,13 +45,13 @@ Times refer to Cut 17. Keep the next version under ten minutes and retain both n
 
 ## Cut 14 archive
 
-[Open the player](cut14/review/Review.html) · [Compare Cuts 11 and 14](cut14/review/Highlights.mp4) · [Read the 47-scene script](cut14/PLAN.md) · [Rebuild the films](cut12/README.md#build-all-three-versions)
+[Open the player](cut14/review/Review.html) · Compare Cuts 11 and 14 (local `cut14/review/Highlights.mp4`) · [Read the 47-scene script](cut14/PLAN.md) · [Rebuild the films](cut12/README.md#build-all-three-versions)
 
 Use the [Cut 14 review guide](cut14/README.md) for the 9:32 edit. The [story](cut12/README.md) and [animation](cut13/README.md) passes remain available separately. Earlier notes below use the 8:59 clock.
 
 ## Cut 11 archive
 
-[Open the player](cut11/review/Review.html) · [Compare Cut 08 and Cut 11](cut11/review/Highlights.mp4) · [Read the 42-scene script](cut11/PLAN.md) · [Rebuild the film](cut11/README.md#rebuild-on-windows)
+[Open the player](cut11/review/Review.html) · Compare Cut 08 and Cut 11 (local `cut11/review/Highlights.mp4`) · [Read the 42-scene script](cut11/PLAN.md) · [Rebuild the film](cut11/README.md#rebuild-on-windows)
 
 The original [Cut 08 player](cut08/review/Review.html) and [17 notes](cut08/feedback.txt) remain available. The [Cut 11 production record](cut11/README.md) lists the changes, checks and limits.
 
@@ -97,7 +97,7 @@ Drive the progress bar from one clock. The inherited shots use 520 seconds and t
 
 ## Pick up Cut 07 on another PC
 
-Open [Review.html](cut07/review/Review.html) from disk after cloning or pulling. The player falls back to the included 720p copy when the local 1080p master is absent. The [one-minute reel](cut07/review/Highlights.mp4) gives a quick check of thirteen changes. Export browser notes separately before switching machines.
+Open [Review.html](cut07/review/Review.html) from disk after cloning or pulling. The player falls back to the included 720p copy when the local 1080p master is absent. The one-minute reel (local `cut07/review/Highlights.mp4`) gives a quick check of thirteen changes. Export browser notes separately before switching machines.
 
 The [Cut 06 feedback](cut06/feedback.txt), [Cut 07 change log](cut07/README.md#johns-review-notes) and [production lessons](docs/next-report.md#lessons-from-cuts-06-and-07) explain the decisions. Both cuts include the dry takes needed for playback and rebuilding. The original microphone and unit dialogue slots stay fixed. The backing comes from the two Cut 05 mixes and can contain residual narration.
 

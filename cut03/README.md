@@ -1,6 +1,8 @@
 # The Empty Corner · Cut 03
 
-[Open the review player](review/Review.html) or [watch the 720p copy](review/Review-720p.mp4). The player uses `review/The-Empty-Corner-Cut03.mp4` when the local 1080p master is present. For a portable review, extract `The-Empty-Corner-Cut03-Review.zip` before opening `Review.html`. The ZIP and master stay local. Playback works offline. Source links open the original broadcast online.
+> Historical edit. Playback instructions require [archived local media](../docs/media-retention.md). The [full Cut 26 player](../cut26/review/Full.html) is included in the checkout.
+
+[Open the review player](review/Review.html) or watch the 720p copy (local `review/Review-720p.mp4`). The player uses `review/The-Empty-Corner-Cut03.mp4` when the local 1080p master is present. For a portable review, extract `The-Empty-Corner-Cut03-Review.zip` before opening `Review.html`. The ZIP and master stay local. Playback works offline. Source links open the original broadcast online.
 
 **Vox & CP** plays each of 11 unit lines and four command decisions. **13 stages** pauses on the reconstructed board. Step through a play a frame at a time, then use **Pause & add note** and **Download notes** to keep the cut time, source time and feedback together. The clock shows minutes, seconds and frames at 24 fps.
 

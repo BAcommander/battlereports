@@ -1,5 +1,7 @@
 # Blood Angels vs Necrons · Cut 06
 
+> Historical edit. Playback instructions require [archived local media](../docs/media-retention.md). The [full Cut 26 player](../cut26/review/Full.html) is included in the checkout.
+
 [Review player](review/Review.html) · [Timed script and source links](PLAN.md) · [John’s 53 notes](feedback.txt) · [Captions](review/Blood-Angels-vs-Necrons-Cut06.srt)
 
 The running time stays at 8:40, with 24 frames per second. Open the player locally. It uses the full-resolution master when available and falls back to the 720p film. **Review a moment** jumps to 20 revised passages. **Female** and **Male** switch the narrator. The note box saves to a separate Cut 06 browser key so earlier notes stay intact. Download notes before switching devices.

@@ -1,8 +1,10 @@
 # Cut 21 · Blood Angels vs Necrons
 
+> Historical edit. Playback instructions require [archived local media](../docs/media-retention.md). The [full Cut 26 player](../cut26/review/Full.html) is included in the checkout.
+
 **Next revision, paused** — [Rebuild the music with Dawn of War](DOW-MUSIC-PLAN.md). The files here preserve the reviewed orchestral mix.
 
-[Review Cut 21](review/Review.html) · [One-minute comparison](review/Highlights.mp4) · [720p film](review/Review-720p.mp4) · [Timed script](PLAN.md) · [Music, profile and audio credits](review/Credits.txt)
+[Review Cut 21](review/Review.html) · One-minute comparison (local `review/Highlights.mp4`) · 720p film (local `review/Review-720p.mp4`) · [Timed script](PLAN.md) · [Music, profile and audio credits](review/Credits.txt)
 
 **9:59 · 24 fps · 54 scenes · 23 chapters · 193 captions · 52 jumps**
 
