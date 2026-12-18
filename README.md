@@ -8,7 +8,9 @@ The [production workflow](skills/ba-battle-report/references/production.md) cove
 
 ## Blood Angels vs Necrons · Cut 22 and script review
 
-[Review the narration](cut22/narration/Review.html) · [Sawyer workflow](cut22/narration/README.md) · [Watch Cut 22](cut22/review/Review.html) · [Score and production notes](cut22/README.md)
+[Review the narration](cut22/narration/Review.html) · [Compare narrators](cut22/narration/audition/Compare.html) · [Sawyer workflow](cut22/narration/README.md) · [Watch Cut 22](cut22/review/Review.html) · [Score and production notes](cut22/README.md)
+
+[First score](score21/listen/The-Sixth-Point.mp3) · [Second score](score21/v2/listen/The-Sixth-Point-II.mp3) · [Film arrangement](cut22/review/The-Sixth-Point.mp3) · [Selected Sawyer opening](cut22/narration/audition/Sawyer-Dark.mp4)
 
 Cut 22 keeps the 9:59 picture and adds the original score, The Sixth Point. John chose Sawyer in Grimdark mode for the next pass. The script editor plays existing Cut 22 audio. Only the opening Sawyer audition has been generated. Review all the wording before requesting further speech.
 

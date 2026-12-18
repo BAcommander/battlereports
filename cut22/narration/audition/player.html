@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Voice audition • BA Commander</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#202322,#090c0d 68%);min-height:100vh;color:#f4eddb;font:15px 'Segoe UI',sans-serif}
+main{width:min(95vw,max(670px,calc((100vh - 268px)*1.7778)),1180px);margin:auto;padding:18px 0}
+header,.bar,.mode{display:flex;align-items:center;gap:12px}header{justify-content:space-between;padding-bottom:14px}
+header strong{font:600 13px Consolas,monospace;letter-spacing:.22em;text-transform:uppercase;color:#d5b582}h1{margin:0;font:24px Georgia,serif}
+video{width:100%;aspect-ratio:16/9;display:block;cursor:pointer;background:black}
+button{background:#171b1b;color:#ddd9cf;border:1px solid #454540;border-radius:3px;cursor:pointer;padding:9px 14px;font:600 14px 'Segoe UI',sans-serif}
+button:hover{border-color:#f2daa5}button[aria-pressed=true]{background:#322921;border-color:#dcbd83;color:#f9e4b9}button:focus-visible{outline:2px solid white;outline-offset:2px}
+button:disabled{opacity:.42;cursor:default}
+.bar{background:#0f1313;padding:9px 12px;border:1px solid #292e2d}
+#play{background:#e5c58c;color:#181916;border-color:#e5c58c;min-width:82px}
+#time{font:14px Consolas,monospace;white-space:nowrap}input{accent-color:#e5c58c;min-width:35px;flex:1;cursor:pointer}
+#voices{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:14px 0}
+#voices button{text-align:left;font:20px Georgia,serif;display:flex;align-items:center;gap:12px;padding:13px 11px}
+kbd{color:#c6ab81;font:14px Consolas,monospace;border-right:1px solid #53504a;padding-right:10px}
+.mode{gap:7px;flex-wrap:wrap}.mode button{font-size:13px;padding:7px 12px}
+#status{font-size:13px;color:#c2c4bc;margin-left:auto}small{font-size:13px;color:#b3b4ac;display:block;margin-top:13px;line-height:1.55}
+@media(max-width:700px){header strong{font-size:10px;letter-spacing:.09em}h1{font-size:18px}.bar{gap:6px;padding:8px 4px}
+#play{min-width:62px}button{padding:7px}#voices{grid-template-columns:repeat(2,1fr)}#time{font-size:12px}
+#status{width:100%;margin-top:6px}.mode button{flex:1;padding:9px 4px}small{margin-top:8px}}
+</style></head>
+<body><main>
+<header><strong>BA Commander &nbsp; / &nbsp; Cut 22</strong><h1>Voice audition</h1></header>
+<video muted playsinline preload="auto" src="data:video/mp4;base64,%%VIDEO%%" aria-label="Blood Angels versus Necrons opening"></video>
+<div class="bar"><button id="play" disabled>Play</button><button id="restart" aria-label="Replay from beginning" title="Restart">↺</button><input id="seek" type="range" min="0" max="13" value="0" step=".01" aria-label="Position"><span id="time">0:00 / 0:13</span><button id="loop" aria-pressed="false">Loop</button></div>
+<div id="voices"><button data-voice="Sawyer"><kbd>1</kbd>Sawyer</button><button data-voice="Eldrin"><kbd>2</kbd>Eldrin</button><button data-voice="Wyatt"><kbd>3</kbd>Wyatt</button><button data-voice="Original"><kbd>4</kbd>Cut 22</button></div>
+<div class="mode"><button data-mode="Dark">Grimdark</button><button data-mode="Mix">Standard</button><button data-mode="Solo">Voice only</button><span id="status" role="status">Preparing audio…</span></div>
+<small>Press 1–4 to switch narrators as you listen. Space plays or pauses. Grimdark lowers the pitch and adds a little grit to the three new reads. Cut 22 keeps its original sound.</small>
+</main>
+<script>
+const $=s=>document.querySelector(s), v=$('video'),play=$('#play'),seek=$('#seek'),time=$('#time'),statusLine=$('#status')
+const ctx=new AudioContext(),sounds=%%SOUNDS%%,buffers={}
+let voice='Sawyer',mode='Dark',loop=false,ready=false,current=null
+const effective=()=>voice==='Original'&&mode==='Dark'?'Mix':mode
+function stop(){
+ if(!current)return
+ const {src,gain}=current,now=ctx.currentTime
+ gain.gain.cancelScheduledValues(now);gain.gain.setValueAtTime(gain.gain.value,now);gain.gain.linearRampToValueAtTime(0,now+.018)
+ src.stop(now+.024);current=null
+}
+function sync(){
+ stop()
+ if(!ready||v.paused||v.seeking||v.ended||v.currentTime>=13)return
+ const src=ctx.createBufferSource(),gain=ctx.createGain(),now=ctx.currentTime
+ src.buffer=buffers[voice+'-'+effective()]
+ src.connect(gain).connect(ctx.destination)
+ gain.gain.setValueAtTime(0,now);gain.gain.linearRampToValueAtTime(1,now+.018)
+ src.start(now,v.currentTime)
+ current={src,gain}
+}
+function buttons(){
+ document.querySelectorAll('[data-voice]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.voice===voice))
+ document.querySelectorAll('[data-mode]').forEach(b=>{b.disabled=voice==='Original'&&b.dataset.mode==='Dark';b.setAttribute('aria-pressed',b.dataset.mode===effective())})
+ if(ready)statusLine.textContent=(voice==='Original'?'Cut 22':voice)+'  ·  '+({Solo:'Voice only',Dark:'Grimdark',Mix:'Standard'})[effective()]
+}
+function choice(b){if(b.dataset.voice)voice=b.dataset.voice;else mode=b.dataset.mode;buttons();sync()}
+document.querySelectorAll('[data-voice],[data-mode]').forEach(b=>b.onclick=()=>choice(b))
+function go(){if(!ready)return;ctx.resume();v.play().catch(()=>{statusLine.textContent='Press Play to resume'})}
+function toggle(){if(v.paused)go();else v.pause()}
+play.onclick=v.onclick=toggle
+$('#restart').onclick=()=>{v.currentTime=0;go()}
+$('#loop').onclick=()=>{$('#loop').setAttribute('aria-pressed',loop=!loop)}
+v.onended=()=>{if(loop){v.currentTime=0;go()}}
+v.onplaying=()=>{play.textContent='Pause';sync()}
+v.onpause=()=>{play.textContent='Play';stop()}
+v.onseeking=stop;v.onseeked=sync;v.onwaiting=stop
+v.ontimeupdate=()=>{seek.value=v.currentTime;time.textContent='0:'+String(Math.floor(v.currentTime)).padStart(2,'0')+' / 0:13'}
+seek.oninput=()=>{v.currentTime=Number(seek.value)}
+document.onkeydown=e=>{if(e.ctrlKey||e.altKey||e.metaKey||e.repeat)return
+ if(e.code==='Space'){e.preventDefault();toggle()}
+ if(/^[1-4]$/.test(e.key)){document.querySelectorAll('[data-voice]')[Number(e.key)-1].click()}}
+buttons()
+Promise.all(Object.entries(sounds).map(async ([k,data])=>{
+ let raw=Uint8Array.from(atob(data),c=>c.charCodeAt(0));buffers[k]=await ctx.decodeAudioData(raw.buffer)
+})).then(()=>{ready=true;play.disabled=false;buttons()}).catch(()=>{statusLine.textContent='Open this file in Chrome or Edge to play audio.'})
+</script></body></html>

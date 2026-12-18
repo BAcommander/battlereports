@@ -14,6 +14,10 @@ The review contains all 193 timed cues in 54 scenes. Only the 144 narrator entri
 
 ## What the audition established
 
+[Switch between voices](audition/Compare.html) · [Watch the three reads](audition/Voice-Audition.mp4) · [Play the chosen opening](audition/Sawyer-Dark.mp4) · [Hear the Cut 22 baseline](audition/Cut22-Voice-Baseline.mp4)
+
+Open the comparison locally and press 1–4 to switch between Sawyer, Eldrin, Wyatt and the existing Cut 22 narrator. The controls offer the standard mix, the darker treatment and isolated narration. The baseline contains four example scenes. Only the first 13 seconds were sent for the voice audition.
+
 - Eldrin, Sawyer and Wyatt read the same text. The key could synthesise speech with a known voice ID despite lacking voice-list access. Callum returned a missing-voice error. John selected Sawyer for the darker delivery.
 - The selected voice ID is `8dEUmyPMdDdK91vboYih`. The recording used Eleven v4, English and 44.1 kHz MP3 at 192 kbps with character timing. The exact input and voice settings live in [opening.json](opening.json). Each 142-character opening returned 62 in the API character-cost header. Treat that as an observation for this test. Estimate the next run from the actual planned text and confirm charges separately.
 - **Grimdark** is local audio processing. The clean capture stays reusable. [grimdark.py](grimdark.py) splits at silence, filters below 70 Hz, interprets 48 kHz audio at 44.9 kHz before resampling, adds parallel saturation, adjusts EQ and matches the existing narrator's loudness. It preserves the score, effects, radio and table stems. Rebuilding from the original take and Cut 22 stems reproduced the selected PCM exactly.
@@ -33,6 +37,19 @@ node cut22/narration/check.cjs
 The browser check needs Playwright and Chrome. The opening rebuild needs the local Cut 22 stems, project Python and FFmpeg. The planner checks the saved MP3 hash. When the file is missing it reserves the four existing regions for restoration. Restore the source from the audition archive or the local `work/voice-test/opening/Sawyer.mp3` before mixing.
 
 The starting plan reuses N001–N004 from the same recording at 0, 2.50, 5.12, 7.42 and 11.20 seconds. It leaves 140 lines and 6,132 characters across 51 scene batches. Each batch contains at most four separate takes. A cue can contain two short sentences that belong together. If John changes one, re-record just that cue.
+
+## Rebuild the audition locally
+
+The archive includes the clean [Sawyer](audition/Sawyer.mp3), [Eldrin](audition/Eldrin.mp3) and [Wyatt](audition/Wyatt.mp3) MP3s with timing and checksum files. The interactive comparison works offline on its own. Rebuilding uses the original local Cut 22 audio stems, the project Python environment, FFmpeg and the film. The video builder uses the 720p review if the local master is unavailable.
+
+```powershell
+.venv/Scripts/python.exe cut22/narration/audition/audition_mix.py
+.venv/Scripts/python.exe cut22/narration/audition/video.py
+.venv/Scripts/python.exe cut22/narration/audition/player.py
+node cut22/narration/audition/check.cjs
+```
+
+The three Python scripts write to `work/sawyer/audition/`. The browser test checks the committed player. No key is needed. The PowerShell connection and opening request scripts are retained for reference. The opening request script skips archived voices, defaults to a dry run and is scoped to the original opening.
 
 ## After John reviews and authorises generation
 

@@ -2,3 +2,6 @@
 *.png binary
 *.wav binary
 *.srt text eol=crlf
+*.mp3 binary
+*.m4a binary
+cut22/narration/audition/Compare.html binary
