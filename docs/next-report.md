@@ -2,9 +2,13 @@
 
 For unit radio, follow the [Combat VOX process](../cut26/vox/audition/README.md) and [saved example](../cut26/vox/saved/README.md). Write original lines for the action. Direct a shout with a specific threat, breath and stressed word. Keep the Necron lead expressive and add metal to the reflections. Match each sound in its mixed scene, then remeasure the encoded result. Keep dry selections, finished stems, decisions and captions together. The [rights checklist](../cut26/vox/RIGHTS.md) separates reference media from reusable production assets.
 
-For the current production, start with the [Cut 27 film review](../cut27/review/Review.html), [separate-track workflow](../cut27/README.md), [current captions](../cut27/review/Blood-Angels-vs-Necrons-Cut27.srt) and [recording workflow](../skills/ba-battle-report/references/sawyer.md). See [Cuts 18–20](../skills/ba-battle-report/references/finishing.md#show-the-finish-on-the-board) for endgame scoring, audio overlap and chapter checks. See the [Cut 15–17 lessons](../skills/ba-battle-report/references/finishing.md#edit-a-decision-around-the-players) for using real table exchanges, tactical pauses, strength graphics and a post-game discussion. This guide covers decisions worth carrying into a different game.
+For the current production, start with the [Cut 28 film review](../cut28/review/Review.html), [portrait workflow](../skills/ba-battle-report/references/finishing.md#protect-painted-details), [separate-track workflow](../cut27/README.md), [current captions](../cut28/review/Blood-Angels-vs-Necrons-Cut28-720p.srt) and [recording workflow](../skills/ba-battle-report/references/sawyer.md). See [Cuts 18–20](../skills/ba-battle-report/references/finishing.md#show-the-finish-on-the-board) for endgame scoring, audio overlap and chapter checks. See the [Cut 15–17 lessons](../skills/ba-battle-report/references/finishing.md#edit-a-decision-around-the-players) for using real table exchanges, tactical pauses, strength graphics and a post-game discussion. This guide covers decisions worth carrying into a different game.
 
 John ruled out Dawn of War recordings for licensing reasons. Use the soundtrack as a listening reference only. For Blood Angels vs Necrons, [The Sixth Point](../cut22/README.md) is the original score in Cut 22. Keep the earlier homemade cues and stock substitutes out of the replacement mix.
+
+## Carry forward Cut 28
+
+Review the [native four-shot comparison](../cut28/review/Portrait-check.png) before keying models. Light paint needs to remain opaque on the dark cards. Follow the [portrait and export checks](../skills/ba-battle-report/references/finishing.md#protect-painted-details). Check full-size faces, moving cards and every reused thumbnail. Use [40K in 10](../cut28/launch/README.md) as a packaging example for a ten-minute episode. Rebuild the public chapter list and discussion question around the new game's decisions.
 
 ## Review words before paid narration
 

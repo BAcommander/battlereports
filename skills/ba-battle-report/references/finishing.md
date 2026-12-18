@@ -1,4 +1,23 @@
-# Production lessons from Cuts 12–27
+# Production lessons from Cuts 12–28
+
+## Protect painted details
+
+Use a supplied or cleared photo of the correct painted model. Do not recolour a different chapter or generate a replacement miniature. Record the source, crop dimensions and permission status together. An image can look sharp on the source page and still be too small once cropped. Find a larger original or pull back the framing.
+
+1. Compare the original RGB photo with the first cutout on the actual dark card. A global white key can make white armour, skin, lettering and bright metal disappear. Decode straight RGBA before premultiplication. If colours have already been lost, return to the source photo.
+2. Separate the connected studio backdrop, including genuine openings around weapons and limbs. Preserve interior highlights. Protect white paint touching the backdrop with a crop-specific mask. Inspect holes, edge halos and flecks. Check that the mask still fits when the source changes.
+3. Make a contact sheet from actual film frames for every roster entry. Check hero images, tactical pauses, small cards, tokens, poster and thumbnail separately. Check each repeat through zooms and transitions. An early jump may land on an arrival effect that hides the intended card. Compare the full-size export at 1:1 and the compressed copy at phone size.
+4. Trace repeated faults to the shared image layer. Invalidate cached tokens and regenerate the review sheet. For a locked edit, render the old and corrected layers on the same clock, isolate the changed pixels, keep fades intact and copy the approved audio. Verify the AAC packet hash, subtitles, chapters and full frame count. Keep a small before/after proof and direct player jumps.
+
+[Cut 28 example](../../../cut28/README.md) · [Four native comparisons](../../../cut28/review/Portrait-check.png) · [Production masks](../../../cut28/matte.py). The numeric masks, timings and scene IDs belong to this match.
+
+## Package a condensed report
+
+For the [40K in 10 format](../../../cut28/launch/README.md), lead with the matchup and name the runtime honestly. Open with a question the players genuinely had to answer. Return to it in the debrief and pinned comment. Preserve the real turn order, decisive rolls and any agreed finish. Leave the winner out of the title, cover and public chapter labels.
+
+Frame two contrasting subjects around a short, consistent series mark. Keep the lower-right time badge clear. Check readability at 320–480 pixels wide. Check the physical details of dice, insignia and weapons. Use the actual match photos only when cleared. A separate dice cover can avoid using photos on the cover. Check all images used in the film independently.
+
+Prepare a title, long and short descriptions, tags, public chapters, the original match link, credits, a pinned discussion question and playlist copy. Verify public chapter times against the final upload. Merge very short internal review chapters. Keep the upload MP4 and matching SRT separate from the lower-bitrate review package. Record the approval status of photographs, broadcast, voices, samples, channel assets and synthetic material. Check on the intended machine after pulling. A Git push and a channel upload are separate actions.
 
 ## Build the master from separate tracks
 

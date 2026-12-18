@@ -26,7 +26,7 @@ def ignored(paths):
 def main():
     examples = {"review/Replay.mp4", "score21/v2/listen/Cut21-Score-Audition.mp4",
                 "cut26/review/Sawyer-Six-Minutes-720p.mp4", "cut26/review/Sawyer-Full.mp4"}
-    for folder in ("cut27", "reports/example/cut03"):
+    for folder in ("cut27", "cut28", "reports/example/cut03"):
         examples.update(folder + "/review/" + n for n in
                         ["Preview.mp4", "Highlights.mp4", "Pilot.mp3", "Alternate.m4a", "Mix.wav"])
         examples.add(folder + "/Pilot-Review.zip")

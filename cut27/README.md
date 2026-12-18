@@ -2,7 +2,7 @@
 
 [Watch the master](review/Blood-Angels-vs-Necrons-Cut27.mp4) · [Offline review and notes](review/Review.html) · [Captions](review/Blood-Angels-vs-Necrons-Cut27.srt) · [Credits](review/Credits.txt) · [Audio checksums](audio.json)
 
-This is the current 09:59 master. It keeps the 720p picture stream and subtitles of the last VOX revision, including the Chaplain at 04:54.721 and “No Mercy!” at 06:53.810. All 14,376 frames, 33 chapter intervals and 193 cue times remain in place. The review has one soundtrack. Open the HTML from the checkout to use the source jumps, roster, timecoded notes and script. The MP4 also works by itself.
+This is the 09:59 audio reference for [Cut 28](../cut28/README.md). It keeps the 720p picture stream and subtitles of the last VOX revision, including the Chaplain at 04:54.721 and “No Mercy!” at 06:53.810. All 14,376 frames, 33 chapter intervals and 193 cue times remain in place. The review has one soundtrack. Open the HTML from the checkout to use the source jumps, roster, timecoded notes and script. The MP4 also works by itself.
 
 ## What changed
 

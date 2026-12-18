@@ -6,9 +6,15 @@ Paste a YouTube battle report link into Codex in this checkout. The [BA Commande
 
 The [production workflow](skills/ba-battle-report/references/production.md) covers the renderer and evidence checks. The [data guide](skills/ba-battle-report/references/data.md) describes the reusable player. The intake helper needs yt-dlp for YouTube and FFmpeg for stills. Editing and rendering still require a Codex session. Follow the [production lessons](skills/ba-battle-report/references/finishing.md) for animation, scoring and final media checks. Run `python tools/test_battle_review.py` with Node and FFmpeg available to check scoring order, timed source links, portable packaging and media validation offline.
 
+## 40K in 10 · Blood Angels vs Necrons · Cut 28
+
+**[Watch the 720p review](cut28/review/Blood-Angels-vs-Necrons-Cut28-720p.mp4)** · [Review and take notes](cut28/review/Review.html) · [Portrait fixes](cut28/review/Portrait-check.png) · [Launch kit](cut28/launch/README.md) · [Checks and rebuild](cut28/README.md)
+
+All five rounds in 09:59. Cut 28 restores the miniature photographs in the opening, army shots, battle cards and review player. It keeps Cut 27’s approved soundtrack, captions and timings. Use the native 1080p master on the render PC for upload. The [handoff](PLAN.md) lists its location and the remaining publication checks.
+
 ## Blood Angels vs Necrons · Cut 27
 
-**[Watch the current master](cut27/review/Blood-Angels-vs-Necrons-Cut27.mp4)** · [Review and take notes](cut27/review/Review.html) · [Captions](cut27/review/Blood-Angels-vs-Necrons-Cut27.srt) · [Rebuild and checks](cut27/README.md)
+**[Watch Cut 27](cut27/review/Blood-Angels-vs-Necrons-Cut27.mp4)** · [Review and take notes](cut27/review/Review.html) · [Captions](cut27/review/Blood-Angels-vs-Necrons-Cut27.srt) · [Rebuild and checks](cut27/README.md)
 
 Cut 27 keeps the picture and timing of the last 09:59 VOX revision. Its single soundtrack is a new mix of six independent tracks, including the isolated Sawyer narration and all 22 Combat calls. No Dawn of War recording is used in this master. Older comparison files retain their original audio.
 

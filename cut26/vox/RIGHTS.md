@@ -1,6 +1,6 @@
 # Cut 26 · Publication checks
 
-**Cut 27 update** · The [current master](../../cut27/README.md) completes the separate-track rebuild in step 5. The isolated Sawyer WAV came from the recording PC. Its new single soundtrack uses no Dawn of War recordings. The original mix, wording history, image checklist and other outstanding checks below remain relevant.
+**Cut 27 update** · The [Cut 27 master](../../cut27/README.md) completes the separate-track rebuild in step 5. The isolated Sawyer WAV came from the recording PC. Its new single soundtrack uses no Dawn of War recordings. The original mix, wording history, image checklist and other outstanding checks below remain relevant. [Cut 28](../../cut28/launch/README.md#before-publication) copies this AAC stream unchanged. Check thumbnail use separately from the film.
 
 **Status on 18 December 2026 — internal review.** The replacement voices can be reproduced without loading the game recordings. The whole film and repository have outstanding rights checks. A source URL identifies where an asset came from. Record the permission, licence or applicable exception for the actual intended use, including monetised video where relevant. See [UK copyright guidance](https://www.gov.uk/using-somebody-elses-intellectual-property/copyright).
 

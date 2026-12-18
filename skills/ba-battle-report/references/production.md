@@ -66,6 +66,8 @@ Extend speech windows when a line feels rushed. If timings change, update all af
 
 ## Finish and check
 
+Run the [photographic cutout checks](finishing.md#protect-painted-details) before scaling up a render. Use the [condensed release workflow](finishing.md#package-a-condensed-report) when preparing a short-format episode for YouTube.
+
 1. Save a source-linked scene plan, timed narration, evidence and score notes, reusable rendering scripts, credits and any uncertainties. Render a roughly one-minute reel containing the riskiest transitions and final words. For a revision, align the same actions from the prior reviewed cut and the new one side by side, label both versions and use only the new audio. Align by event if the timings changed. Pair new inserts with the earlier passages they explain. See `cut18/compare20.py`.
 2. Deliver a 1920 × 1080, 24 fps H.264 master with chapters, readable captions and stereo audio. Provide a 1280 × 720 review MP4, alternate narration where available, SRT, offline player, poster, and portable ZIP. Use the [review helper](data.md) for the new file layout.
 3. Verify both files through full FFmpeg decoding with `-xerror -map 0:v -map 0:a -f null -`. Check runtime, expected frames, audio channels, chapters, subtitle boundaries and agreement of captions, timeline and final totals. Inspect encoded frames around key actions, the score reveal and final fade. Listen to the original calls, pronunciation, action effects and both outros.

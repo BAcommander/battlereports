@@ -1,6 +1,16 @@
 # Battle report handoff
 
-## Current handoff · Cut 27
+## Current handoff · Cut 28
+
+**40K in 10** · [Review the film](cut28/review/Review.html) · [Compare portraits](cut28/review/Portrait-check.png) · [Title, thumbnails and channel copy](cut28/launch/README.md) · [Rebuild](cut28/README.md)
+
+John flagged the Royal Warden at 00:14, Szeras at 00:44, the Jump Captain at 00:49 and the Ophydian Destroyers at 01:45. Their painted details were disappearing. Check the four shortcuts under **Review a moment**. The fix covers all twelve white-keyed roster photos, including repeated cards. Carry the [portrait checks](skills/ba-battle-report/references/finishing.md#protect-painted-details) into future reports.
+
+The selected 720p review travels with Git. Keep `work/cut28/final/Blood-Angels-vs-Necrons-Cut28-1080p.mp4` and its SRT together on the production machine. Preserve the native silent picture, isolated tracks and earlier input folder privately. Use `python cut28/delivery.py --native --pack` on that machine. For a fresh checkout omit `--native`. The approved master, 720p film and Cut 27 share the same encoded audio.
+
+The export passed the technical checks. Resolve the [publication checks](cut28/launch/README.md#before-publication) separately. Nothing has been published to YouTube.
+
+## Previous handoff · Cut 27
 
 [Master](cut27/review/Blood-Angels-vs-Necrons-Cut27.mp4) · [Review player](cut27/review/Review.html) · [Rebuild and checks](cut27/README.md) · [Source hashes](cut27/audio.json)
 
