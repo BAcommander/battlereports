@@ -1,8 +1,10 @@
-# Production lessons from Cuts 12–25
+# Production lessons from Cuts 12–26
 
 Use these decisions for future games. The times, armies, score and audio readings are specific to this example. Match the user's runtime and preserve previous versions.
 
 ## Review and reuse narration
+
+Follow [the Sawyer workflow](sawyer.md) for approved batches, interrupted generation, incremental previews and offline checks. Keep paid recording separate from script approval, editing and playback.
 
 - John selected Sawyer (voice ID `8dEUmyPMdDdK91vboYih`, `eleven_v4`, English) in the Grimdark mix. The darker sound is local processing after synthesis. Keep the clean takes. See `cut22/narration/grimdark.py` for the exact audition treatment and level matching.
 - Before paid generation, give John a complete editable script. Show existing player and unit calls in context. Keep these on their original tracks. Save edits, stable IDs, pronunciation notes and preserved wording. Wait for John's review and approval. A saved review alone never triggers a paid request.
@@ -16,7 +18,7 @@ Use these decisions for future games. The times, armies, score and audio reading
 - Preserve the original editor export. Verify its source revision, stable cue IDs and original text. Reconcile earlier drafts with later explicit corrections in a separate record. An old open tab may have missed an approved change. Respect any deliberate new wording or undo. Ask before changing a manual line when the intended wording is ambiguous.
 - Keep one resolved timeline for both local reads, the caption file, the on-screen text and the player. Fit around live dialogue and rolls. Listen to neighbouring lines together, especially sentences split over two cues. Check the radio pulses, music level during speech and the final fade after retiming. Keep film positions separate from the offsets inside reusable recordings.
 - A correction can affect several graphics. In Cut 23, “almost full strength” changed the map banner, side panel, tactical pause and review description. Inspect the rendered frames as well as the text data. Check the protected wording against all outputs.
-- Recompute the offline plan from the film's final wording before estimating new narration. Cut 23 replaced the opening and one mission line, leaving only N003 reusable from the four-line audition. For the latest edit, `python cut25/narration.py --json` checks the player, captions, audition, manual edits and cached takes. The Cut 24 changes affect N041 and N141. The Cut 25 sound repair keeps their timing. Keep credits paused until authorised. Test a fresh checkout with the 720p copy, including seeking, switching voices and exporting notes without a local master.
+- Recompute the offline plan from the film's final wording before estimating new narration. Cut 23 replaced the opening and one mission line, leaving only N003 reusable from the four-line audition. For the earlier Cut 25 handoff, `python cut25/narration.py --json` checks the player, captions, audition, manual edits and cached takes. The Cut 24 changes affect N041 and N141. The Cut 25 sound repair keeps their timing. Cut 26 subsequently corrected N024 and completed the voice pass. Use `cut26/full-timeline.json` and `cut26/verify26.py` for the finished film. Test a fresh checkout with the 720p copy, including seeking, switching voices and exporting notes without a local master.
 
 ## Match sound to visible action
 
@@ -24,6 +26,7 @@ Use these decisions for future games. The times, armies, score and audio reading
 - Put new attacks on a common timeline for animation and audio, as in `cut24/sync24.py`. Give melee a wind-up, a contact at the visible blow and a short decay. Separate a ranged weapon’s muzzle flash, travel time, impact and any casualty burst. Give different weapons distinct attacks and leave room for narration.
 - Check reused effects too. Trace calls that actually render, since models can disappear before the last scheduled attack. In `cut25/frames25.py` the Immortals fire four tracers and then three at another squad. Six inherited sounds bunched together and missed the second volley. Compare the effect log to the first visible frame of each launch and contact. Visible tracers can summarise many more dice.
 - For a sound-only correction, isolate the affected stem, preserve overlapping sounds, join in quiet handles and copy the existing video stream. Compare uncompressed audio outside the repair before lossy encoding. Check picture hashes, final peaks, subtitle times and a short in-context clip. Test the 720p player from a checkout without a master as well as the extracted ZIP.
+- Tie an arrival to the first visible marker and leave room for the radio response. An unexplained early bang may be an inherited armour sound. Inspect that stem before changing the music. For a scoring call, confirm the points, banner, portrait animation, VOX and next attack in order. See [the Cut 26 mix checks](sawyer.md#make-each-preview-sound-like-the-film).
 - Track wound totals from the last confirmed count through damage, saves and the finishing hit. Separate board-centre requirements from nearby objective circles. Mark inferred movement, retain unit identity and centre digits by their visible bounds. Prefer a steady painted-model close-up to shaky handheld footage at the sign-off.
 
 ## Cut 21 review

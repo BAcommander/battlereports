@@ -1,0 +1,1739 @@
+[
+  {
+    "id": "N001",
+    "scene": 1,
+    "kind": "Narration",
+    "title": "The opening",
+    "start": 0.358,
+    "end": 2.602,
+    "text": "Even the sons of Sanguinius…"
+  },
+  {
+    "id": "N002",
+    "scene": 1,
+    "kind": "Narration",
+    "title": "The opening",
+    "start": 3.162,
+    "end": 5.325,
+    "text": "must one day face Death."
+  },
+  {
+    "id": "N003",
+    "scene": 2,
+    "kind": "Narration",
+    "title": "Blood Angels vs Necrons",
+    "start": 6.43,
+    "end": 8.799,
+    "text": "Blood Angels versus Necrons."
+  },
+  {
+    "id": "N004",
+    "scene": 2,
+    "kind": "Narration",
+    "title": "Blood Angels vs Necrons",
+    "start": 8.875,
+    "end": 12.708333333333334,
+    "text": "Five rounds. Purge the Foe versus Take and Hold."
+  },
+  {
+    "id": "N005",
+    "scene": 3,
+    "kind": "Narration",
+    "title": "The mission",
+    "start": 13.14,
+    "end": 15.732,
+    "text": "Necrons score by holding objectives."
+  },
+  {
+    "id": "N006",
+    "scene": 3,
+    "kind": "Narration",
+    "title": "The mission",
+    "start": 15.92,
+    "end": 18.765,
+    "text": "The Angels need unit kills in their turn."
+  },
+  {
+    "id": "N007",
+    "scene": 4,
+    "kind": "Narration",
+    "title": "Blood Angels",
+    "start": 20.107,
+    "end": 23.948,
+    "text": "Five Chaplains lead the Blood Angels units into battle."
+  },
+  {
+    "id": "N008",
+    "scene": 4,
+    "kind": "Narration",
+    "title": "Blood Angels",
+    "start": 24.0,
+    "end": 26.875,
+    "text": "Six Sanguinary Guard take to the skies."
+  },
+  {
+    "id": "N009",
+    "scene": 4,
+    "kind": "Narration",
+    "title": "Blood Angels",
+    "start": 26.992,
+    "end": 30.359,
+    "text": "Two Outrider squads led by mounted Chaplains."
+  },
+  {
+    "id": "R001",
+    "scene": 4,
+    "kind": "Radio",
+    "title": "Blood Angels",
+    "start": 30.524,
+    "end": 32.934,
+    "text": "[OUTRIDER]  The Angels of Death ride to war!"
+  },
+  {
+    "id": "N010",
+    "scene": 5,
+    "kind": "Narration",
+    "title": "Necrons",
+    "start": 33.152,
+    "end": 36.438,
+    "text": "Andrew builds his Necrons around thirty Immortals."
+  },
+  {
+    "id": "N011",
+    "scene": 5,
+    "kind": "Narration",
+    "title": "Necrons",
+    "start": 36.583,
+    "end": 41.191,
+    "text": "Leave one Immortal standing, and the Reanimator can revive the unit."
+  },
+  {
+    "id": "N012",
+    "scene": 5,
+    "kind": "Narration",
+    "title": "Necrons",
+    "start": 41.34,
+    "end": 43.64,
+    "text": "The Nightbringer waits in reserve."
+  },
+  {
+    "id": "R002",
+    "scene": 5,
+    "kind": "Radio",
+    "title": "Necrons",
+    "start": 43.83,
+    "end": 45.65,
+    "text": "[IMMORTAL]  Your Immortals awake."
+  },
+  {
+    "id": "N013",
+    "scene": 6,
+    "kind": "Narration",
+    "title": "Deployment",
+    "start": 46.29,
+    "end": 49.795,
+    "text": "Both players start with ten points for a painted army."
+  },
+  {
+    "id": "N014",
+    "scene": 6,
+    "kind": "Narration",
+    "title": "Deployment",
+    "start": 49.998,
+    "end": 53.44,
+    "text": "Blood Angels to the north. Necrons to the south."
+  },
+  {
+    "id": "N015",
+    "scene": 6,
+    "kind": "Narration",
+    "title": "Deployment",
+    "start": 53.817,
+    "end": 59.358,
+    "text": "The Invader ATV guards the Blood Angels’ home objective, tucked behind the wall."
+  },
+  {
+    "id": "N016",
+    "scene": 7,
+    "kind": "Narration",
+    "title": "First claim",
+    "start": 59.503,
+    "end": 61.117,
+    "text": "Andrew goes first."
+  },
+  {
+    "id": "R003",
+    "scene": 7,
+    "kind": "Radio",
+    "title": "First claim",
+    "start": 61.623,
+    "end": 62.686,
+    "text": "[IMMORTAL]  We march."
+  },
+  {
+    "id": "N017",
+    "scene": 7,
+    "kind": "Narration",
+    "title": "First claim",
+    "start": 62.965,
+    "end": 66.175,
+    "text": "The Immortals spread out. Taking two ruins."
+  },
+  {
+    "id": "N018",
+    "scene": 7,
+    "kind": "Narration",
+    "title": "First claim",
+    "start": 66.433,
+    "end": 70.888,
+    "text": "Three points for a central objective before either side draws blood."
+  },
+  {
+    "id": "R004",
+    "scene": 8,
+    "kind": "Radio",
+    "title": "The opening",
+    "start": 71.053,
+    "end": 72.108,
+    "text": "[OUTRIDER]  Full speed!"
+  },
+  {
+    "id": "N019",
+    "scene": 8,
+    "kind": "Narration",
+    "title": "The opening",
+    "start": 72.273,
+    "end": 74.425,
+    "text": "John's bikes sweep down the right."
+  },
+  {
+    "id": "N020",
+    "scene": 8,
+    "kind": "Narration",
+    "title": "The opening",
+    "start": 74.56,
+    "end": 77.376,
+    "text": "The Ballistus Dreadnought advanced cautiously."
+  },
+  {
+    "id": "R005",
+    "scene": 8,
+    "kind": "Radio",
+    "title": "The opening",
+    "start": 77.541,
+    "end": 79.972,
+    "text": "[DREADNOUGHT]  Hear the voice of angels!"
+  },
+  {
+    "id": "N021",
+    "scene": 8,
+    "kind": "Narration",
+    "title": "The opening",
+    "start": 80.137,
+    "end": 83.215,
+    "text": "The Angels have not screened out the full deployment zone!"
+  },
+  {
+    "id": "N022",
+    "scene": 9,
+    "kind": "Narration",
+    "title": "The landing lane",
+    "start": 83.362,
+    "end": 86.69,
+    "text": "The Invader ATV chooses to hide behind the wall."
+  },
+  {
+    "id": "N023",
+    "scene": 9,
+    "kind": "Narration",
+    "title": "The landing lane",
+    "start": 86.841,
+    "end": 89.255,
+    "text": "Thus leaving the far corner wide open."
+  },
+  {
+    "id": "N024",
+    "scene": 10,
+    "kind": "Narration",
+    "title": "The breach",
+    "start": 89.402,
+    "end": 94.048,
+    "text": "Turn 2: Holding two objectives gives Andrew ten points for Take and Hold."
+  },
+  {
+    "id": "N025",
+    "scene": 10,
+    "kind": "Narration",
+    "title": "The breach",
+    "start": 94.201,
+    "end": 97.516,
+    "text": "Behind the Angels’ lines, something ancient stirs."
+  },
+  {
+    "id": "N026",
+    "scene": 10,
+    "kind": "Narration",
+    "title": "The breach",
+    "start": 97.669,
+    "end": 99.775,
+    "text": "A fragment of a murdered god."
+  },
+  {
+    "id": "N027",
+    "scene": 10,
+    "kind": "Narration",
+    "title": "The breach",
+    "start": 100.046,
+    "end": 101.375,
+    "text": "The Nightbringer."
+  },
+  {
+    "id": "R006",
+    "scene": 10,
+    "kind": "Radio",
+    "title": "The breach",
+    "start": 101.651,
+    "end": 103.216,
+    "text": "[DREADNOUGHT]  Multiple enemies!"
+  },
+  {
+    "id": "N028",
+    "scene": 10,
+    "kind": "Narration",
+    "title": "The breach",
+    "start": 103.381,
+    "end": 107.454,
+    "text": "Three Ophydian Destroyers follow, burrowing up through the ground."
+  },
+  {
+    "id": "N029",
+    "scene": 10,
+    "kind": "Narration",
+    "title": "The breach",
+    "start": 107.613,
+    "end": 111.784,
+    "text": "The ATV is their charge target, eight point one inches away."
+  },
+  {
+    "id": "N030",
+    "scene": 11,
+    "kind": "Narration",
+    "title": "The hammer squad",
+    "start": 112.19,
+    "end": 114.557,
+    "text": "John answers with Rapid Ingress."
+  },
+  {
+    "id": "N031",
+    "scene": 12,
+    "kind": "Narration",
+    "title": "Rapid Ingress",
+    "start": 115.12,
+    "end": 119.48,
+    "text": "Five Assault Terminators with Thunder Hammers, led by a Chaplain."
+  },
+  {
+    "id": "R007",
+    "scene": 12,
+    "kind": "Radio",
+    "title": "Rapid Ingress",
+    "start": 119.958,
+    "end": 121.998,
+    "text": "[TERMINATOR]  We are death, come among you."
+  },
+  {
+    "id": "N032",
+    "scene": 12,
+    "kind": "Narration",
+    "title": "Rapid Ingress",
+    "start": 122.31,
+    "end": 125.107,
+    "text": "Twelve point one inches from the Nightbringer."
+  },
+  {
+    "id": "N033",
+    "scene": 12,
+    "kind": "Narration",
+    "title": "Rapid Ingress",
+    "start": 125.65,
+    "end": 128.214,
+    "text": "Just beyond maximum charge range."
+  },
+  {
+    "id": "N034",
+    "scene": 13,
+    "kind": "Narration",
+    "title": "First blood",
+    "start": 128.406,
+    "end": 131.17,
+    "text": "The Nightbringer shoots two Terminators dead."
+  },
+  {
+    "id": "N035",
+    "scene": 13,
+    "kind": "Narration",
+    "title": "First blood",
+    "start": 131.305,
+    "end": 133.005,
+    "text": "He charges the Ballistus."
+  },
+  {
+    "id": "N036",
+    "scene": 13,
+    "kind": "Narration",
+    "title": "First blood",
+    "start": 133.146,
+    "end": 136.195,
+    "text": "The Dreadnought stands no chance against his Scythe."
+  },
+  {
+    "id": "R008",
+    "scene": 13,
+    "kind": "Radio",
+    "title": "First blood",
+    "start": 136.352,
+    "end": 137.769,
+    "text": "[DREADNOUGHT]  Under melee assault!"
+  },
+  {
+    "id": "N037",
+    "scene": 13,
+    "kind": "Narration",
+    "title": "First blood",
+    "start": 137.934,
+    "end": 142.646,
+    "text": "The Destroyers also make their nine-inch charge, dealing four wounds to the ATV!"
+  },
+  {
+    "id": "R009",
+    "scene": 14,
+    "kind": "Radio",
+    "title": "Heroic Intervention",
+    "start": 142.811,
+    "end": 144.827,
+    "text": "[CHAPLAIN]  Emperor, guide my blows!"
+  },
+  {
+    "id": "N038",
+    "scene": 14,
+    "kind": "Narration",
+    "title": "Heroic Intervention",
+    "start": 144.992,
+    "end": 148.556,
+    "text": "Blood Angels spend one command point for Heroic Intervention."
+  },
+  {
+    "id": "N039",
+    "scene": 14,
+    "kind": "Narration",
+    "title": "Heroic Intervention",
+    "start": 148.706,
+    "end": 152.205,
+    "text": "The Bike Chaplain kills all three destroyers on the counter-attack."
+  },
+  {
+    "id": "R010",
+    "scene": 14,
+    "kind": "Radio",
+    "title": "Heroic Intervention",
+    "start": 152.37,
+    "end": 153.702,
+    "text": "[CHAPLAIN]  None shall stand!"
+  },
+  {
+    "id": "N040",
+    "scene": 14,
+    "kind": "Narration",
+    "title": "Heroic Intervention",
+    "start": 153.828,
+    "end": 157.105,
+    "text": "A solid turn two puts Andrew on thirty-four points."
+  },
+  {
+    "id": "R011",
+    "scene": 15,
+    "kind": "Radio",
+    "title": "Two fronts",
+    "start": 157.233,
+    "end": 159.252,
+    "text": "[OUTRIDER]  Scythe down the undying!"
+  },
+  {
+    "id": "N041",
+    "scene": 15,
+    "kind": "Narration",
+    "title": "Two fronts",
+    "start": 159.42,
+    "end": 162.807,
+    "text": "John starts Turn 2 by calling Assault Doctrine"
+  },
+  {
+    "id": "N042",
+    "scene": 15,
+    "kind": "Narration",
+    "title": "Two fronts",
+    "start": 162.95,
+    "end": 166.745,
+    "text": "The Sanguinary Guard race eighteen inches towards Andrew’s home."
+  },
+  {
+    "id": "R012",
+    "scene": 15,
+    "kind": "Radio",
+    "title": "Two fronts",
+    "start": 166.91,
+    "end": 168.531,
+    "text": "[SANGUINARY GUARD]  On wings of fire!"
+  },
+  {
+    "id": "N043",
+    "scene": 16,
+    "kind": "Narration",
+    "title": "The target",
+    "start": 168.696,
+    "end": 172.714,
+    "text": "John spends a command point for Sustained Hits on the Thunderstrike."
+  },
+  {
+    "id": "N044",
+    "scene": 17,
+    "kind": "Narration",
+    "title": "Fire in the ruins",
+    "start": 172.859,
+    "end": 176.988,
+    "text": "The Thunderstrike strips seven wounds from the Nightbringer. Nine left."
+  },
+  {
+    "id": "N045",
+    "scene": 17,
+    "kind": "Narration",
+    "title": "Fire in the ruins",
+    "start": 177.133,
+    "end": 180.889,
+    "text": "The Inceptors Overcharged plasma takes only one more."
+  },
+  {
+    "id": "N046",
+    "scene": 17,
+    "kind": "Narration",
+    "title": "Fire in the ruins",
+    "start": 181.032,
+    "end": 186.107,
+    "text": "Vanguard Veterans charge alongside the remaining Terminators and their Chaplain."
+  },
+  {
+    "id": "R013",
+    "scene": 17,
+    "kind": "Radio",
+    "title": "Fire in the ruins",
+    "start": 186.272,
+    "end": 187.275,
+    "text": "[TERMINATOR]  Charge!"
+  },
+  {
+    "id": "N047",
+    "scene": 18,
+    "kind": "Narration",
+    "title": "Nine hammers",
+    "start": 187.44,
+    "end": 189.346,
+    "text": "Nine thunder hammer attacks."
+  },
+  {
+    "id": "T001",
+    "scene": 18,
+    "kind": "Table",
+    "title": "Nine hammers",
+    "start": 189.526,
+    "end": 192.916,
+    "text": "[JOHN] [Dice roll]"
+  },
+  {
+    "id": "T002",
+    "scene": 18,
+    "kind": "Table",
+    "title": "Nine hammers",
+    "start": 192.916,
+    "end": 194.326,
+    "text": "[JOHN] Six hits."
+  },
+  {
+    "id": "N048",
+    "scene": 18,
+    "kind": "Narration",
+    "title": "Nine hammers",
+    "start": 194.501,
+    "end": 196.93,
+    "text": "Again, only One wound gets through."
+  },
+  {
+    "id": "N049",
+    "scene": 18,
+    "kind": "Narration",
+    "title": "Nine hammers",
+    "start": 197.08,
+    "end": 198.779,
+    "text": "The Chaplain swings next,"
+  },
+  {
+    "id": "N050",
+    "scene": 19,
+    "kind": "Narration",
+    "title": "The interrupt",
+    "start": 198.905,
+    "end": 201.829,
+    "text": "but the Nightbringer survives on three wounds."
+  },
+  {
+    "id": "T003",
+    "scene": 20,
+    "kind": "Table",
+    "title": "Who strikes next?",
+    "start": 202.14,
+    "end": 203.76,
+    "text": "[TABLE] You want to interrupt?"
+  },
+  {
+    "id": "T004",
+    "scene": 20,
+    "kind": "Table",
+    "title": "Who strikes next?",
+    "start": 203.88,
+    "end": 205.49,
+    "text": "[TABLE] You keeping the Nightbringer alive?"
+  },
+  {
+    "id": "T005",
+    "scene": 20,
+    "kind": "Table",
+    "title": "Who strikes next?",
+    "start": 205.5,
+    "end": 207.54,
+    "text": "[TABLE] Yeah, I’m absolutely interrupting the Nightbringer."
+  },
+  {
+    "id": "N051",
+    "scene": 21,
+    "kind": "Narration",
+    "title": "The interrupt",
+    "start": 207.745,
+    "end": 211.733,
+    "text": "Two command points, Counter Offensive into the Vanguard Veterans."
+  },
+  {
+    "id": "N052",
+    "scene": 21,
+    "kind": "Narration",
+    "title": "The interrupt",
+    "start": 211.871,
+    "end": 213.921,
+    "text": "The Nightbringer cuts down three."
+  },
+  {
+    "id": "N053",
+    "scene": 21,
+    "kind": "Narration",
+    "title": "The interrupt",
+    "start": 214.061,
+    "end": 217.84,
+    "text": "Only two get to fight. Again taking only 1 wound."
+  },
+  {
+    "id": "N054",
+    "scene": 22,
+    "kind": "Narration",
+    "title": "The last few",
+    "start": 217.98,
+    "end": 220.874,
+    "text": "On the left, the Sanguinary Guard pile in."
+  },
+  {
+    "id": "N055",
+    "scene": 22,
+    "kind": "Narration",
+    "title": "The last few",
+    "start": 221.019,
+    "end": 224.255,
+    "text": "They cut through the Immortals. A handful survive."
+  },
+  {
+    "id": "N056",
+    "scene": 22,
+    "kind": "Narration",
+    "title": "The last few",
+    "start": 224.416,
+    "end": 228.763,
+    "text": "John hasn't wiped out a single unit. Nothing for Purge the Foe."
+  },
+  {
+    "id": "N057",
+    "scene": 23,
+    "kind": "Narration",
+    "title": "Insane Bravery",
+    "start": 229.279,
+    "end": 230.983,
+    "text": "Andrew's third turn."
+  },
+  {
+    "id": "N058",
+    "scene": 23,
+    "kind": "Narration",
+    "title": "Insane Bravery",
+    "start": 231.128,
+    "end": 236.021,
+    "text": "One command point for Insane Bravery. The Immortals pass Battle-shock."
+  },
+  {
+    "id": "N059",
+    "scene": 23,
+    "kind": "Narration",
+    "title": "Insane Bravery",
+    "start": 236.185,
+    "end": 240.97,
+    "text": "They can reanimate before scoring. The Reanimator adds a second die."
+  },
+  {
+    "id": "T006",
+    "scene": 24,
+    "kind": "Table",
+    "title": "They rise again",
+    "start": 241.83,
+    "end": 244.97,
+    "text": "[ANDREW] So it's two D3 for the Immortals."
+  },
+  {
+    "id": "T007",
+    "scene": 24,
+    "kind": "Table",
+    "title": "They rise again",
+    "start": 244.97,
+    "end": 245.86,
+    "text": "[ANDREW] Gives them three…"
+  },
+  {
+    "id": "T008",
+    "scene": 24,
+    "kind": "Table",
+    "title": "They rise again",
+    "start": 245.86,
+    "end": 247.18,
+    "text": "[ANDREW] Five guys back."
+  },
+  {
+    "id": "N060",
+    "scene": 24,
+    "kind": "Narration",
+    "title": "They rise again",
+    "start": 247.355,
+    "end": 249.55,
+    "text": "That secures fifteen for Andrew."
+  },
+  {
+    "id": "N061",
+    "scene": 24,
+    "kind": "Narration",
+    "title": "They rise again",
+    "start": 249.695,
+    "end": 253.508,
+    "text": "The resurrection orb and Reanimator restore eight more wounds."
+  },
+  {
+    "id": "N062",
+    "scene": 25,
+    "kind": "Narration",
+    "title": "The trap closes",
+    "start": 253.651,
+    "end": 257.055,
+    "text": "The centre Immortal unit is back to almost full strength."
+  },
+  {
+    "id": "N063",
+    "scene": 26,
+    "kind": "Narration",
+    "title": "The cost of a survivor",
+    "start": 257.194,
+    "end": 261.003,
+    "text": "John's Outriders are now horribly exposed in the center, and "
+  },
+  {
+    "id": "N064",
+    "scene": 26,
+    "kind": "Narration",
+    "title": "The cost of a survivor",
+    "start": 261.108,
+    "end": 263.051,
+    "text": "face the whole firing line."
+  },
+  {
+    "id": "N065",
+    "scene": 27,
+    "kind": "Narration",
+    "title": "The trap closes",
+    "start": 263.186,
+    "end": 266.538,
+    "text": "The Royal Warden lets the Immortals fall back and shoot."
+  },
+  {
+    "id": "R014",
+    "scene": 27,
+    "kind": "Radio",
+    "title": "The trap closes",
+    "start": 266.703,
+    "end": 268.228,
+    "text": "[IMMORTAL]  They shall be dust."
+  },
+  {
+    "id": "N066",
+    "scene": 27,
+    "kind": "Narration",
+    "title": "The trap closes",
+    "start": 268.393,
+    "end": 272.68,
+    "text": "The Outriders and their Chaplain fall. Five for Assassination."
+  },
+  {
+    "id": "N067",
+    "scene": 28,
+    "kind": "Narration",
+    "title": "The intervention",
+    "start": 272.85,
+    "end": 276.433,
+    "text": "John spends two command points on Heroic Intervention."
+  },
+  {
+    "id": "N068",
+    "scene": 28,
+    "kind": "Narration",
+    "title": "The intervention",
+    "start": 276.578,
+    "end": 279.912,
+    "text": "The Sanguinary Guard attempt to leap back into the Fray!"
+  },
+  {
+    "id": "T009",
+    "scene": 28,
+    "kind": "Table",
+    "title": "The intervention",
+    "start": 280.092,
+    "end": 282.402,
+    "text": "[JOHN] And it is…"
+  },
+  {
+    "id": "T010",
+    "scene": 28,
+    "kind": "Table",
+    "title": "The intervention",
+    "start": 282.402,
+    "end": 284.192,
+    "text": "[JOHN] An eight. They love it."
+  },
+  {
+    "id": "N069",
+    "scene": 28,
+    "kind": "Narration",
+    "title": "The intervention",
+    "start": 284.367,
+    "end": 287.303,
+    "text": "Thirsty for blood, the Guard surge forward."
+  },
+  {
+    "id": "N070",
+    "scene": 28,
+    "kind": "Narration",
+    "title": "The intervention",
+    "start": 287.448,
+    "end": 291.791,
+    "text": "The favourite Sons of the Emperor, they cut down all Necrons on this objective. "
+  },
+  {
+    "id": "N071",
+    "scene": 29,
+    "kind": "Narration",
+    "title": "The last chance",
+    "start": 291.956,
+    "end": 294.556,
+    "text": "Five points for A Grievous Blow."
+  },
+  {
+    "id": "R015",
+    "scene": 29,
+    "kind": "Radio",
+    "title": "The last chance",
+    "start": 294.721,
+    "end": 297.004,
+    "text": "[TERMINATOR]  The abomination shall be brought low!"
+  },
+  {
+    "id": "N072",
+    "scene": 29,
+    "kind": "Narration",
+    "title": "The last chance",
+    "start": 297.153,
+    "end": 299.587,
+    "text": "Three wounds left on the Nightbringer."
+  },
+  {
+    "id": "N073",
+    "scene": 29,
+    "kind": "Narration",
+    "title": "The last chance",
+    "start": 299.738,
+    "end": 303.025,
+    "text": "The Chaplain makes five attacks. All five hit."
+  },
+  {
+    "id": "N074",
+    "scene": 29,
+    "kind": "Narration",
+    "title": "The last chance",
+    "start": 303.203,
+    "end": 305.042,
+    "text": "Four saves for Andrew."
+  },
+  {
+    "id": "T011",
+    "scene": 30,
+    "kind": "Table",
+    "title": "The shard falls",
+    "start": 305.83,
+    "end": 307.54,
+    "text": "[TABLE] [Dice roll]"
+  },
+  {
+    "id": "T012",
+    "scene": 30,
+    "kind": "Table",
+    "title": "The shard falls",
+    "start": 307.54,
+    "end": 310.54,
+    "text": "[TABLE] Oh, four ones! There we go, come on!"
+  },
+  {
+    "id": "T013",
+    "scene": 30,
+    "kind": "Table",
+    "title": "The shard falls",
+    "start": 310.54,
+    "end": 312.4,
+    "text": "[TABLE] Five ups."
+  },
+  {
+    "id": "T014",
+    "scene": 30,
+    "kind": "Table",
+    "title": "The shard falls",
+    "start": 312.4,
+    "end": 313.48,
+    "text": "[TABLE] Dead."
+  },
+  {
+    "id": "N075",
+    "scene": 30,
+    "kind": "Narration",
+    "title": "The shard falls",
+    "start": 314.08,
+    "end": 318.119,
+    "text": "Blood Angels make two kills during the Necrons turn. No Purge points."
+  },
+  {
+    "id": "N076",
+    "scene": 30,
+    "kind": "Narration",
+    "title": "The shard falls",
+    "start": 318.259,
+    "end": 321.56,
+    "text": "John’s still well behind as he starts his third turn."
+  },
+  {
+    "id": "N077",
+    "scene": 31,
+    "kind": "Narration",
+    "title": "Caught in the open",
+    "start": 321.705,
+    "end": 326.804,
+    "text": "The Vanguard Veterans & Sanguinary guard converge to engage the Immortals in the centre."
+  },
+  {
+    "id": "R016",
+    "scene": 31,
+    "kind": "Radio",
+    "title": "Caught in the open",
+    "start": 326.969,
+    "end": 328.745,
+    "text": "[IMMORTAL]  Their armour means nothing."
+  },
+  {
+    "id": "N078",
+    "scene": 31,
+    "kind": "Narration",
+    "title": "Caught in the open",
+    "start": 328.91,
+    "end": 331.88,
+    "text": "Overwatch! Twenty shots but only four hits."
+  },
+  {
+    "id": "N079",
+    "scene": 31,
+    "kind": "Narration",
+    "title": "Caught in the open",
+    "start": 332.023,
+    "end": 334.021,
+    "text": "One Vanguard Veteran falls."
+  },
+  {
+    "id": "N080",
+    "scene": 32,
+    "kind": "Narration",
+    "title": "A fresh target",
+    "start": 334.171,
+    "end": 337.451,
+    "text": "Another command point for Sustained Hits on the Thunderstrike."
+  },
+  {
+    "id": "R017",
+    "scene": 32,
+    "kind": "Radio",
+    "title": "A fresh target",
+    "start": 337.616,
+    "end": 339.032,
+    "text": "[OUTRIDER]  Death to the xenos!"
+  },
+  {
+    "id": "N081",
+    "scene": 32,
+    "kind": "Narration",
+    "title": "A fresh target",
+    "start": 339.197,
+    "end": 342.74,
+    "text": "The Outriders’ twin-linked bolters finish the Nekrosor."
+  },
+  {
+    "id": "T015",
+    "scene": 33,
+    "kind": "Table",
+    "title": "First Purge",
+    "start": 342.92,
+    "end": 345.11,
+    "text": "[TABLE] Is that your first kill in your turn?"
+  },
+  {
+    "id": "T016",
+    "scene": 33,
+    "kind": "Table",
+    "title": "First Purge",
+    "start": 345.11,
+    "end": 346.55,
+    "text": "[TABLE] Yeah. Yeah, it will be. Congrats."
+  },
+  {
+    "id": "T017",
+    "scene": 33,
+    "kind": "Table",
+    "title": "First Purge",
+    "start": 346.55,
+    "end": 349.84,
+    "text": "[TABLE] Three points! Purge the Foe. We’re finally doing it!"
+  },
+  {
+    "id": "N082",
+    "scene": 33,
+    "kind": "Narration",
+    "title": "First Purge",
+    "start": 350.015,
+    "end": 354.052,
+    "text": "Five for Assassination. Five more for Plunder from the Inceptors."
+  },
+  {
+    "id": "N083",
+    "scene": 33,
+    "kind": "Narration",
+    "title": "First Purge",
+    "start": 354.198,
+    "end": 355.68,
+    "text": "Just one point in it."
+  },
+  {
+    "id": "N084",
+    "scene": 34,
+    "kind": "Narration",
+    "title": "Into the centre",
+    "start": 355.82,
+    "end": 357.516,
+    "text": "The Land Speeder swings left."
+  },
+  {
+    "id": "N085",
+    "scene": 34,
+    "kind": "Narration",
+    "title": "Into the centre",
+    "start": 357.635,
+    "end": 361.108,
+    "text": "Sanguinary Guard and Vanguard Veterans charge the Immortals."
+  },
+  {
+    "id": "R018",
+    "scene": 34,
+    "kind": "Radio",
+    "title": "Into the centre",
+    "start": 361.244,
+    "end": 362.364,
+    "text": "[CHAPLAIN]  Slay them!"
+  },
+  {
+    "id": "N086",
+    "scene": 34,
+    "kind": "Narration",
+    "title": "Into the centre",
+    "start": 362.529,
+    "end": 366.912,
+    "text": "Andrew pays a CP for a four-plus invulnerable save on the Immortal pack."
+  },
+  {
+    "id": "N087",
+    "scene": 35,
+    "kind": "Narration",
+    "title": "One wound",
+    "start": 367.045,
+    "end": 368.813,
+    "text": "Thirteen dead Necrons."
+  },
+  {
+    "id": "N088",
+    "scene": 35,
+    "kind": "Narration",
+    "title": "One wound",
+    "start": 368.953,
+    "end": 371.703,
+    "text": "Just the Plasmancer survives, on one wound."
+  },
+  {
+    "id": "N089",
+    "scene": 35,
+    "kind": "Narration",
+    "title": "One wound",
+    "start": 371.831,
+    "end": 375.22,
+    "text": "Twenty-nine points. John surges into a two point lead!"
+  },
+  {
+    "id": "N090",
+    "scene": 36,
+    "kind": "Narration",
+    "title": "Burrowing in",
+    "start": 375.354,
+    "end": 380.055,
+    "text": "Andrew's fourth turn. More Ophydian Destroyers burrow onto John's home objective."
+  },
+  {
+    "id": "N091",
+    "scene": 36,
+    "kind": "Narration",
+    "title": "Burrowing in",
+    "start": 380.185,
+    "end": 382.231,
+    "text": "The ATV fires Overwatch."
+  },
+  {
+    "id": "N092",
+    "scene": 36,
+    "kind": "Narration",
+    "title": "Burrowing in",
+    "start": 382.36,
+    "end": 384.934,
+    "text": "The multi-melta needs sixes. No hits."
+  },
+  {
+    "id": "N093",
+    "scene": 36,
+    "kind": "Narration",
+    "title": "Burrowing in",
+    "start": 385.06,
+    "end": 388.536,
+    "text": "Now Andrew moves the third Immortal unit into firing range."
+  },
+  {
+    "id": "N094",
+    "scene": 37,
+    "kind": "Narration",
+    "title": "Exposed",
+    "start": 388.669,
+    "end": 391.212,
+    "text": "Five Sanguinary Guard stand exposed."
+  },
+  {
+    "id": "R019",
+    "scene": 37,
+    "kind": "Radio",
+    "title": "Exposed",
+    "start": 391.347,
+    "end": 392.22,
+    "text": "[IMMORTAL]  We fire."
+  },
+  {
+    "id": "N095",
+    "scene": 37,
+    "kind": "Narration",
+    "title": "Exposed",
+    "start": 392.385,
+    "end": 397.98,
+    "text": "Fifteen damage. Eleven damage kills the Sanguinary Guard. Four wounds splash onto the Captain."
+  },
+  {
+    "id": "N096",
+    "scene": 37,
+    "kind": "Narration",
+    "title": "Exposed",
+    "start": 398.102,
+    "end": 399.323,
+    "text": "Two wounds left."
+  },
+  {
+    "id": "N097",
+    "scene": 38,
+    "kind": "Narration",
+    "title": "The last two",
+    "start": 399.445,
+    "end": 403.461,
+    "text": "The Tomb Crawlers shoot and the Captain dies, the squad is wiped out."
+  },
+  {
+    "id": "N098",
+    "scene": 38,
+    "kind": "Narration",
+    "title": "The last two",
+    "start": 403.583,
+    "end": 406.459,
+    "text": "The Red Thirst grips the surviving Blood Angels."
+  },
+  {
+    "id": "N099",
+    "scene": 39,
+    "kind": "Narration",
+    "title": "Forward Position",
+    "start": 406.59,
+    "end": 410.065,
+    "text": "Engage and No Prisoners take Andrew to sixty-six."
+  },
+  {
+    "id": "N100",
+    "scene": 39,
+    "kind": "Narration",
+    "title": "Forward Position",
+    "start": 410.189,
+    "end": 413.669,
+    "text": "Forward Position adds five. He's back to thirteen ahead."
+  },
+  {
+    "id": "R020",
+    "scene": 39,
+    "kind": "Radio",
+    "title": "Forward Position",
+    "start": 413.81,
+    "end": 414.538,
+    "text": "[TERMINATOR]  Forward!"
+  },
+  {
+    "id": "N101",
+    "scene": 39,
+    "kind": "Narration",
+    "title": "Forward Position",
+    "start": 414.703,
+    "end": 417.926,
+    "text": "On the left flank, the Blood Angels are unchallenged."
+  },
+  {
+    "id": "N102",
+    "scene": 40,
+    "kind": "Narration",
+    "title": "Behind the lines",
+    "start": 418.071,
+    "end": 421.556,
+    "text": "John’s second pack of Outriders races down this flank."
+  },
+  {
+    "id": "N103",
+    "scene": 40,
+    "kind": "Narration",
+    "title": "Behind the lines",
+    "start": 421.701,
+    "end": 425.094,
+    "text": "The Vanguard Veterans charge again. Szeras falls."
+  },
+  {
+    "id": "N104",
+    "scene": 40,
+    "kind": "Narration",
+    "title": "Behind the lines",
+    "start": 425.239,
+    "end": 428.252,
+    "text": "Inceptors drop onto Andrew's home objective."
+  },
+  {
+    "id": "N105",
+    "scene": 40,
+    "kind": "Narration",
+    "title": "Behind the lines",
+    "start": 428.399,
+    "end": 430.704,
+    "text": "They hold their fire and stay hidden."
+  },
+  {
+    "id": "N106",
+    "scene": 41,
+    "kind": "Narration",
+    "title": "The turnaround",
+    "start": 430.853,
+    "end": 433.877,
+    "text": "Scoring 3 for Behind Enemy Lines."
+  },
+  {
+    "id": "N107",
+    "scene": 41,
+    "kind": "Narration",
+    "title": "The turnaround",
+    "start": 434.022,
+    "end": 437.494,
+    "text": "Adding points from Johns kills and the objectives he holds."
+  },
+  {
+    "id": "N108",
+    "scene": 41,
+    "kind": "Narration",
+    "title": "The turnaround",
+    "start": 437.636,
+    "end": 440.028,
+    "text": "Twenty-one points in a single turn."
+  },
+  {
+    "id": "N109",
+    "scene": 41,
+    "kind": "Narration",
+    "title": "The turnaround",
+    "start": 440.17,
+    "end": 442.765,
+    "text": "Blood Angels are back to eight points ahead."
+  },
+  {
+    "id": "N110",
+    "scene": 42,
+    "kind": "Narration",
+    "title": "The redraw",
+    "start": 442.92,
+    "end": 447.521,
+    "text": "Andrew's fifth turn. A command point buys a redraw on a secondary mission."
+  },
+  {
+    "id": "N111",
+    "scene": 42,
+    "kind": "Narration",
+    "title": "The redraw",
+    "start": 447.669,
+    "end": 450.333,
+    "text": "The new card is Burden of Trust."
+  },
+  {
+    "id": "N112",
+    "scene": 42,
+    "kind": "Narration",
+    "title": "The redraw",
+    "start": 450.49,
+    "end": 454.886,
+    "text": "He assigns the Command Barge and Reanimator to guard objectives."
+  },
+  {
+    "id": "N113",
+    "scene": 43,
+    "kind": "Narration",
+    "title": "The last hold",
+    "start": 455.162,
+    "end": 460.743,
+    "text": "The Immortals move towards the centre. Their fire wipes out one Vanguard Veteran squad."
+  },
+  {
+    "id": "N114",
+    "scene": 43,
+    "kind": "Narration",
+    "title": "The last hold",
+    "start": 460.888,
+    "end": 466.727,
+    "text": "Only a Chaplain survives in the other. He's the charge target Andrew needs to reach the centre."
+  },
+  {
+    "id": "N115",
+    "scene": 44,
+    "kind": "Narration",
+    "title": "Six behind",
+    "start": 467.17,
+    "end": 470.082,
+    "text": "Centre Ground puts Andrew on eighty-five."
+  },
+  {
+    "id": "N116",
+    "scene": 44,
+    "kind": "Narration",
+    "title": "Six behind",
+    "start": 470.32,
+    "end": 473.74,
+    "text": "Four points from Burden of Trust hang in the balance."
+  },
+  {
+    "id": "N117",
+    "scene": 44,
+    "kind": "Narration",
+    "title": "Six behind",
+    "start": 474.016,
+    "end": 478.01,
+    "text": "John lifts the Inceptors and draws his last two cards."
+  },
+  {
+    "id": "N118",
+    "scene": 45,
+    "kind": "Narration",
+    "title": "Two ways in",
+    "start": 479.12,
+    "end": 481.429,
+    "text": "Two cards. Opposite edges."
+  },
+  {
+    "id": "N119",
+    "scene": 45,
+    "kind": "Narration",
+    "title": "Two ways in",
+    "start": 481.639,
+    "end": 484.316,
+    "text": "The left flank is wide open for the bikes."
+  },
+  {
+    "id": "N120",
+    "scene": 46,
+    "kind": "Narration",
+    "title": "Opposite edges",
+    "start": 484.461,
+    "end": 487.6,
+    "text": "John needs eleven points to guarantee victory."
+  },
+  {
+    "id": "N121",
+    "scene": 46,
+    "kind": "Narration",
+    "title": "Opposite edges",
+    "start": 487.745,
+    "end": 490.661,
+    "text": "The Outriders become the Beacon, and head south."
+  },
+  {
+    "id": "R021",
+    "scene": 46,
+    "kind": "Radio",
+    "title": "Opposite edges",
+    "start": 490.826,
+    "end": 492.107,
+    "text": "[OUTRIDER]  Objective locked."
+  },
+  {
+    "id": "N122",
+    "scene": 46,
+    "kind": "Narration",
+    "title": "Opposite edges",
+    "start": 492.272,
+    "end": 494.777,
+    "text": "Inceptors drop opposite for Outflank."
+  },
+  {
+    "id": "N123",
+    "scene": 46,
+    "kind": "Narration",
+    "title": "Opposite edges",
+    "start": 494.923,
+    "end": 498.019,
+    "text": "Five each. Ten points take John to eighty-nine."
+  },
+  {
+    "id": "N124",
+    "scene": 47,
+    "kind": "Narration",
+    "title": "One point short",
+    "start": 498.22,
+    "end": 500.852,
+    "text": "Andrew still has four points pending."
+  },
+  {
+    "id": "N125",
+    "scene": 47,
+    "kind": "Narration",
+    "title": "One point short",
+    "start": 501.225,
+    "end": 502.956,
+    "text": "That would tie the game."
+  },
+  {
+    "id": "N126",
+    "scene": 47,
+    "kind": "Narration",
+    "title": "One point short",
+    "start": 503.11,
+    "end": 504.756,
+    "text": "John needs one more."
+  },
+  {
+    "id": "N127",
+    "scene": 48,
+    "kind": "Narration",
+    "title": "Three objectives",
+    "start": 505.045,
+    "end": 508.182,
+    "text": "John holds the left flank, the central ruins…"
+  },
+  {
+    "id": "N128",
+    "scene": 48,
+    "kind": "Narration",
+    "title": "Three objectives",
+    "start": 508.286,
+    "end": 510.38,
+    "text": "and Andrew’s home objective."
+  },
+  {
+    "id": "N129",
+    "scene": 49,
+    "kind": "Narration",
+    "title": "Final score",
+    "start": 511.04,
+    "end": 514.923,
+    "text": "That caps his primary, even if the last Destroyer survives."
+  },
+  {
+    "id": "N130",
+    "scene": 49,
+    "kind": "Narration",
+    "title": "Final score",
+    "start": 515.241,
+    "end": 517.946,
+    "text": "Four for Andrew's Burden of Trust."
+  },
+  {
+    "id": "N131",
+    "scene": 49,
+    "kind": "Narration",
+    "title": "Final score",
+    "start": 518.111,
+    "end": 521.138,
+    "text": "Blood Angels win, ninety-five to eighty-nine."
+  },
+  {
+    "id": "R022",
+    "scene": 50,
+    "kind": "Radio",
+    "title": "The cost of the gap",
+    "start": 521.303,
+    "end": 523.026,
+    "text": "[BLOOD ANGELS]  Victory! For the Blood!"
+  },
+  {
+    "id": "N132",
+    "scene": 50,
+    "kind": "Narration",
+    "title": "The cost of the gap",
+    "start": 523.191,
+    "end": 528.486,
+    "text": "Tucking the ATV so deep into cover left a gap in John’s deployment zone."
+  },
+  {
+    "id": "N133",
+    "scene": 50,
+    "kind": "Narration",
+    "title": "The cost of the gap",
+    "start": 528.631,
+    "end": 531.954,
+    "text": "The Nightbringer took a Dreadnought and two Terminators."
+  },
+  {
+    "id": "N134",
+    "scene": 50,
+    "kind": "Narration",
+    "title": "The cost of the gap",
+    "start": 532.17,
+    "end": 535.783,
+    "text": "Screening that corner could have made for a very different game."
+  },
+  {
+    "id": "N135",
+    "scene": 51,
+    "kind": "Narration",
+    "title": "What if?",
+    "start": 536.242,
+    "end": 538.897,
+    "text": "Move the ATV a little further out."
+  },
+  {
+    "id": "N136",
+    "scene": 51,
+    "kind": "Narration",
+    "title": "What if?",
+    "start": 539.345,
+    "end": 543.193,
+    "text": "It risks more fire, but it could deny that landing."
+  },
+  {
+    "id": "T018",
+    "scene": 52,
+    "kind": "Table",
+    "title": "The alternative landing",
+    "start": 544.21,
+    "end": 547.36,
+    "text": "[TABLE] I think the Nightbringer was the wrong call in that corner."
+  },
+  {
+    "id": "T019",
+    "scene": 52,
+    "kind": "Table",
+    "title": "The alternative landing",
+    "start": 547.37,
+    "end": 547.59,
+    "text": "[TABLE] Yeah."
+  },
+  {
+    "id": "T020",
+    "scene": 52,
+    "kind": "Table",
+    "title": "The alternative landing",
+    "start": 548.48,
+    "end": 550.8,
+    "text": "[TABLE] Like, I think he should have dropped somewhere…"
+  },
+  {
+    "id": "T021",
+    "scene": 52,
+    "kind": "Table",
+    "title": "The alternative landing",
+    "start": 550.81,
+    "end": 553.76,
+    "text": "[TABLE] like where you had a charge middle, but he was bait."
+  },
+  {
+    "id": "T022",
+    "scene": 52,
+    "kind": "Table",
+    "title": "The alternative landing",
+    "start": 554.02,
+    "end": 557.03,
+    "text": "[TABLE] Because I had to bring my whole army to him."
+  },
+  {
+    "id": "T023",
+    "scene": 52,
+    "kind": "Table",
+    "title": "The alternative landing",
+    "start": 557.49,
+    "end": 558.765,
+    "text": "[TABLE] If you have him here or something…"
+  },
+  {
+    "id": "T024",
+    "scene": 52,
+    "kind": "Table",
+    "title": "The alternative landing",
+    "start": 558.765,
+    "end": 559.226,
+    "text": "[TABLE] Yeah."
+  },
+  {
+    "id": "T025",
+    "scene": 52,
+    "kind": "Table",
+    "title": "The alternative landing",
+    "start": 559.226,
+    "end": 561.93,
+    "text": "[TABLE] And I have to bring the Sanguinary Guard over and the bikes over…"
+  },
+  {
+    "id": "T026",
+    "scene": 52,
+    "kind": "Table",
+    "title": "The alternative landing",
+    "start": 561.93,
+    "end": 564.127,
+    "text": "[TABLE] And the Terminators… / Oh, then all the guys are killing you."
+  },
+  {
+    "id": "T027",
+    "scene": 52,
+    "kind": "Table",
+    "title": "The alternative landing",
+    "start": 564.127,
+    "end": 566.468,
+    "text": "[TABLE] Then you’re obliterating me with the shooting."
+  },
+  {
+    "id": "N137",
+    "scene": 53,
+    "kind": "Narration",
+    "title": "The second pack",
+    "start": 568.4,
+    "end": 571.283,
+    "text": "The first Outrider squad died in the centre."
+  },
+  {
+    "id": "N138",
+    "scene": 53,
+    "kind": "Narration",
+    "title": "The second pack",
+    "start": 571.84,
+    "end": 574.356,
+    "text": "The second lived to carry the Beacon."
+  },
+  {
+    "id": "N139",
+    "scene": 53,
+    "kind": "Narration",
+    "title": "The second pack",
+    "start": 575.18,
+    "end": 578.731,
+    "text": "With the Inceptors scoring Outflank, that’s ten points."
+  },
+  {
+    "id": "N140",
+    "scene": 53,
+    "kind": "Narration",
+    "title": "The second pack",
+    "start": 579.36,
+    "end": 581.825,
+    "text": "The winning margin? Just six."
+  },
+  {
+    "id": "N141",
+    "scene": 54,
+    "kind": "Narration",
+    "title": "BA Commander",
+    "start": 583.4,
+    "end": 586.092,
+    "text": "Where would you have deployed the Nightbringer?"
+  },
+  {
+    "id": "N142",
+    "scene": 54,
+    "kind": "Narration",
+    "title": "BA Commander",
+    "start": 586.589,
+    "end": 588.14,
+    "text": "Let us know in the comments."
+  },
+  {
+    "id": "N143",
+    "scene": 54,
+    "kind": "Narration",
+    "title": "BA Commander",
+    "start": 588.854,
+    "end": 592.607,
+    "text": "For more battle reports, subscribe to BA Commander."
+  },
+  {
+    "id": "N144",
+    "scene": 54,
+    "kind": "Narration",
+    "title": "BA Commander",
+    "start": 593.284,
+    "end": 596.254,
+    "text": "Thanks for watching. See you on the battlefield."
+  }
+]

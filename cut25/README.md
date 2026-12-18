@@ -10,6 +10,8 @@ The three uncompressed mixes match Cut 24 sample for sample outside 457.00–462
 
 ## Sawyer recording plan
 
+**Historical plan.** John approved the N024 correction. All 144 Sawyer lines are now complete. Start with the [Cut 26 handoff](../cut26/README.md) for new revisions. The following instructions describe the original handoff from Cut 25.
+
 Use the [Cut 24 script](../cut24/PLAN.md), [timeline](../cut24/timeline.json) and [protected lines](../cut24/protected-lines.json) with the [Cut 25 picture and effects](review/Review-720p.mp4). N041 and N141 supersede the Cut 23 readings. Keep the earlier editor export as history.
 
 Run `python cut25/narration.py` for an offline check or add `--json` for individual cue texts, film windows and take identifiers. This uses the same profile and checksum-verified dry audition as the [Sawyer workflow](../cut22/narration/README.md). It makes no speech requests. The old opening request script is limited to the old audition.

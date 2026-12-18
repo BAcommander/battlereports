@@ -1,12 +1,12 @@
 # Sawyer · Cut 22 script review
 
-**John chose Sawyer in Grimdark mode. This editor preserves the earlier Cut 22 draft.** The only Sawyer recording is the 13-second audition. Keep Cut 22 intact. No new speech is authorised by opening, editing, downloading or importing a review.
+**John chose Sawyer in Grimdark mode. This editor preserves the earlier Cut 22 draft.** This version includes the 13-second Sawyer audition. Keep Cut 22 intact. No new speech is authorised by opening, editing, downloading or importing a review.
 
 [Review and edit all dialogue](Review.html) · [Read the original timed script](../PLAN.md) · [Existing film](../review/Review.html)
 
 ## Current film
 
-John's completed review is in [Cut 23](../../cut23/README.md). Use the [Cut 25 recording plan](../../cut25/README.md#sawyer-recording-plan) for future recordings. Only N003 still matches the Sawyer audition. The editor and draft counts below describe Cut 22.
+John's script review is in [Cut 23](../../cut23/README.md). The [Cut 26 film](../../cut26/README.md) completes the Sawyer recording and includes the approved N024 correction. Use its [final timeline](../../cut26/full-timeline.json) for revisions. The editor and draft counts below describe Cut 22.
 
 ## Review
 

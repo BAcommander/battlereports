@@ -4,11 +4,17 @@
 
 Paste a YouTube battle report link into Codex in this checkout. The [BA Commander skill](skills/ba-battle-report/SKILL.md) uses a new folder per video, checks the footage against the lists and scorecard, and guides the edit through to an offline review package. For an explicit invocation, use `$ba-battle-report` followed by the URL.
 
-The [production workflow](skills/ba-battle-report/references/production.md) covers the renderer and evidence checks. The [data guide](skills/ba-battle-report/references/data.md) describes the reusable player. The intake helper needs yt-dlp for YouTube and FFmpeg for stills. Editing and rendering still require a Codex session. Follow the [Cut 25 production lessons](skills/ba-battle-report/references/finishing.md) for animation, scoring and final media checks. Run `python tools/test_battle_review.py` with Node and FFmpeg available to check scoring order, timed source links, portable packaging and media validation offline.
+The [production workflow](skills/ba-battle-report/references/production.md) covers the renderer and evidence checks. The [data guide](skills/ba-battle-report/references/data.md) describes the reusable player. The intake helper needs yt-dlp for YouTube and FFmpeg for stills. Editing and rendering still require a Codex session. Follow the [production lessons](skills/ba-battle-report/references/finishing.md) for animation, scoring and final media checks. Run `python tools/test_battle_review.py` with Node and FFmpeg available to check scoring order, timed source links, portable packaging and media validation offline.
+
+## Blood Angels vs Necrons · Cut 26
+
+[Full 720p film](cut26/review/Sawyer-Full-720p.mp4) · [Open the review locally](cut26/review/Full.html) · [Rapid Ingress](cut26/review/Teleport-Full.mp4) · [A Grievous Blow](cut26/review/Grievous-Blow.mp4) · [Timed script](cut26/FULL.md) · [Checks and rebuild](cut26/README.md)
+
+The **9:59 Sawyer · Grimdark** film combines the original score, live table exchanges and unit radio. Open `cut26/review/Full.html` in the checkout to compare narrators, jump to a specific line or save feedback. The 1080p masters, private recordings and generated ZIPs stay local. The [Sawyer workflow](skills/ba-battle-report/references/sawyer.md) covers recording in batches, reusing approved lines and checking the mix.
 
 ## Blood Angels vs Necrons · Cut 25
 
-[Review Cut 25](cut25/review/Review.html) · [Full 720p film](cut25/review/Review-720p.mp4) · [12-second shooting check](cut25/review/Highlights.mp4) · [Current script](cut24/PLAN.md) · [Sawyer plan and checks](cut25/README.md)
+[Review Cut 25](cut25/review/Review.html) · [Full 720p film](cut25/review/Review-720p.mp4) · [12-second shooting check](cut25/review/Highlights.mp4) · [Cut 25 script](cut24/PLAN.md) · [Sawyer plan and checks](cut25/README.md)
 
 [Cut 24](cut24/README.md) revises combat audio, Overwatch, the Nekrosor wound tracker, Centre Ground, the final score and the closing shot. [Cut 25](cut25/README.md) synchronises both Immortal volleys in The last hold. The 9:59 film keeps the local narration, live table audio, unit radio and original score. Open the player from a local checkout for voice switching, source jumps and notes. The 1080p masters and rebuildable review ZIPs stay local.
 
@@ -24,7 +30,7 @@ Cut 23 runs 9:59. It puts John's 60 narration changes into the full film, includ
 
 [First score](score21/listen/The-Sixth-Point.mp3) · [Second score](score21/v2/listen/The-Sixth-Point-II.mp3) · [Film arrangement](cut22/review/The-Sixth-Point.mp3) · [Selected Sawyer opening](cut22/narration/audition/Sawyer-Dark.mp4)
 
-Cut 22 keeps the 9:59 picture and adds the original score, The Sixth Point. John chose Sawyer in Grimdark mode for the next pass. The script editor plays existing Cut 22 audio. Only the opening Sawyer audition has been generated. Review all the wording before requesting further speech.
+Cut 22 keeps the 9:59 picture and adds the original score, The Sixth Point. John chose Sawyer in Grimdark mode for the next pass. The script editor plays existing Cut 22 audio. The full Sawyer film is in [Cut 26](cut26/README.md).
 
 ## Blood Angels vs Necrons · review cut 21
 
