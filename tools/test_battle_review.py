@@ -1,5 +1,6 @@
 """Offline regression checks for the new-game skill. Run with Python and Node."""
 from pathlib import Path
+import json
 import subprocess
 import shutil
 import sys
@@ -10,6 +11,7 @@ from zipfile import ZipFile
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "skills/ba-battle-report/scripts"))
 import review
 import check_media
+import intake
 
 
 class ReviewTests(unittest.TestCase):
@@ -33,6 +35,37 @@ class ReviewTests(unittest.TestCase):
                      dict(sec=3.125, end=3.875, heading="Reply", stream=5853.48)],
             lines=[[0, 1, "Test"]],
         )
+
+    def test_offline_intake_preserves_game(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            key = "Example1234"
+            prefix = root / "recording"
+            metadata = dict(id=key, duration=120, title="Second match",
+                            description="Army list https://example.org/list",
+                            chapters=[dict(start_time=12, title="Deployment")])
+            prefix.with_suffix(".info.json").write_text(json.dumps(metadata), encoding="utf8")
+            caps = dict(events=[dict(tStartMs=12345, segs=[dict(utf8="Turn one")])])
+            prefix.with_suffix(".en.json3").write_text(json.dumps(caps), encoding="utf8")
+            cmd = [sys.executable, intake.__file__, "https://youtu.be/" + key,
+                   "--offline", "--cached-prefix", str(prefix), "--root", tmp]
+            subprocess.run(cmd, check=True, capture_output=True)
+            evidence = root / "work" / "reports" / key
+            index = intake.read(evidence / "index.json")
+            self.assertEqual(index["possible_lists"], [metadata["description"]])
+            self.assertEqual(index["chapters"], [dict(source_s=12, title="Deployment")])
+            self.assertEqual((evidence / "transcript.tsv").read_text("utf8"), "12.345\tTurn one\n")
+            path = root / "reports" / key / "game.json"
+            game = intake.read(path)
+            self.assertEqual(game["units"], [])
+            game["players"] = ["Red", "Green"]
+            intake.write(path, game)
+            subprocess.run(cmd, check=True, capture_output=True)
+            self.assertEqual(intake.read(path), game)
+            mismatch = subprocess.run([*cmd[:2], self.game["url"], *cmd[3:]], capture_output=True)
+            self.assertNotEqual(mismatch.returncode, 0)
+            self.assertIn(b"Video ID mismatch", mismatch.stderr)
+            self.assertFalse((root / "reports" / self.game["id"]).exists())
 
     @unittest.skipUnless(shutil.which("ffmpeg"), "Requires FFmpeg on PATH")
     def test_media_delivery(self):

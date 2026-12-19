@@ -2,13 +2,15 @@
 
 ## Start a new report
 
-Paste a YouTube battle report link into Codex in this checkout. The [BA Commander skill](skills/ba-battle-report/SKILL.md) uses a new folder per video, checks the footage against the lists and scorecard, and guides the edit through to an offline review package. For an explicit invocation, use `$ba-battle-report` followed by the URL.
+Paste a YouTube battle report link into Codex in this checkout. The [BA Commander skill](skills/ba-battle-report/SKILL.md) uses a new folder per video, checks the footage against the lists and scorecard, and guides the edit through to an offline review package. For an explicit invocation, use `$ba-battle-report` followed by the URL. See [what carries over to another game](docs/next-report.md#starting-a-second-game) before adapting a renderer.
 
-The [production workflow](skills/ba-battle-report/references/production.md) covers the renderer and evidence checks. The [data guide](skills/ba-battle-report/references/data.md) describes the reusable player. The intake helper needs yt-dlp for YouTube and FFmpeg for stills. Editing and rendering still require a Codex session. Follow the [production lessons](skills/ba-battle-report/references/finishing.md) for animation, scoring and final media checks. Run `python tools/test_battle_review.py` with Node and FFmpeg available to check scoring order, timed source links, portable packaging and media validation offline.
+The [production workflow](skills/ba-battle-report/references/production.md) covers the renderer and evidence checks. The [data guide](skills/ba-battle-report/references/data.md) describes the reusable player. The intake helper needs yt-dlp for YouTube and FFmpeg for stills. Editing and rendering still require a Codex session. Follow the [production lessons](skills/ba-battle-report/references/finishing.md) for animation, scoring and final media checks. Run `python tools/test_battle_review.py` with Node and FFmpeg available to check offline intake, scoring order, timed source links, portable packaging and media validation offline.
 
 ## 40K in 10 · Blood Angels vs Necrons · Cut 28
 
 **[Watch the 720p review](cut28/review/Blood-Angels-vs-Necrons-Cut28-720p.mp4)** · [Review and take notes](cut28/review/Review.html) · [Portrait fixes](cut28/review/Portrait-check.png) · [Launch kit](cut28/launch/README.md) · [Checks and rebuild](cut28/README.md)
+
+**[Warhammer 40K on Your Coffee Break | Blood Angels vs Necrons](cut28/launch/title.txt)** · [Selected thumbnail](cut28/launch/Thumbnail.jpg)
 
 All five rounds in 09:59. Cut 28 restores the miniature photographs in the opening, army shots, battle cards and review player. It keeps Cut 27’s approved soundtrack, captions and timings. Use the native 1080p master on the render PC for upload. The [handoff](PLAN.md) lists its location and the remaining publication checks.
 

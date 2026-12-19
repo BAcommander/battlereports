@@ -47,17 +47,20 @@ def copy_and_art():
     read = lambda name: (launch / (name + '.txt')).read_text('utf8').strip()
     desc = read('description')
     tags = read('tags').split(', ')
+    assert read('title') == 'Warhammer 40K on Your Coffee Break | Blood Angels vs Necrons'
     assert len(read('title')) <= 100 and len(desc) <= 5000
     assert len(','.join(tags)) + 2*sum(' ' in t for t in tags) <= 500
     times = [60*int(m)+int(s) for m,s in re.findall(r'^(\d\d):([0-5]\d) ', desc, re.M)]
     assert len(times) == 16 and times[0] == 0
     assert all(b-a >= 10 for a,b in zip(times,times[1:] + [599]))
-    for name in ['Thumbnail.jpg', 'Dice.jpg']:
-        p = launch / name
-        image = json.loads(subprocess.check_output(['ffprobe', '-v', 'error', '-show_streams',
-                                                  '-of', 'json', str(p)]))['streams'][0]
-        assert (image['width'],image['height']) == (3840,2160) and p.stat().st_size < 2_000_000
-    print('Two 16:9 covers, title, tags and 16 spoiler-free chapter starts checked.')
+    p = launch / 'Thumbnail.jpg'
+    cover = p.read_bytes()
+    assert hashlib.sha256(cover).hexdigest() == '399af2cc889069bcbdf0904f4ff00c916911cadec9f40226df2ae375f663e986'
+    assert cover == (launch / 'quick/FiveRounds.jpg').read_bytes() == (review / 'Poster.jpg').read_bytes()
+    image = json.loads(subprocess.check_output(['ffprobe', '-v', 'error', '-show_streams',
+                                              '-of', 'json', str(p)]))['streams'][0]
+    assert (image['width'], image['height']) == (3840, 2160) and len(cover) < 2_000_000
+    print('Selected F cover and title, review poster, tags and 16 chapter starts checked.')
 
 
 def pack():
@@ -84,11 +87,14 @@ def pack():
     print(name)
     bundle = work / '40K-in-10-YouTube.zip'
     with zipfile.ZipFile(bundle, 'w', compression=zipfile.ZIP_DEFLATED) as archive:
-        for p in [*sorted(launch.glob('*.txt')), launch/'Thumbnail.jpg', launch/'Dice.jpg',
+        for p in [*sorted(launch.glob('*.txt')), launch/'Thumbnail.jpg',
                   launch/'Kit.html', movie.with_suffix('.srt')]:
             archive.write(p, 'Captions.srt' if p.suffix == '.srt' else p.name)
     with zipfile.ZipFile(bundle) as archive:
         assert archive.testzip() is None
+        assert [n for n in archive.namelist() if n.endswith('.jpg')] == ['Thumbnail.jpg']
+        assert archive.read('Thumbnail.jpg') == (launch / 'quick/FiveRounds.jpg').read_bytes()
+        assert archive.read('title.txt') == (launch / 'title.txt').read_bytes()
     print(bundle)
 
 
@@ -102,6 +108,7 @@ if __name__ == '__main__':
     copy_and_art()
     validate(movie, chapters)
     if args.native:
+        assert (native.parent / 'assets/Poster.jpg').read_bytes() == (launch / 'Thumbnail.jpg').read_bytes()
         validate(native, chapters)
     if args.pack:
         pack()

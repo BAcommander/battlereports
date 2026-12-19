@@ -2,11 +2,13 @@
 
 [Watch the checkout film](review/Blood-Angels-vs-Necrons-Cut28-720p.mp4) · [Offline review](review/Review.html) · [Four frame comparisons](review/Portrait-check.png) · [YouTube kit](launch/README.md) · [Credits](review/Credits.txt)
 
+**[Warhammer 40K on Your Coffee Break | Blood Angels vs Necrons](launch/title.txt)** · [Selected cover F](launch/Thumbnail.jpg) · [Design notes](launch/README.md#why-this-pairing)
+
 This pass repairs the portraits in the 09:59 native picture. The Git checkout includes one 720p player with four restored portrait jumps. The 1080p upload file is `work/cut28/final/Blood-Angels-vs-Necrons-Cut28-1080p.mp4`. Use its matching SRT. Keep the entire `final` folder for the native player. Cut 27 remains available.
 
 ## Review on another computer
 
-From the checkout, run `python cut28/delivery.py --pack` with FFmpeg and FFprobe installed. Use `node cut28/browser.cjs` with Playwright and Chrome to check playback and the launch kit. The portable `work/cut28/Cut28-Review.zip` includes the earlier shared references. Extract it before opening Review.html. The smaller `work/cut28/40K-in-10-YouTube.zip` contains the channel copy, covers and captions. Transfer the native MP4 separately.
+From the checkout, run `python cut28/delivery.py --pack` with FFmpeg and FFprobe installed. Use `node cut28/browser.cjs` with Playwright and Chrome to check playback and the launch kit. The portable `work/cut28/Cut28-Review.zip` includes the earlier shared references. Extract it before opening Review.html. The smaller `work/cut28/40K-in-10-YouTube.zip` contains the selected F title and thumbnail, channel copy and captions. Transfer the native MP4 separately.
 
 Both films decoded to 14,376 frames at 24 fps with 33 chapter intervals, 193 subtitle cues and one stereo soundtrack at 48 kHz. The encoded audio SHA-256 matches Cut 27. The level measured −14.6 LUFS and −3.0 dBTP. See [delivery.py](delivery.py) for the approved file hashes and [the production notes](../skills/ba-battle-report/references/finishing.md#protect-painted-details) for repeatable checks.
 

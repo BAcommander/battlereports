@@ -12,7 +12,7 @@ async function main(){
     const page = await browser.newPage({viewport:{width:1280,height:720}})
     await page.setContent('<!doctype html><title>BA Commander cover proof</title>')
     for (const mode of ['duel','dice']){
-      const file = mode==='duel' ? 'Thumbnail' : 'Dice'
+      const file = mode==='duel' ? 'Miniatures' : 'Dice'
       const result=await page.evaluate(async ({mode,assets})=>{
         const pics = {}
         for (const [k,src] of Object.entries(assets)) {

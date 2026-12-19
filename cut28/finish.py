@@ -1,5 +1,6 @@
 """Copy untouched groups of pictures, patch selected frames and remux the approved AAC."""
 from pathlib import Path
+from html import escape
 import hashlib
 import json
 import shutil
@@ -131,12 +132,14 @@ def package():
     for path in (src.parent / 'assets').iterdir():
         if path.name not in ('Portraits.png', 'Poster.jpg'):
             shutil.copyfile(path, assets / path.name)
-    run('-ss', '8', '-i', target, '-frames:v', '1', '-vf', 'crop=1920:986:0:0',
-        '-q:v', '2', assets / 'Poster.jpg')
+    launch = root / 'cut28/launch'
+    shutil.copyfile(launch / 'Thumbnail.jpg', assets / 'Poster.jpg')
     shutil.copyfile(src.with_suffix('.srt'), target.with_suffix('.srt'))
     credits = revise((src.parent / 'Credits.txt').read_text('utf8'))
     (out / 'Credits.txt').write_text(credits, encoding='utf8')
     html = revise((src.parent / 'Review.html').read_text('utf8'))
+    title = escape((launch / 'title.txt').read_text('utf8').strip())
+    html = html.replace('Blood Angels vs Necrons · BA Commander</title>', title + ' · BA Commander</title>')
     opts = ''.join(f'<option value="{t}">{t//60:02d}:{t%60:02d} · {k}</option>'
                    for t,k in [(14, 'Royal Warden'), (44, 'Illuminor Szeras'),
                                (49, 'Jump Captain'), (105, 'Ophydian Destroyers')])

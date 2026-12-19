@@ -1,4 +1,8 @@
-# Background production notes
+# Cover sources
+
+The selected [Coffee Break cover](Thumbnail.jpg) uses the native replay map from 03:30.125, cropped to 1210 × 938 at (36, 34) before layout. The [renderer](quick/layout.cjs) draws type and five ticks alongside the board. Use the [source notes](quick/README.md#sources) and check reuse of the underlying photographs. The generated plates below belong to earlier options only.
+
+## Archived background production notes
 
 Built-in ImageGen supplied the atmospheric backdrop and alternate dice art. The launch layout adds the dial, text and photographic layers. Reuse the committed backdrops for repeatable exports. The dice are decorative. They do not represent an actual roll from this match.
 

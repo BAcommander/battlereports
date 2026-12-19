@@ -1,5 +1,27 @@
 # Preparing the next BA Commander report
 
+## Starting a second game
+
+Start with the completed stream link. A clear overhead view, visible turn and score changes, and links to both lists make the biggest difference. If recording a new game, hold a clean shot after deployment and each player turn, say the score and CP change aloud and keep the original dice camera feed. Those few seconds save repeated searches through the footage.
+
+| Stage | What carries over | Work for each match |
+| --- | --- | --- |
+| Intake | [Intake script](../skills/ba-battle-report/scripts/intake.py) creates a game folder and collects available captions, possible roster links and optional reference media. | Verify both lists, leaders, reserves, mission, first player and final score from the recording. The game file starts with empty units and events. |
+| Board and evidence | [Andrew’s layout editor](../references/Replay-map-tools.zip), [game file format](../skills/ba-battle-report/references/data.md) and score checks. | Fit the terrain to a clean overhead. Save the crop, JSON and marked PNG. Track each squad and model through sightings, losses and returns. Mark estimates, corrections and any agreed finish. |
+| Story and picture | [Drawing and timing examples](../skills/ba-battle-report/references/production.md#direct-and-render), portrait checks, dice treatment and tactical pauses. | Choose the turning points, confirm rolls and stratagem costs, source the actual models and animate the new board. Keep original footage times separate from film times. |
+| Sound | Local scratch narration, [Sawyer direction](../skills/ba-battle-report/references/sawyer.md), original score and VOX techniques. | Write the script, select live exchanges and retime effects. Review the local film before approved paid takes. Back up the silent picture and isolated narration, table, music, effects, set pieces and radio privately. |
+| Delivery | [Reusable player](../skills/ba-battle-report/scripts/review.py), [media checks](../skills/ba-battle-report/scripts/check_media.py) and the [Cut 28 launch example](../cut28/launch/README.md). | Supply a rendered film and its edit, check the final score and source jumps, then rebuild captions, chapters, artwork, copy and credits for this match. |
+
+**The main work is reconstructing the match.** A scoreboard can confirm the total while two awards are in the wrong order. Transcribe independent checkpoints before comparing the ledger. Use a clear, continuous overhead for the first repeat if possible.
+
+**First production milestone.** Take one player turn through a 60–90 second local preview with a move, a consequential roll or decision, and the resulting board or score change. Check it against the stream in the player. Time footage review, data entry, rendering and corrections separately. Use those measurements to budget the remaining turns. Then finish the full local cut before recording paid lines.
+
+**Best engineering improvement.** Make the same renderer read two different games. [Cut 28’s patch](../cut28/layers.py) imports Cut 21 and [its assembler](../cut28/finish.py) expects the locked Cut 27 picture. Keep that recovery path intact. For the next report, put the board, roster, portraits, sightings, events and scores under `reports/VIDEO_ID/`. Use `cut01/edit.json` for timing and scene choices. Feed one timeline into graphics, audio cues, captions, chapters and review jumps. Test a second match without editing shared drawing code or importing an old match. This part still needs implementing.
+
+Run `.venv/Scripts/python.exe tools/test_battle_review.py -v` before starting and follow the [intake steps](../skills/ba-battle-report/references/production.md#gather-evidence). A fresh checkout needs the local voice files, FFmpeg, FFprobe, Node and a working yt-dlp for public intake. On the original G: render PC, if yt-dlp is missing from PATH and the virtual environment, the cached module is available via `$env:PYTHONPATH=(Resolve-Path work/cut04/packages).Path` in a fresh PowerShell session. Check with `.venv/Scripts/python.exe -m yt_dlp --ignore-config --version`. That cache is outside Git.
+
+## Sound and picture references
+
 For unit radio, follow the [Combat VOX process](../cut26/vox/audition/README.md) and [saved example](../cut26/vox/saved/README.md). Write original lines for the action. Direct a shout with a specific threat, breath and stressed word. Keep the Necron lead expressive and add metal to the reflections. Match each sound in its mixed scene, then remeasure the encoded result. Keep dry selections, finished stems, decisions and captions together. The [rights checklist](../cut26/vox/RIGHTS.md) separates reference media from reusable production assets.
 
 For the current production, start with the [Cut 28 film review](../cut28/review/Review.html), [portrait workflow](../skills/ba-battle-report/references/finishing.md#protect-painted-details), [separate-track workflow](../cut27/README.md), [current captions](../cut28/review/Blood-Angels-vs-Necrons-Cut28-720p.srt) and [recording workflow](../skills/ba-battle-report/references/sawyer.md). See [Cuts 18–20](../skills/ba-battle-report/references/finishing.md#show-the-finish-on-the-board) for endgame scoring, audio overlap and chapter checks. See the [Cut 15–17 lessons](../skills/ba-battle-report/references/finishing.md#edit-a-decision-around-the-players) for using real table exchanges, tactical pauses, strength graphics and a post-game discussion. This guide covers decisions worth carrying into a different game.
@@ -8,7 +30,7 @@ John ruled out Dawn of War recordings for licensing reasons. Use the soundtrack 
 
 ## Carry forward Cut 28
 
-Review the [native four-shot comparison](../cut28/review/Portrait-check.png) before keying models. Light paint needs to remain opaque on the dark cards. Follow the [portrait and export checks](../skills/ba-battle-report/references/finishing.md#protect-painted-details). Check full-size faces, moving cards and every reused thumbnail. Use [40K in 10](../cut28/launch/README.md) as a packaging example for a ten-minute episode. Rebuild the public chapter list and discussion question around the new game's decisions.
+Review the [native four-shot comparison](../cut28/review/Portrait-check.png) before keying models. Light paint needs to remain opaque on the dark cards. Follow the [portrait and export checks](../skills/ba-battle-report/references/finishing.md#protect-painted-details). Check full-size faces, moving cards and every reused thumbnail. For a condensed episode start with the [Coffee Break approach](../skills/ba-battle-report/references/finishing.md#package-a-condensed-report). Rebuild the public chapter list and discussion question around the new game's decisions.
 
 ## Review words before paid narration
 

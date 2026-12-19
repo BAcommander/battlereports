@@ -2,7 +2,9 @@
 
 ## Current handoff · Cut 28
 
-**40K in 10** · [Review the film](cut28/review/Review.html) · [Compare portraits](cut28/review/Portrait-check.png) · [Title, thumbnails and channel copy](cut28/launch/README.md) · [Rebuild](cut28/README.md)
+**40K in 10** · [Review the film](cut28/review/Review.html) · [Compare portraits](cut28/review/Portrait-check.png) · [Title, thumbnail and channel copy](cut28/launch/README.md) · [Rebuild](cut28/README.md)
+
+John selected F, **[Warhammer 40K on Your Coffee Break | Blood Angels vs Necrons](cut28/launch/title.txt)**. The [cover](cut28/launch/Thumbnail.jpg) uses the actual replay at 03:30.125. Both players use the same JPEG. Only F ships in the YouTube ZIP. Keep the [production checklist for the next game](docs/next-report.md#starting-a-second-game) with the handoff.
 
 John flagged the Royal Warden at 00:14, Szeras at 00:44, the Jump Captain at 00:49 and the Ophydian Destroyers at 01:45. Their painted details were disappearing. Check the four shortcuts under **Review a moment**. The fix covers all twelve white-keyed roster photos, including repeated cards. Carry the [portrait checks](skills/ba-battle-report/references/finishing.md#protect-painted-details) into future reports.
 
